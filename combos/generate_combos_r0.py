@@ -12,13 +12,14 @@ from pathlib import Path
 HERE = Path(__file__).parent
 N = 999
 SEED = 20261219
-WRITTEN_IDS = {f"KB-C{i:03d}" for i in range(1, 10)}
+WRITTEN_IDS = {f"KB-C{i:03d}" for i in range(1, 11)}
 FIXED = {  # hand-picked atoms for the first written combos
     "KB-C001": ["A02", "A33", "A36"], "KB-C002": ["A04", "A06", "A10"],
     "KB-C003": ["A16", "A18", "A27"], "KB-C004": ["A25", "A37", "A38"],
     "KB-C005": ["A07", "A20", "A32"], "KB-C006": ["A40", "A41", "A46"],
     "KB-C007": ["A11", "A19", "A39"], "KB-C008": ["A43", "A45", "A47"],
     "KB-C009": ["A22", "A23", "A28"],
+    "KB-C010": ["A17", "A34", "A39"],
 }
 
 def main():
