@@ -134,6 +134,22 @@ And the other half: some true things look unbelievable. Whales sing. Your body i
 
 **Memeable:** *Surprising isn't the same as fake. Smooth isn't the same as real.*
 
+**Hypothesis 10: Every kid's first gift is stepping into a story.**
+Remember the Gift Hunt, where you ask old people what your gift is? Here's a secret: there's one gift almost every kid has, before they find any of the others.
+
+You can step into a story whenever you like. You can be playing a game, or reading, or just lying on your bed, and suddenly you're *there*. The dragon is real. The level is real. The made-up world has weather and smells and rules. Grown-ups call this *suspending disbelief*, which is a long way of saying "letting yourself believe, on purpose, for a while."
+
+Grown-ups can still do it a little, at the cinema, with the lights off. But most of us have forgotten how to do it on the spot, anywhere, like you can. Hold on to it. It's where every invention, every story, every new game, and every better future starts.
+
+**Pip on gaming.** I know you love games. Good. Games are sandboxes (remember Hypothesis 8?). Here's how to get *more* out of them:
+- **Talk about them.** The best gamers don't just play. They argue about strategies, swap secrets, and explain why a level works. Explaining makes you better.
+- **Mod them.** Changing a game's rules is the same skill as wiggling the bottom block (Hypothesis 3). Mods teach you how things are built.
+- **Invent your own.** Every game you love was once a kid's daydream. Draw yours. Write its rules on paper. Play it with a friend before a single line of code exists.
+- **Notice what the game is teaching you.** Patience, planning, teamwork, getting up after you lose. Those work outside the screen too.
+- **Know where the door is.** The best story-steppers can walk back out again: to sleep, to eat, to the people in the room. Stepping in is a gift. Finding your way back out is a skill.
+
+**Memeable:** *Step into the story. Remember the way back out.*
+
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
 
 ---

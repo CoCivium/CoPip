@@ -539,6 +539,41 @@ def p_sandbox(p):
     p.cloud(150, 100, 0.8)
 
 
+def p_snail(p):
+    frame(p)
+    hill = [(40, 400), (120, 330), (260, 230), (380, 150), (430, 130), (470, 150), (560, 220), (560, 400)]
+    p.line(hill[:-1], w=2.2)
+    p.hatch(hill, 25, 9, 0.7)
+    p.line([(430, 130), (470, 150), (560, 220)], w=1.6)
+    p.line([(470, 86), (560, 86)], w=1.2)
+    for k in range(4):
+        p.line([(480 + k * 18, 96 + k * 6), (500 + k * 18, 96 + k * 6)], w=0.9, double=False, op=0.7)
+    trail = [(60, 392), (130, 334), (200, 282), (262, 236), (320, 196)]
+    p.line(trail, w=7, col=WASH, op=1, double=False)
+    p.line(trail, w=0.8, amp=0.8, double=False, op=0.6)
+    cx, cy = 352, 168
+    body = [(cx - 40, cy + 14), (cx + 34, cy + 14), (cx + 44, cy), (cx + 36, cy - 12), (cx - 30, cy + 2)]
+    p.fill(body, PAPER, 1)
+    p.poly(body, w=2)
+    spiral = []
+    for i in range(80):
+        a = i * 0.22
+        r = 28 - i * 0.33
+        spiral.append((cx - 6 + math.cos(a) * r, cy - 14 + math.sin(a) * r))
+    shell = p.ell_pts(cx - 6, cy - 14, 28, 28)
+    p.fill(shell, WASH, 1)
+    p.line(shell, w=2.4)
+    p.line(spiral, w=1.6)
+    for dx, tip in [(34, (cx + 40, cy - 46)), (40, (cx + 68, cy - 38))]:
+        p.line([(cx + dx, cy - 8), tip], w=1.8)
+        eye = p.ell_pts(tip[0], tip[1], 13, 13)
+        p.fill(eye, PAPER, 1)
+        p.line(eye, w=2)
+        p.fill(p.ell_pts(tip[0] + 2, tip[1] + 2, 6, 6), INK, 1)
+        p.fill(p.ell_pts(tip[0] + 4, tip[1] - 1, 1.8, 1.8), PAPER, 1)
+    p.ell(cx + 38, cy + 2, 5, 3, 0, 180, w=1.4)
+
+
 PLATES = [
     ("plate01-the-pip", "A pip in the soil, sprouting", p_seed),
     ("plate02-the-music-horn", "An old horn record player with notes floating out", p_horn),
@@ -557,6 +592,7 @@ PLATES = [
     ("plate15-the-old-key", "An old key", p_key),
     ("plate16-the-lantern", "A glowing lantern with a little gear inside", p_lantern),
     ("plate17-the-sandbox", "A sandcastle in a sandbox, with a little gate in the fence beside it", p_sandbox),
+    ("plate18-moss-the-snail", "A small snail with big eyes near the top of a hill, a silver trail behind, the sea far off", p_snail),
 ]
 
 

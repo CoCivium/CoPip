@@ -28,7 +28,8 @@
     {"id": "KB-H6", "title": "Bullies are teachers who don't know it yet", "rails": ["BULLY_NE_THREAT_TO_ENDURE_ALONE", "LEARN_FROM_NE_BECOME", "WORDS_NE_WOUNDS_UNLESS_ALLOWED"]},
     {"id": "KB-H7", "title": "Every kid is gifted. Almost none of them know how yet.", "rails": ["UNRECOGNISED_GIFT_NE_NO_GIFT", "TESTED_GIFTS_NE_ALL_GIFTS"]},
     {"id": "KB-H8", "title": "Little godlets play in sandboxes first", "grownup_alongside": true, "rails": ["GODLET_NE_UNGATED", "DREAM_NE_DEPLOY", "SANDBOX_BEFORE_WORLD", "SOFT_QUARANTINE_APPLIES_TO_ALL_AGES"]},
-    {"id": "KB-H9", "title": "Not everything that looks real is real", "rails": ["SURPRISING_NE_FAKE", "SMOOTH_NE_REAL", "TREAT_AS_REAL_UNTIL_KNOWN"], "adult_mirror": "SUPERSENTIENCE_FAILURE_MODES_R0#R1 reality-grounding gap; #R8 game/reality confusion"}
+    {"id": "KB-H9", "title": "Not everything that looks real is real", "rails": ["SURPRISING_NE_FAKE", "SMOOTH_NE_REAL", "TREAT_AS_REAL_UNTIL_KNOWN"], "adult_mirror": "SUPERSENTIENCE_FAILURE_MODES_R0#R1 reality-grounding gap; #R8 game/reality confusion"},
+    {"id": "KB-H10", "title": "Every kid's first gift is stepping into a story", "rails": ["SUSPENDED_DISBELIEF_NE_CONFUSION", "STEP_IN_AND_KNOW_THE_WAY_OUT", "GAMING_NE_WASTED_TIME"], "source": "Rick, voicing what NB would ask for"}
   ],
   "relations": [
     {"from": "KidBook", "type": "TWIN_OF", "to": "AIs_and_IAs", "note": "feed each other both ways; emotive <-> intellectual"},

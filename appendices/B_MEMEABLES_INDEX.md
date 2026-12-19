@@ -18,3 +18,8 @@ Each memeable is meant to travel on its own and lead back to its combo. Share fr
 | KB-H7 | Every kid is gifted | *Nobody is nothing. Some gifts just haven't been unwrapped.* |
 | KB-H8 | Little godlets play in sandboxes first | *Dream in the sandbox. Grow through the gates.* |
 | KB-H9 | Not everything that looks real is real | *Surprising isn't the same as fake. Smooth isn't the same as real.* |
+| KB-H10 | Every kid's first gift is stepping into a story | *Step into the story. Remember the way back out.* |
+| Storylet | Moss and the Hill | *Go slow enough and you leave a road.* |
+| Storylet | The Pawn at the Back | *One square at a time still gets you across.* |
+| Storylet | Wick | *Small lights matter most when the big ones fail.* |
+| Storylet | Lag the Glitch | *Sometimes the glitch is the door.* |

@@ -26,6 +26,8 @@ Old people know things. Really old people know *lots* of things, and most of the
 
 **Why it works:** someone who has lived eighty or ninety years has watched a lot of people grow up. They can often see your gift long before you can. And whatever they tell you tends to stay with you for life.
 
+**Hint:** almost every kid has one gift already: stepping into a story whenever you like (see KB-H10). See if the old people spot it in you too.
+
 **Bonus:** you just made somebody's day. Old people in care homes can go a long time without a young visitor.
 
 ---

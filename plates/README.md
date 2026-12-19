@@ -34,6 +34,9 @@ All plates are original drawings made by [make_plates.py](make_plates.py) (Pytho
 | 14 | ![Teapot](plate14-the-teapot.svg) *A teapot. Nothing to learn here either.* | floating |
 | 15 | ![Old key](plate15-the-old-key.svg) *Nobody knows what it opens.* | Appendix C, Who is Pip? |
 | 16 | ![Lantern](plate16-the-lantern.svg) *A small light with something turning inside.* | Appendix H, Synthkind |
+| 18 | ![Moss the snail](plate18-moss-the-snail.svg) *Moss, nearly there.* | Storylet: Moss and the Hill |
 | 17 | ![Sandbox](plate17-the-sandbox.svg) *Everything big starts in a sandbox.* | KB-H8, CoGame 10 |
+
+_(Plate 18 is listed above 17 by mistake of order; both are current.)_
 
 Want more pictures, nearly every page? Add a plate function, keep the style rules, and send it in.
