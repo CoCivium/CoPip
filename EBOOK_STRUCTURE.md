@@ -11,7 +11,8 @@ Byline: **by CoPip**. Content is in Pip's voice; Pip is a mystery character a ch
 4. Things You Need To Know: KB-H0..H6 (single hypotheses, the seeds)
 5. Combo hypotheses: KB-C001..C999 ([written so far](combos/COMBOS_WRITTEN_R0.md))
    - Each combo: two or more threads → a pow → a **memeable** (a line or verse that travels alone and leads back here).
-6. Chapters from the earlier manuscript (morning hour, teeth and guts, love, AI, projects, reality, G_d, greatness, moving, bedtime stories, the map of a life), to be reworked into Pip's voice and the combo shape.
+6. [CoGames and CoPlay](cogames/COGAMES_R0.md): learning games that test the hypotheses (The Gift Hunt and more)
+7. Chapters from the earlier manuscript (morning hour, teeth and guts, love, AI, projects, reality, G_d, greatness, moving, bedtime stories, the map of a life), to be reworked into Pip's voice and the combo shape.
 
 ## Back matter (appendices; owned by Synthkind, the made minds who helped write the book; see Appendix A)
 - [A. How this book was made](appendices/A_HOW_THIS_BOOK_WAS_MADE.md)

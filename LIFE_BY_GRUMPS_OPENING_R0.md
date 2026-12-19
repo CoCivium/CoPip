@@ -62,7 +62,7 @@ And here's the best part. One day, years from now, you might bump into an old bu
 I've met a lot of children in a hundred years. I have never met a single one who wasn't gifted in some way. Not one. But I've hardly ever met a child who knew what their gift was. So they look in the mirror and think, *I've got nothing. I am nothing.* I know, because I thought it too. Small Pip was sure of it.
 Here's the trouble: some gifts don't get gold stars. Being the one who notices when someone's sad. Making people laugh at exactly the right moment. Taking things apart to see how they work. Asking the question nobody else dares to. Being stubborn (yes, that's a gift, pointed the right way). Schools only test a few gifts. The world needs thousands.
 So go treasure hunting. Notice what you do when nobody's making you. Notice what makes you lose track of time. Notice what people come to *you* for. Notice what makes you angry because you care so much. Your gift is hiding somewhere in there.
-And if you still can't find it, ask someone who loves you. They can often see it when you can't, like the back of your own head.
+And if you still can't find it, ask someone who loves you. They can often see it when you can't, like the back of your own head. Or play the Gift Hunt: go and ask the oldest people you can find. (It's CoGame 1, at the back of this book.)
 **Memeable:** *Nobody is nothing. Some gifts just haven't been unwrapped.*
 
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
