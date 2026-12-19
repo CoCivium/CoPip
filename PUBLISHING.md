@@ -1,6 +1,7 @@
 # Publishing plan: Things You Need To Know
 
 ## Where it stands (2026-12-19)
+- **Published:** first free edition on GitHub ([edition-1](https://github.com/CoCivium/CoPip/releases/tag/edition-1)). Store uploads use the [listing kit](STORE_LISTING.md).
 - **First full draft:** 29 hypotheses in four parts (everyday questions first, the biggest last), Pip's letter, foreword, 5 storylets, 10 braided hypotheses, 12 CoGames, 19 pictures, appendices A–H.
 - **Public preview:** this repo, with feedback templates.
 - **Ebook:** rebuilt automatically on every change ([workflow](.github/workflows/build-ebook.yml)) and attached to the rolling **preview** release on GitHub. Build steps: [tools/build_epub.py](tools/build_epub.py) + pandoc.
