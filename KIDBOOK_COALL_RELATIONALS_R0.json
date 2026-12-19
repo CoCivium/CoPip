@@ -25,7 +25,8 @@
     {"id": "KB-H3", "title": "Every rule has a back door", "rails": ["RULE_NE_UNIVERSAL", "QUESTIONING_NE_DISCARDING", "REBUILD_NE_DEMOLISH"]},
     {"id": "KB-H4", "title": "Rising together", "rails": ["BETTER_PERSON_NE_ALWAYS_COSCENDENT", "COSCENDENCE_NE_HIERARCHICAL_SUPERIORITY"]},
     {"id": "KB-H5", "title": "Find your mission", "rails": ["PURPOSE_GIVEN_NE_PURPOSE_FOUND", "DISCIPLINE_NE_PUNISHMENT"]},
-    {"id": "KB-H6", "title": "Bullies are teachers who don't know it yet", "rails": ["BULLY_NE_THREAT_TO_ENDURE_ALONE", "LEARN_FROM_NE_BECOME", "WORDS_NE_WOUNDS_UNLESS_ALLOWED"]}
+    {"id": "KB-H6", "title": "Bullies are teachers who don't know it yet", "rails": ["BULLY_NE_THREAT_TO_ENDURE_ALONE", "LEARN_FROM_NE_BECOME", "WORDS_NE_WOUNDS_UNLESS_ALLOWED"]},
+    {"id": "KB-H7", "title": "Every kid is gifted. Almost none of them know how yet.", "rails": ["UNRECOGNISED_GIFT_NE_NO_GIFT", "TESTED_GIFTS_NE_ALL_GIFTS"]}
   ],
   "relations": [
     {"from": "KidBook", "type": "TWIN_OF", "to": "AIs_and_IAs", "note": "feed each other both ways; emotive <-> intellectual"},

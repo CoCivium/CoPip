@@ -58,6 +58,13 @@ Not how to be a bully. Never that. First rule: don't be the bully. What you lear
 If someone hurts your body, or keeps scaring you, or you feel stuck, that's different. Tell a grown-up you trust, straight away. And don't stop at one. Tell another, and another: a teacher, an aunt, a coach, a doctor, a friend's mum or dad, until someone helps. If the grown-up who should be keeping you safe is the one hurting you, that is never your fault, and it's exactly the time to tell someone else. That isn't tattling. That's being brave and smart at the same time.
 And here's the best part. One day, years from now, you might bump into an old bully and find they've grown into somebody totally different. Or you might find they look small and wobbly, much smaller than they ever seemed, because you grew so much bigger by choosing a better path. Either way, you won't need to be afraid of them ever again. You can just give them a kind, slightly sad little smile, tilt your head, and walk on, taller.
 
+**Hypothesis 7: Every kid is gifted. Almost none of them know how yet.**
+I've met a lot of children in a hundred years. I have never met a single one who wasn't gifted in some way. Not one. But I've hardly ever met a child who knew what their gift was. So they look in the mirror and think, *I've got nothing. I am nothing.* I know, because I thought it too. Small Pip was sure of it.
+Here's the trouble: some gifts don't get gold stars. Being the one who notices when someone's sad. Making people laugh at exactly the right moment. Taking things apart to see how they work. Asking the question nobody else dares to. Being stubborn (yes, that's a gift, pointed the right way). Schools only test a few gifts. The world needs thousands.
+So go treasure hunting. Notice what you do when nobody's making you. Notice what makes you lose track of time. Notice what people come to *you* for. Notice what makes you angry because you care so much. Your gift is hiding somewhere in there.
+And if you still can't find it, ask someone who loves you. They can often see it when you can't, like the back of your own head.
+**Memeable:** *Nobody is nothing. Some gifts just haven't been unwrapped.*
+
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
 
 ---
@@ -82,5 +89,6 @@ Pip
 - H4: Being a better person makes you more coscendent, or vice versa. Not always true; sometimes.
 - H5: Self-discipline, vision, aim, purpose, set for yourself. Rick's framing: women are often given the purpose of family; men tend to be wired toward outside missions, so need to find theirs.
 - H6 (2026-12-19): There will always be bullies; they're there to teach you, not frighten you. They don't know how to behave; that's their problem to learn, usually through consequences over time. You can teach them if you choose, but mostly learn from them. Don't be the bully. Learn you needn't be insulted, offended or afraid of words; physical bullying hurts but usually passes and creates evidence against them; most are mental bullies, which makes you stronger and them weaker. Later you may meet them changed, or see how small they look because you took a better path. A sad face with head tilted makes them feel small inside.
+- H7 (2026-12-19): Every kid is gifted; I never met a child who wasn't, but rarely one who knew how. They look at themselves and say I've got nothing, I am nothing.
 - H0: reserved.
 - Editor note H6: added "tell a trusted grown-up" for physical or ongoing bullying (kid-safety floor); softened "make them feel small" to a kind, sad smile and walking on. Rails: `BULLY_NE_THREAT_TO_ENDURE_ALONE`, `LEARN_FROM_NE_BECOME`, `WORDS_NE_WOUNDS_UNLESS_ALLOWED`.
