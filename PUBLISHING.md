@@ -9,8 +9,8 @@
 ## Before calling it 1.0
 1. **Read it with real kids.** NB first, then two or three other 9–12 year-olds with their grown-ups. Note where they get bored, laugh, argue or ask "what does that mean?"
 2. **Grown-up read.** A teacher or someone who works with children reads Parts Three and Four, Hypothesis 2 (love and marriage), 8 (little godlets), 19 (bodies), 26 (God) and 27 (death).
-3. **Validate the ebook** with EPUBCheck (the W3C checker) before any store upload.
-4. **More pictures.** 19 plates today; aim for one beside most hypotheses.
+3. **Validate the ebook** with EPUBCheck: done. Every build is checked automatically (0 errors, 0 warnings as of edition 1.2).
+4. **More pictures.** 27 plates as of edition 1.2; keep going until most hypotheses have one.
 5. **Licence the text.** The repo uses GPL-3.0, which is written for software. For a book, Creative Commons (e.g. CC BY-SA 4.0) is the usual open choice. Code can stay GPL.
 
 ## Decisions only Rick can make
