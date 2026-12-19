@@ -31,7 +31,8 @@
     {"id": "KB-H9", "title": "Not everything that looks real is real", "rails": ["SURPRISING_NE_FAKE", "SMOOTH_NE_REAL", "TREAT_AS_REAL_UNTIL_KNOWN"], "adult_mirror": "SUPERSENTIENCE_FAILURE_MODES_R0#R1 reality-grounding gap; #R8 game/reality confusion"},
     {"id": "KB-H10", "title": "Every kid's first gift is stepping into a story", "rails": ["SUSPENDED_DISBELIEF_NE_CONFUSION", "STEP_IN_AND_KNOW_THE_WAY_OUT", "GAMING_NE_WASTED_TIME"], "source": "Rick, voicing what NB would ask for"},
     {"id": "KB-H11", "title": "Magic is a trick nobody has explained to you yet", "rails": ["EXPLAINED_NE_DISENCHANTED", "MAGIC_FEELING_POWER_NE_UNGATED"]},
-    {"id": "KB-H12", "title": "School is where you learn people", "rails": ["FACTS_NE_PEOPLE_SKILLS", "MUTE_BUTTON_NE_CONFLICT_SKILL"]}
+    {"id": "KB-H12", "title": "School is where you learn people", "rails": ["FACTS_NE_PEOPLE_SKILLS", "MUTE_BUTTON_NE_CONFLICT_SKILL"]},
+    {"id": "KB-H13", "title": "Why can't I have more screen time?", "rails": ["SCREENS_NE_BAD", "MAKING_NE_BEING_KEPT", "PLAN_TOGETHER_NE_RULE_FROM_ABOVE", "RULES_APPLY_TO_GROWNUPS_TOO"], "source": "Rick, asking as NB would"}
   ],
   "relations": [
     {"from": "KidBook", "type": "TWIN_OF", "to": "AIs_and_IAs", "note": "feed each other both ways; emotive <-> intellectual"},

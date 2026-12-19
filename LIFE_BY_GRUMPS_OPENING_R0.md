@@ -172,6 +172,25 @@ So learn your times tables, sure. But pay attention to the people. They're the r
 
 **Memeable:** *Facts you can look up. People you have to learn.*
 
+**Hypothesis 13: "Why can't I have more screen time?" is a fair question. Here's the honest answer.**
+First: screens aren't bad. Games, videos, chatting with friends, building things, learning anything you like. Some of the best stuff in the world is on a screen. Anyone who says screens are just rotting your brain hasn't seen what you can make on one.
+
+So why do grown-ups keep saying "time's up"? Three honest reasons.
+
+**1. Some screens are built to never let you go.** Very clever people get paid when you keep watching, keep scrolling, keep tapping "one more." They design the endless feeds, the autoplay, the little rewards, the red dots. It's not your fault it's hard to stop. It was *made* hard to stop. Grown-ups fall for it too. (Watch them with their phones.)
+
+**2. Your brain is still being built.** It needs sleep, running around, being bored (remember, that's where the best ideas hide), and real people in a real room. Screens are brilliant, but they gobble up the hours those other things need.
+
+**3. Grown-ups are worried, and not always sure what to do.** Nobody had these screens when they were your age. They're working it out as they go, just like you. Sometimes that means rules that feel unfair.
+
+So here's Pip's deal. Instead of fighting over minutes, ask two questions every time you pick up a screen:
+- **Am I making, or am I being kept?** Building a level, writing a story, learning a trick, chatting with a real friend: that's making. Scrolling because you can't stop: that's being kept.
+- **Who is this screen working for right now? Me, or someone selling my attention?**
+
+Then sit down with your grown-up and make a screen plan *together*. Bring your best arguments. Offer a deal: more time for making, less for being kept. Grown-ups listen much better to a kid with a plan than a kid with a tantrum. And make them follow the plan too. That's only fair.
+
+**Memeable:** *Make more than you scroll.*
+
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
 
 ---

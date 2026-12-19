@@ -19,7 +19,7 @@ The book should answer the questions kids really ask, not only the ones grown-up
 | Am I normal? Why do I feel different? | ⬜ | KB-H16 candidate; links KB-H1 "you are allowed to be different" |
 | What if my friend stops being my friend? | ⬜ | KB-H17 candidate |
 | Why do grown-ups get so angry/tired/sad? | ⬜ | KB-H18 candidate; links Pip's letter |
-| Why can't I have more screen time / a phone? | ⬜ | KB-H19 candidate; links KB-H10 "the way back out" |
+| Why can't I have more screen time / a phone? | ✅ | KB-H13, CoGame 12 The Screen Deal |
 | My body is changing / where do babies come from? | ⬜ | Point to a trusted grown-up and good age-appropriate books; the book should say it's normal to ask, not explain it |
 | Why do I have to sleep? | ⬜ | Small one; good storylet |
 | Is it OK to eat animals? | ⬜ | Hypothesis stance: show the different views, don't pick |

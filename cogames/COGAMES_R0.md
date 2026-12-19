@@ -78,6 +78,13 @@ A grown-up gathers ten things: photos, short videos, news headlines, a voice mes
 
 Swap roles next time: you pick the ten things and test the grown-up. Grown-ups get fooled too. That's the point.
 
+## CoGame 12: The Screen Deal (tests KB-H13; the whole family plays)
+1. For three days, everyone in the house, grown-ups included, writes down each time they use a screen: **making** or **kept**?
+2. Compare notes at dinner. Who was kept the most? (It's often a grown-up.)
+3. Each person proposes one deal for the next week, like "an extra half hour for building my game, no scrolling after dinner."
+4. Vote. Write the deals on paper and stick them on the fridge.
+5. After a week, check: did the deals work? Change them if not. Rules that can be changed fairly are rules people actually keep.
+
 ---
 
 **Invent your own.** Every CoGame needs: a hypothesis it tests, a way to play, and a way to find out. Send new ones in through [FEEDBACK.md](../FEEDBACK.md).
