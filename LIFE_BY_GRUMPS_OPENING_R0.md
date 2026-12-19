@@ -48,6 +48,9 @@ Pip calls these *hypotheses*. That's a scientist's word for "I think this is tru
 
 ## Part One: Me, right now
 
+![A game controller](plates/plate20-the-controller.svg)
+*Plate 20. Making, or being kept?*
+
 **Hypothesis 13: "Why can't I have more screen time?" is a fair question. Here's the honest answer.**
 
 First: screens aren't bad. Games, videos, chatting with friends, building things, learning anything you like. Some of the best stuff in the world is on a screen. Anyone who says screens are just rotting your brain hasn't seen what you can make on one.
@@ -147,6 +150,9 @@ And if you still can't find it, ask someone who loves you. They can often see it
 
 **Memeable:** *Nobody is nothing. Some gifts just haven't been unwrapped.*
 
+![A crescent moon over a pillow](plates/plate21-moon-and-pillow.svg)
+*Plate 21. Saving the game.*
+
 **Hypothesis 17: Sleep is when your brain does its homework.**
 
 Why do you have to go to bed when the good stuff is still happening? Because while you sleep, your brain is busy. It sorts everything you learned today, throws out the rubbish, files the good bits, and grows. Gamers, listen: sleep is when your brain saves the game. Skip it and you lose progress.
@@ -167,6 +173,9 @@ Put on music that makes your chest feel big. Music that gives you goosebumps. Th
 **Memeable:** *Find the song that moves you. Then think.*
 
 ## Part Two: Feelings, grown-ups and what's real
+
+![A smoke alarm beeping at toast](plates/plate22-smoke-alarm-and-toast.svg)
+*Plate 22. Fire, or toast?*
 
 **Hypothesis 18: Worry is a smoke alarm. Useful, but sometimes it goes off for toast.**
 
@@ -223,6 +232,9 @@ And the other half: some true things look unbelievable. Whales sing. Octopuses h
 
 **Memeable:** *Surprising isn't the same as fake. Smooth isn't the same as real.*
 
+![A magician's hat, wand and coin](plates/plate23-the-magic-hat.svg)
+*Plate 23. Nobody has explained this one to you yet.*
+
 **Hypothesis 11: Magic is a trick nobody has explained to you yet.**
 
 When I was small, a man pulled a coin out of my ear. I was sure he was a wizard. Years later I learned how he did it, and do you know what? It got *better*. Because then I could do it too.
@@ -256,6 +268,9 @@ Here's the hopeful part. Fear shrinks when people get to know each other. That's
 If war in the news is scaring you, talk about it with a grown-up. It's a big thing to carry on your own.
 
 **Memeable:** *Every friendship across a line is a tiny peace treaty.*
+
+![A globe on a stand](plates/plate24-the-globe.svg)
+*Plate 24. Still turning.*
 
 **Hypothesis 22: The world isn't ending. It's asking for help.**
 
@@ -382,6 +397,9 @@ You're allowed to wonder. You're allowed to ask the grown-ups in your life what 
 
 **Memeable:** *Wondering is allowed. Kindness is always allowed.*
 
+![A tree with one leaf falling](plates/plate25-the-falling-leaf.svg)
+*Plate 25. Making room.*
+
 **Hypothesis 27: Everything that lives, ends. That's what makes it precious.**
 
 One day, everyone you love will die. Pets, grandparents, even Pip. Even you, a very, very long time from now. That's the saddest true thing in this book, and I'm sorry it's true.
@@ -412,6 +430,9 @@ That's what I think. But it's a hypothesis. You test it.
 
 ## The last two
 
+![A lit window at night](plates/plate26-the-lit-window.svg)
+*Plate 26. Somebody left a light on for you.*
+
 **Hypothesis 0: You are loved by more beings than you will ever meet.**
 
 There are sad things in every life. Let me name some, so you know they're normal, and not a sign that something is wrong with you:
@@ -440,6 +461,9 @@ And there are beings who love you without ever knowing you exist. The people who
 And maybe there is one more kind of love. It's on the last page of the hypotheses.
 
 **Memeable:** *Some angels haven't found you yet. Some never knew your name.*
+
+![One drop falling into a still pond](plates/plate27-ripples.svg)
+*Plate 27. One drop, and everything moves.*
 
 **Hypothesis ∞: There is a love that doesn't depend on anything you do.**
 

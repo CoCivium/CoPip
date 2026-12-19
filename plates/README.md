@@ -37,5 +37,13 @@ All plates are original drawings made by [make_plates.py](make_plates.py) (Pytho
 | 17 | ![Sandbox](plate17-the-sandbox.svg) *Everything big starts in a sandbox.* | KB-H8, CoGame 10 |
 | 18 | ![Moss the snail](plate18-moss-the-snail.svg) *Moss, nearly there.* | Storylet: Moss and the Hill |
 | 19 | ![The cage and the park](plate19-the-park.svg) *The cage, and the park.* | KB-H29, Rat Park |
+| 20 | ![A game controller](plate20-the-controller.svg) *Making, or being kept?* | KB-H13 |
+| 21 | ![A crescent moon over a pillow](plate21-moon-and-pillow.svg) *Saving the game.* | KB-H17 |
+| 22 | ![A smoke alarm beeping at toast](plate22-smoke-alarm-and-toast.svg) *Fire, or toast?* | KB-H18 |
+| 23 | ![A magician's hat, wand and coin](plate23-the-magic-hat.svg) *Nobody has explained this one to you yet.* | KB-H11 |
+| 24 | ![A globe on a stand](plate24-the-globe.svg) *Still turning.* | KB-H22 |
+| 25 | ![A tree with one leaf falling](plate25-the-falling-leaf.svg) *Making room.* | KB-H27 |
+| 26 | ![A lit window at night](plate26-the-lit-window.svg) *Somebody left a light on for you.* | KB-H0 |
+| 27 | ![One drop falling into a still pond](plate27-ripples.svg) *One drop, and everything moves.* | KB-H∞ |
 
 Want more pictures, nearly every page? Add a plate function, keep the style rules, and send it in.

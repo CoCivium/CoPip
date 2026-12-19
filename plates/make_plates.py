@@ -638,11 +638,12 @@ PLATES = [
 def main(out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    for i, (slug, title, fn) in enumerate(PLATES, 1):
+    from more_plates import NEW
+    for i, (slug, title, fn) in enumerate(PLATES + NEW, 1):
         p = Pen(20261219 + i)
         fn(p)
         (out / f"{slug}.svg").write_text(p.svg(title), encoding="utf-8")
-    print(len(PLATES), "plates")
+    print(len(PLATES) + len(NEW), "plates")
 
 
 if __name__ == "__main__":
