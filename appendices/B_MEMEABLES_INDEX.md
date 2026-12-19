@@ -23,3 +23,6 @@ Each memeable is meant to travel on its own and lead back to its combo. Share fr
 | Storylet | The Pawn at the Back | *One square at a time still gets you across.* |
 | Storylet | Wick | *Small lights matter most when the big ones fail.* |
 | Storylet | Lag the Glitch | *Sometimes the glitch is the door.* |
+| KB-H11 | Magic is a trick nobody has explained yet | *Explaining the magic doesn't kill it. It hands you the wand.* |
+| KB-H12 | School is where you learn people | *Facts you can look up. People you have to learn.* |
+| Storylet | The Magic Bus | *You can't mute people in real life. Lucky you.* |

@@ -150,6 +150,28 @@ Grown-ups can still do it a little, at the cinema, with the lights off. But most
 
 **Memeable:** *Step into the story. Remember the way back out.*
 
+**Hypothesis 11: Magic is a trick nobody has explained to you yet.**
+When I was small, a man pulled a coin out of my ear. I was sure he was a wizard. Years later I learned how he did it, and do you know what? It got *better*. Because then I could do it too.
+
+That's the secret of magic. Rainbows were magic, until someone worked out light. Flying was magic, until someone built a wing. Talking to someone on the other side of the world was magic, until telephones. The phone in your pocket would have looked like pure sorcery to your great-great-grandparents.
+
+You're growing up surrounded by things that feel like magic: machines that answer when you speak, pictures that make themselves, games that build worlds. Enjoy the wonder. Then ask the best question there is: **"How does it work?"** Every time you find out, you don't lose the magic. You *get* it.
+
+Just remember Hypothesis 8. Power that feels like magic still needs a sandbox first. The best wizards in every story are the careful ones.
+
+**Memeable:** *Explaining the magic doesn't kill it. It hands you the wand.*
+
+**Hypothesis 12: School isn't mostly where you learn stuff. It's where you learn people.**
+Why do you have to go to school? Honestly, partly so grown-ups can go to work. But that's not the main reason.
+
+These days you can learn almost any fact from a screen in seconds. What you can't learn from a screen is *people*. How to make a friend. How to lose one and make up again. How to share a table with someone you don't like. How to work in a team when one person won't do anything and another wants to do everything. How to stand up for someone. How to be the new kid. How to sit next to a bully and not become one.
+
+Maybe one day a magic bus full of virtual-reality machines will pick you up from the driveway, and you'll learn with kids from all over the world without leaving home. That might be brilliant. But it won't be quite the same. In a game you can mute the annoying kid. In a real playground you can't, so you have to learn to sort it out. That's the part school is secretly for, and it's the part you'll use every day for the rest of your life.
+
+So learn your times tables, sure. But pay attention to the people. They're the real lesson.
+
+**Memeable:** *Facts you can look up. People you have to learn.*
+
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
 
 ---

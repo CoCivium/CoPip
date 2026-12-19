@@ -75,4 +75,23 @@ The game makers had a meeting. Then they made an announcement: *Lag is not a bug
 
 ---
 
+## The Magic Bus
+Every morning, the Magic Bus floated up the driveway and opened its doors with a soft *whoosh*. Inside were rows of comfy seats, each with a shiny headset. Put one on, and you were at school, any school, anywhere: a coral reef classroom, a lesson on the Moon, a castle library. Tilly loved it.
+
+The best part? If anyone was annoying, you could press a little button, and *poof*, they went quiet. Tilly pressed it a lot. Especially for a boy called Ollo, who asked too many questions and laughed like a goose.
+
+One morning the Magic Bus broke down. Right at the end of Tilly's street. Everyone had to get off and wait on the pavement, in real life, with no headsets and no mute buttons. It was cold. It started to rain.
+
+And there was Ollo, standing next to her, without an umbrella, honking his goose laugh at a puddle.
+
+Tilly couldn't mute him. So, for the first time, she *listened* to him. He was laughing because the puddle looked exactly like a map of Australia. She looked. It did. She laughed too. Then he asked her a question, and she answered, and she asked him one back.
+
+By the time the repair truck came, they'd invented a whole game about puddle-countries, with rules and a national anthem.
+
+The next morning, the Magic Bus was fixed. Tilly put on her headset. Then she took it off again, walked down the aisle, and sat next to Ollo.
+
+**Memeable:** *You can't mute people in real life. Lucky you.* (tests KB-H12)
+
+---
+
 **Write your own storylet.** A small somebody. A huge challenge. Big eyes. A sad face at the start, a big smile at the end, and a twist that the reader saw coming before the character did. Send it in through [FEEDBACK.md](../FEEDBACK.md).

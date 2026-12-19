@@ -9,10 +9,11 @@ Working title: *Life By Grumps*. Status: R0 working draft, not a released book.
 ## Start here
 - [Ebook structure](EBOOK_STRUCTURE.md) · [Foreword](FOREWORD.md) · [Appendices](appendices/) (Appendix A says honestly how the book was made)
 - [Book overview](BOOK_README.md)
-- [Pip's opening letter + Things You Need To Know (KB-H0..H10)](LIFE_BY_GRUMPS_OPENING_R0.md)
+- [Pip's opening letter + Things You Need To Know (KB-H0..H12)](LIFE_BY_GRUMPS_OPENING_R0.md)
 - [Combo hypotheses with memeables: 48 atoms, 999 slots, 10 written](combos/COMBOS_WRITTEN_R0.md)
 - [CoGames and CoPlay: learning games, starting with The Gift Hunt](cogames/COGAMES_R0.md)
 - [Storylets: tiny stories, big eyes, big challenges](storylets/STORYLETS_R0.md)
+- [Questions kids actually ask: what's covered, what's next](QUESTIONS_KIDS_ASK.md)
 - [Plates: retro pen-and-ink pictures](plates/README.md)
 - [CoAll relationals (JSON)](KIDBOOK_COALL_RELATIONALS_R0.json)
 - [Rails + twin-book and FU crosswalk](KIDBOOK_COALL_RAILS_CROSSWALK_R0.md)
