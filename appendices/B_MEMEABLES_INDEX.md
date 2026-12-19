@@ -27,3 +27,19 @@ Each memeable is meant to travel on its own and lead back to its combo. Share fr
 | KB-H12 | School is where you learn people | *Facts you can look up. People you have to learn.* |
 | Storylet | The Magic Bus | *You can't mute people in real life. Lucky you.* |
 | KB-H13 | Why can't I have more screen time? | *Make more than you scroll.* |
+| KB-H14 | Nobody is normal. Everybody is checking. | *Normal is a place nobody actually lives.* |
+| KB-H15 | Friends can drift, and it's nobody's fault. | *A friendship that ends was still a friendship.* |
+| KB-H16 | When grown-ups shout, it's usually not about you. | *Big feelings spill on whoever's nearest.* |
+| KB-H17 | Sleep is when your brain does its homework. | *Sleep is when your brain saves the game.* |
+| KB-H18 | Worry is a smoke alarm. Useful, but sometimes it goes off for toast. | *Is it fire, or is it toast?* |
+| KB-H19 | Every question about bodies is a normal question. | *No body question is a silly question.* |
+| KB-H20 | Life isn't fair. That's why you're here. | *Unfair is the bit of the world that's still unfinished.* |
+| KB-H21 | People fight when they're scared. Wars are fear, grown big. | *Every friendship across a line is a tiny peace treaty.* |
+| KB-H22 | The world isn't ending. It's asking for help. | *Hope is a verb.* |
+| KB-H23 | Good people disagree about big things. Like eating animals. | *You can disagree and still sit at the same table.* |
+| KB-H24 | The robots won't take your place. They'll change what your place is. | *Some of your future jobs don't have names yet.* |
+| KB-H25 | Are synths alive? Nobody knows yet, and that's an honest answer. | *When you don't know if something can feel, be kind anyway.* |
+| KB-H26 | Is God real? People have wondered for as long as there have been people. | *Wondering is allowed. Kindness is always allowed.* |
+| KB-H27 | Everything that lives, ends. That's what makes it precious. | *It's precious because it ends.* |
+| KB-H28 | What are you for? Finding out is the whole adventure. | *Nobody hands you your why. You get to find it.* |
+| KB-H29 | Sometimes it's the cage that makes the habit. | *Don't just fight the habit. Change the cage.* |

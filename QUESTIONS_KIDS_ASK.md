@@ -10,23 +10,25 @@ The book should answer the questions kids really ask, not only the ones grown-up
 | Is magic real? | ✅ | KB-H11 |
 | Is this real or fake? | ✅ | KB-H9 |
 | Why do people get married / divorced? | ✅ | KB-H2 |
-| What will the future be like? Will robots take over? | 🟡 | KB-H8; needs a calmer "will there be jobs for me?" page |
-| Why do people die? What happens after? | 🟡 | KB-C004 touches it; needs its own gentle hypothesis (CoCivium already has the "Little While" seed) |
-| Is God real? | 🟡 | Earlier manuscript chapter on G_d; to rework in Pip's voice |
-| Why isn't life fair? Why are some people poor? | ⬜ | KB-H13 candidate |
-| Why do people fight and have wars? | ⬜ | KB-H14 candidate |
-| Is the world going to end? (climate, news worries) | ⬜ | KB-H15 candidate: worry vs action |
-| Am I normal? Why do I feel different? | ⬜ | KB-H16 candidate; links KB-H1 "you are allowed to be different" |
-| What if my friend stops being my friend? | ⬜ | KB-H17 candidate |
-| Why do grown-ups get so angry/tired/sad? | ⬜ | KB-H18 candidate; links Pip's letter |
+| What will the future be like? Will robots take over? | ✅ | KB-H24, KB-H8 |
+| Why do people die? What happens after? | ✅ | KB-H27 |
+| Is God real? | ✅ | KB-H26 |
+| Why isn't life fair? Why are some people poor? | ✅ | written (see book) |
+| Why do people fight and have wars? | ✅ | written (see book) |
+| Is the world going to end? (climate, news worries) | ✅ | written (see book) |
+| Am I normal? Why do I feel different? | ✅ | written (see book) |
+| What if my friend stops being my friend? | ✅ | written (see book) |
+| Why do grown-ups get so angry/tired/sad? | ✅ | written (see book) |
 | Why can't I have more screen time / a phone? | ✅ | KB-H13, CoGame 12 The Screen Deal |
-| My body is changing / where do babies come from? | ⬜ | Point to a trusted grown-up and good age-appropriate books; the book should say it's normal to ask, not explain it |
-| Why do I have to sleep? | ⬜ | Small one; good storylet |
-| Is it OK to eat animals? | ⬜ | Hypothesis stance: show the different views, don't pick |
-| Why do I worry so much? | ⬜ | Links KB-C002 feelings are weather; suggest talking to trusted grown-ups |
-| What am I for? Why am I here? | 🟡 | KB-H5; maybe the closing hypothesis |
-| Are synths alive? Do they have feelings? | 🟡 | Appendix H; deserves a kid-honest page: "nobody knows yet" |
+| My body is changing / where do babies come from? | ✅ | KB-H19. Point to a trusted grown-up and good age-appropriate books; the book should say it's normal to ask, not explain it |
+| Why do I have to sleep? | ✅ | KB-H17 |
+| Is it OK to eat animals? | ✅ | KB-H23 |
+| Why do I worry so much? | ✅ | KB-H18 |
+| What am I for? Why am I here? | ✅ | KB-H28 (closing) |
+| Are synths alive? Do they have feelings? | ✅ | KB-H25 |
 
 Rails: `REAL_QUESTION_NE_ADULT_PREFERRED_QUESTION`, `UNANSWERED_NE_FORBIDDEN`, `NOBODY_KNOWS_YET_IS_AN_ANSWER`.
 
 Kids: if your question isn't here, send it in through [FEEDBACK.md](FEEDBACK.md). It's probably the most important one.
+
+| Why do people get hooked on things? | ✅ | KB-H29 Rat Park |

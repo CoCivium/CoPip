@@ -574,6 +574,44 @@ def p_snail(p):
     p.ell(cx + 38, cy + 2, 5, 3, 0, 180, w=1.4)
 
 
+def p_park(p):
+    frame(p)
+    p.ground(380, 40, 560)
+    p.line([(300, 60), (300, 400)], w=1.0, amp=2.0, double=False, op=0.5)
+    cage = [(80, 230), (220, 230), (220, 370), (80, 370)]
+    p.fill(cage, WASH, 0.35)
+    p.poly(cage, w=2.4)
+    for x in range(94, 220, 14):
+        p.line([(x, 230), (x, 370)], w=1.4)
+    p.line([(80, 230), (150, 205), (220, 230)], w=2)
+    for bx in (110, 180):
+        p.poly([(bx - 8, 330), (bx + 8, 330), (bx + 8, 368), (bx - 8, 368)], w=1.4)
+    p.hatch([(172, 345), (188, 345), (188, 368), (172, 368)], 90, 3, 0.9)
+    p.ell(140, 360, 14, 8, w=1.8)
+    p.ell(127, 354, 5, 5, w=1.4)
+    p.line([(154, 360), (168, 366)], w=1.2)
+    hill = [(320, 380), (380, 320), (460, 300), (540, 330), (560, 380)]
+    p.line(hill, w=1.8)
+    p.hatch(hill + [(560, 380), (320, 380)], 30, 10, 0.6)
+    p.ell(400, 362, 22, 18, 180, 360, w=2.2)
+    p.fill(p.ell_pts(400, 362, 12, 10, 180, 360), INK, 0.85)
+    p.ell(500, 250, 34, 34, w=2.2)
+    for a in range(0, 360, 45):
+        c, s_ = math.cos(math.radians(a)), math.sin(math.radians(a))
+        p.line([(500, 250), (500 + c * 34, 250 + s_ * 34)], w=1.1)
+    p.line([(500, 250), (500, 300)], w=2)
+    p.ell(450, 372, 9, 9, w=1.6)
+    p.hatch(p.ell_pts(450, 372, 9, 9), 45, 3, 0.8)
+    for (mx, my, flip) in [(350, 364, 1), (520, 368, -1), (470, 316, 1)]:
+        p.ell(mx, my, 12, 7, w=1.6)
+        p.ell(mx + flip * 11, my - 5, 4, 4, w=1.2)
+        p.line([(mx - flip * 12, my), (mx - flip * 24, my - 8)], w=1.0)
+    p.ell(400, 140, 28, 28, w=1.6)
+    for a in range(0, 360, 30):
+        c, s_ = math.cos(math.radians(a)), math.sin(math.radians(a))
+        p.line([(400 + c * 36, 140 + s_ * 36), (400 + c * 50, 140 + s_ * 50)], w=1.2)
+
+
 PLATES = [
     ("plate01-the-pip", "A pip in the soil, sprouting", p_seed),
     ("plate02-the-music-horn", "An old horn record player with notes floating out", p_horn),
@@ -593,6 +631,7 @@ PLATES = [
     ("plate16-the-lantern", "A glowing lantern with a little gear inside", p_lantern),
     ("plate17-the-sandbox", "A sandcastle in a sandbox, with a little gate in the fence beside it", p_sandbox),
     ("plate18-moss-the-snail", "A small snail with big eyes near the top of a hill, a silver trail behind, the sea far off", p_snail),
+    ("plate19-the-park", "A small bare cage on one side; on the other, an open garden with tunnels, a ball and a wheel", p_park),
 ]
 
 
