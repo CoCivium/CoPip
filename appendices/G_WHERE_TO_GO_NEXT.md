@@ -15,6 +15,7 @@ A living nonfiction book for adults, by Rick Ballard with AI-assisted editorial 
 | KB-C003 The Grown-ups Who Got It Wrong | 19 The burden of remembering |
 | KB-C008 The Strangest New Friend | 11 Alien presence · 14 What is an IA? · 23 Building the alien |
 | KB-H2 Love is big; promises should fit | 21 Safe haven, unreliable rule |
+| KB-H8 Little godlets · KB-H9 Real or made? | 22 The observer and the observed · 23 Building the alien; and the draft [threat register](https://github.com/CoCivium/CoCivium/blob/main/docs/Strategy/SUPERSENTIENCE_FAILURE_MODES_R0.md) (grown-ups only, read together) |
 
 ## FU (Ficus Unbound)
 FU is CoCivium's open, local-first IA: an intelligent agent people can run on their own machine, read, correct, carry away and fork. It keeps receipts, says what it hasn't checked, and only makes proposals; a human decides. Kids: use FU only with a parent or trusted grown-up beside you. Start at the [FUBar research entrance](https://github.com/CoCivium/CoCivium/blob/main/docs/Public/LastPhD/20261214/fubar-r0.md) or the [FU readme](https://github.com/CoCivium/CoCivium/tree/main/fu).

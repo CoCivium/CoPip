@@ -118,6 +118,22 @@ And here's something that might surprise you: grown-ups need sandboxes too. Ever
 
 **Memeable:** *Dream in the sandbox. Grow through the gates.*
 
+**Hypothesis 9: Not everything that looks real is real. And not everything that's real looks it.**
+You're growing up with voices, videos, pictures and even "friends" that might be made by machines. Some look so real you can't tell. That's not your fault. Even grown-ups get fooled every day.
+
+Here's a funny thing: clever machines have the very same problem, the other way round. They never see the real world at all, only pictures and words *about* it. So they have to keep asking us, "Is this real? What does it feel like?" You're checking whether things are real from the outside. They're checking from the inside. You need each other.
+
+So here's how to be a reality detective:
+- **Ask where it came from.** Who made this? How do they know?
+- **Check it two other ways.** A real thing usually shows up in more than one place.
+- **Notice how it makes you feel.** Fakes are often built to make you very scared, very angry or very excited, fast. A big feeling in a hurry is a clue to slow down.
+- **Ask a person you trust, face to face.** Real people in the real room are still the best reality check there is.
+- **Remember the game rule.** If you're not sure whether something is a game or real life, treat it as real until you know. Being gentle with a game costs nothing. Being careless with something real can cost a lot.
+
+And the other half: some true things look unbelievable. Whales sing. Your body is mostly empty space. There may be minds out there stranger than any story. Don't call something fake just because it's surprising. Check it.
+
+**Memeable:** *Surprising isn't the same as fake. Smooth isn't the same as real.*
+
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
 
 ---

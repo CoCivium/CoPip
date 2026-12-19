@@ -67,6 +67,15 @@ Think of one big change you'd love to make to your home, school or town. Then wa
 
 Every gate you go back through counts as a win. That's the point of gates.
 
+## CoGame 11: Real or Made? (tests KB-H9; play with a grown-up)
+A grown-up gathers ten things: photos, short videos, news headlines, a voice message, a "fact." Some are real, some are made by people or machines to look real, and some are true but sound made up.
+1. For each one, guess: **real, made, or real-but-weird?**
+2. Before checking, say *why* you think so. What clue did you use?
+3. Check together: where did it come from? Can you find it two other ways?
+4. Score a point for every right answer, and a bonus point for every good clue, even if your guess was wrong.
+
+Swap roles next time: you pick the ten things and test the grown-up. Grown-ups get fooled too. That's the point.
+
 ---
 
 **Invent your own.** Every CoGame needs: a hypothesis it tests, a way to play, and a way to find out. Send new ones in through [FEEDBACK.md](../FEEDBACK.md).
