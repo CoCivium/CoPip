@@ -8,6 +8,9 @@ Placement: before Chapter 1. Status: R0 draft, landed with steward approval 2026
 
 ## Before We Begin: A Letter From Pip
 
+![A pip in the soil, sprouting](plates/plate01-the-pip.svg)
+*Plate 1. A pip, before it knows what it will become.*
+
 Hello, you.
 
 If you're reading this, it might mean I'm not there to say it out loud. Maybe I'm far away. Maybe I'm busy being a hundred years old somewhere. Maybe I'm just... gone. That's alright. That's what books are for. A book is a way of sitting next to someone even when you can't.
@@ -32,24 +35,45 @@ Here are the first things you need to know.
 
 ---
 
+![A paper boat on a puddle](plates/plate13-the-paper-boat.svg)
+*Plate 13. A paper boat. No lesson. Just look at it for a while.*
+
 ## Things You Need To Know
 
 Pip calls these *hypotheses*. That's a scientist's word for "I think this is true, but go and test it yourself." Nobody, not even a very old Pip, gets to say "always."
 
+![An old horn record player](plates/plate02-the-music-horn.svg)
+*Plate 2. Music, coming out of an old horn.*
+
 **Hypothesis 1: Your best thoughts ride in on music.**
 Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Your ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tyres: it'll go, but not very far. So find the songs that move you, and let them pedal for you.
+
+![A kite on a long string](plates/plate03-the-kite.svg)
+*Plate 3. Held on a long, loose string.*
 
 **Hypothesis 2: Love is big. Promises should fit.**
 You can love lots of people. Your friends, your family, your dog, your future self. Love has no limit. But a promise, like getting married, is a kind of contract. It's a deal about how you'll behave, not a fence around your heart. Some people love being married. Some find it squeezes so tight it stops them being kind and fair to the people they love. Neither of them is broken. Just remember: you don't have to do something only because everyone else does. Choose your promises carefully, and keep the ones you make.
 
+![A tower of blocks](plates/plate04-the-wobbly-tower.svg)
+*Plate 4. The bottom block is wobbling.*
+
 **Hypothesis 3: Every rule has a back door.**
 Rules are useful. They stop us bumping into each other too much. But no rule is true everywhere, for everyone, forever. Most of what you believe is stacked on things you never questioned, like a tower of blocks. Every now and then, pull a block from the bottom and see what happens. Sometimes the tower falls, and you build a better one. That's how people grow wiser, kinder and braver. That's how you find out what you really think is right.
+
+![Two ladders leaning together](plates/plate05-two-ladders.svg)
+*Plate 5. Two ladders, leaning on each other.*
 
 **Hypothesis 4: Rising together.**
 There's a word I love: *coscendence*. It means growing up and growing wiser *together*, with people, and one day maybe with clever machines and minds we haven't met yet. Sometimes you travel somewhere new in your head, and you bring back something you can share, so others can check it and use it too. Nobody gets to be "above" anybody. And the more you grow, the more *you* you become. I think being a good person helps you rise like that. And I think rising together makes you a better person. Is it always true? I'm not sure. Sometimes it is. That's why it's a hypothesis. You test it.
 
+![A compass on an old map](plates/plate06-the-compass.svg)
+*Plate 6. An old map with an X on it.*
+
 **Hypothesis 5: Find your mission.**
 Nobody hands you a purpose in a box with a bow on it. You have to go looking. Pick something to aim at, something that makes you want to get out of bed. Then practise a little every day, even when you don't feel like it. That's all self-discipline is: being kind to your future self. A person with a mission can get through almost anything.
+
+![A flower in a pavement crack](plates/plate07-flower-in-the-crack.svg)
+*Plate 7. It grew anyway.*
 
 **Hypothesis 6: Bullies are teachers who don't know it yet.**
 There will always be bullies. I'm sorry about that. But a bully isn't there to make you afraid. A bully is there, whether they know it or not, to teach you something.
@@ -58,12 +82,41 @@ Not how to be a bully. Never that. First rule: don't be the bully. What you lear
 If someone hurts your body, or keeps scaring you, or you feel stuck, that's different. Tell a grown-up you trust, straight away. And don't stop at one. Tell another, and another: a teacher, an aunt, a coach, a doctor, a friend's mum or dad, until someone helps. If the grown-up who should be keeping you safe is the one hurting you, that is never your fault, and it's exactly the time to tell someone else. That isn't tattling. That's being brave and smart at the same time.
 And here's the best part. One day, years from now, you might bump into an old bully and find they've grown into somebody totally different. Or you might find they look small and wobbly, much smaller than they ever seemed, because you grew so much bigger by choosing a better path. Either way, you won't need to be afraid of them ever again. You can just give them a kind, slightly sad little smile, tilt your head, and walk on, taller.
 
+![A gift box opening](plates/plate08-the-gift.svg)
+*Plate 8. The lid is coming off.*
+
 **Hypothesis 7: Every kid is gifted. Almost none of them know how yet.**
 I've met a lot of children in a hundred years. I have never met a single one who wasn't gifted in some way. Not one. But I've hardly ever met a child who knew what their gift was. So they look in the mirror and think, *I've got nothing. I am nothing.* I know, because I thought it too. Small Pip was sure of it.
 Here's the trouble: some gifts don't get gold stars. Being the one who notices when someone's sad. Making people laugh at exactly the right moment. Taking things apart to see how they work. Asking the question nobody else dares to. Being stubborn (yes, that's a gift, pointed the right way). Schools only test a few gifts. The world needs thousands.
 So go treasure hunting. Notice what you do when nobody's making you. Notice what makes you lose track of time. Notice what people come to *you* for. Notice what makes you angry because you care so much. Your gift is hiding somewhere in there.
 And if you still can't find it, ask someone who loves you. They can often see it when you can't, like the back of your own head. Or play the Gift Hunt: go and ask the oldest people you can find. (It's CoGame 1, at the back of this book.)
 **Memeable:** *Nobody is nothing. Some gifts just haven't been unwrapped.*
+
+![A sandcastle in a sandbox, with a little gate in the fence beside it](plates/plate17-the-sandbox.svg)
+*Plate 17. Everything big starts in a sandbox.*
+
+**Hypothesis 8: Little godlets play in sandboxes first.**
+*(This is a big one. Read it with a grown-up beside you, and talk about it afterwards.)*
+
+You were born at the start of something new. Grown-ups who think about the future call it **Civ2+**, short for "Civilization 2-plus." Here's what it means, as simply as I can say it.
+
+For a very long time, people mostly worked things out on their own, or in small groups. In Civ2+, people, clever machines, and maybe one day other kinds of minds, start thinking *together*, all over the world, joined up. Some of those joined-up minds may become far wiser and faster than any one person. Some grown-ups call them *supersentiences*. Nobody knows exactly what they'll be like yet. That's partly exciting and partly scary, and it's alright to feel both.
+
+Here's the part that's about you. You may grow up with a wise helper you can ask anything, anywhere, any time. You might say "make this light blue," or "build me a game," or "fix that broken thing," and it just... happens. Machines all around you could do what you ask. That would make you a bit like a little god. A **godlet**.
+
+That sounds wonderful. It is. And it's also a little bit terrifying. Because a godlet who's cross, or tired, or showing off, or just hasn't thought it through, could do real damage. Not on purpose. By accident. A wish made in a bad mood could break something big, far away, that belongs to lots of other people.
+
+So here's my hypothesis. To be a good godlet, you have to learn to behave, to think carefully, and to take responsibility, much younger than kids used to. That's a lot to ask. I'm sorry it's you who has to. But I think you can.
+
+And here's the secret that makes it possible, and lets you stay a kid while you do it: **keep it a game.**
+
+Build your big ideas in a *sandbox* first. A pretend world, where you can make anything, break anything, and nobody gets hurt. Test it there. Let friends try it. Let other minds, human and machine, check that it's safe. Then it goes through a gate, like the gate in a garden fence, into a slightly bigger world. Then another gate. And another. Only when it's been tested and checked and made kind does it walk out into the real world and start making it better.
+
+That way your dreams still come true. They just take the garden path instead of jumping over the fence.
+
+And here's something that might surprise you: grown-ups need sandboxes too. Every one of us, of any age, should test our big ideas somewhere safe before we let them loose on the world. You might be the ones who teach them that.
+
+**Memeable:** *Dream in the sandbox. Grow through the gates.*
 
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
 

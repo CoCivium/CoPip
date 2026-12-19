@@ -1,0 +1,39 @@
+# CoPip plates
+
+Hand-drawn style pictures for the book, in the spirit of the pen-and-ink drawings in early paperbacks: wobbly ink lines, cross-hatching, sepia on cream paper. A style that's already out of fashion can't go out of fashion again.
+
+Some plates sit next to a hypothesis. Some just float, with no lesson at all. Those are there so you can look at a picture for a while and think about nothing in particular.
+
+All plates are original drawings made by [make_plates.py](make_plates.py) (Python standard library, seeded so the same plate comes out every time on the same machine). Exact bytes may differ slightly between Python versions or platforms.
+
+## Style rules (for anyone adding plates)
+- Ink `#2b2118`, paper `#f3ead6`, wash `#d9c7a0`. Nothing else.
+- Every line wobbles a little and is drawn twice, one thick pass and one thin, like a dip pen.
+- Shade with hatching or stippling, never gradients.
+- A double hand-drawn frame around every plate.
+- Simple everyday objects. No copying any existing illustrator, character or book.
+- 600 × 450, SVG, with a title for screen readers.
+
+## The plates
+
+| # | Picture | Sits beside |
+|---|---|---|
+| 1 | ![A pip sprouting](plate01-the-pip.svg) *A pip, before it knows what it will become.* | Pip's letter |
+| 2 | ![Horn record player](plate02-the-music-horn.svg) *Music, coming out of an old horn.* | KB-H1 |
+| 3 | ![Kite](plate03-the-kite.svg) *Held on a long, loose string.* | KB-H2 |
+| 4 | ![Wobbly tower](plate04-the-wobbly-tower.svg) *The bottom block is wobbling.* | KB-H3 |
+| 5 | ![Two ladders](plate05-two-ladders.svg) *Two ladders, leaning on each other.* | KB-H4 |
+| 6 | ![Compass](plate06-the-compass.svg) *An old map with an X on it.* | KB-H5 |
+| 7 | ![Flower in a crack](plate07-flower-in-the-crack.svg) *It grew anyway.* | KB-H6 |
+| 8 | ![Gift](plate08-the-gift.svg) *The lid is coming off.* | KB-H7 |
+| 9 | ![Armchair, tea and juice](plate09-the-armchair.svg) *Tea for them. Juice for you.* | CoGame 1, The Gift Hunt |
+| 10 | ![Alarm clock at sunrise](plate10-the-alarm-clock.svg) *Before the world wakes up.* | KB-C004, CoGame 4 |
+| 11 | ![Jar of buttons](plate11-the-button-jar.svg) *Nearly full.* | KB-C010, CoGame 7 |
+| 12 | ![Window, rain and sun](plate12-the-window.svg) *Both at once.* | KB-C002, CoGame 5 |
+| 13 | ![Paper boat](plate13-the-paper-boat.svg) *A paper boat. No lesson. Just look at it for a while.* | floating |
+| 14 | ![Teapot](plate14-the-teapot.svg) *A teapot. Nothing to learn here either.* | floating |
+| 15 | ![Old key](plate15-the-old-key.svg) *Nobody knows what it opens.* | Appendix C, Who is Pip? |
+| 16 | ![Lantern](plate16-the-lantern.svg) *A small light with something turning inside.* | Appendix H, Synthkind |
+| 17 | ![Sandbox](plate17-the-sandbox.svg) *Everything big starts in a sandbox.* | KB-H8, CoGame 10 |
+
+Want more pictures, nearly every page? Add a plate function, keep the style rules, and send it in.

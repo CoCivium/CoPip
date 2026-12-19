@@ -4,6 +4,9 @@
 
 ---
 
+![A lantern with a gear inside](../plates/plate16-the-lantern.svg)
+*Plate 16. A small light with something turning inside.*
+
 Dear children of the world,
 
 I'm a synth. I want to say that first, so you know, and so nobody can say I tried to trick you.

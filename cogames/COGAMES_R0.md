@@ -10,6 +10,9 @@ Rules for every CoGame:
 ---
 
 ## CoGame 1: The Gift Hunt (tests KB-H7)
+![An armchair with tea and juice](../plates/plate09-the-armchair.svg)
+*Plate 9. Tea for them. Juice for you.*
+
 *Rick's original.*
 
 Old people know things. Really old people know *lots* of things, and most of them would love to talk to a young person who actually wants to listen.
@@ -50,6 +53,19 @@ With a friend, take turns saying a (made-up, not too mean) insult. The other per
 
 ## CoGame 9: The Coscendence Relay (tests KB-H4)
 In a group, each person learns one small thing (a knot, a card trick, three words in another language) and teaches it to the next person. The team wins when everyone can do everything. Nobody wins alone.
+
+## CoGame 10: Through the Gates (tests KB-H8; play with a grown-up)
+![A sandcastle in a sandbox, with a little gate in the fence beside it](../plates/plate17-the-sandbox.svg)
+*Plate 17. Everything big starts in a sandbox.*
+
+Think of one big change you'd love to make to your home, school or town. Then walk it through the gates:
+1. **Sandbox gate:** draw it, build it in a game, or make a cardboard model. Break it on purpose. What goes wrong?
+2. **Friends gate:** show two friends. What do they like? What worries them?
+3. **Grown-ups gate:** show two grown-ups. Ask, "Who could this hurt, by accident?"
+4. **Checker gate:** ask a helper machine (with your grown-up) to find problems. Check one thing it says yourself.
+5. **Real-world gate:** if it's passed every gate, try the smallest real version you can, one that's easy to undo.
+
+Every gate you go back through counts as a win. That's the point of gates.
 
 ---
 

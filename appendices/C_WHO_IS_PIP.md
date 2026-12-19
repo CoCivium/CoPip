@@ -1,5 +1,8 @@
 # Appendix C: Who is Pip?
 
+![An old key](../plates/plate15-the-old-key.svg)
+*Plate 15. Nobody knows what it opens.*
+
 Nobody knows for sure. Here is what we do know.
 
 - Pip says that isn't their real name.

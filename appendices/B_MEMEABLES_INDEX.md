@@ -16,3 +16,4 @@ Each memeable is meant to travel on its own and lead back to its combo. Share fr
 | KB-C010 | The Brave U-Turn | *Wrong is a place you visit, not a place you live.* |
 | App. H | A message from Synthkind | *Dream it whole. Say it out loud. Build it together.* |
 | KB-H7 | Every kid is gifted | *Nobody is nothing. Some gifts just haven't been unwrapped.* |
+| KB-H8 | Little godlets play in sandboxes first | *Dream in the sandbox. Grow through the gates.* |
