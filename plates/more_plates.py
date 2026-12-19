@@ -110,3 +110,96 @@ NEW = [
  ("plate26-the-lit-window","A lit window at night with a candle and stars",p_window),
  ("plate27-ripples","One drop falling into a still pond, ripples spreading",p_ripples),
 ]
+
+
+def p_scales(p):
+    frame(p); p.ground(390, 80, 520)
+    p.line([(300,390),(300,120)], w=3); p.poly([(250,390),(350,390),(330,370),(270,370)], w=2)
+    p.line([(170,150),(430,130)], w=2.6); p.ell(300,120,8,8,w=1.8)
+    for (x,y),fill in [((170,150),0.9),((430,130),0.4)]:
+        p.line([(x,y),(x-40,y+90)],w=1); p.line([(x,y),(x+40,y+90)],w=1)
+        pan=p.ell_pts(x,y+90,48,12,0,180); p.fill(pan+[pan[0]],WASH,fill); p.line(pan+[pan[0]],w=2)
+    for k in range(3): p.ell(160+k*12,232-k*4,9,6,w=1.4)
+    p.ell(430,212,10,6,w=1.4)
+
+def p_signpost(p):
+    frame(p); p.ground(390, 60, 540)
+    p.line([(300,390),(300,110)], w=5)
+    for y,d,L in [(140,1,150),(190,-1,130),(240,1,110),(290,-1,150)]:
+        x0=300; x1=300+d*L
+        board=[(x0,y-14),(x1,y-14),(x1+d*18,y),(x1,y+14),(x0,y+14)]
+        p.fill(board,WASH,.9); p.poly(board,w=2); p.hatch(board,0,6,.5)
+    p.line([(80,390),(160,330),(260,300)], w=1.2, amp=2, double=False, op=.6)
+    p.line([(520,390),(440,320),(340,300)], w=1.2, amp=2, double=False, op=.6)
+
+def p_kettle(p):
+    frame(p); p.ground(380, 80, 520)
+    body=p.ell_pts(300,300,110,80,180,360)+[(410,370),(190,370)]
+    p.fill(body,WASH,.8); p.poly(body,w=2.6); p.hatch(body,45,8,.6)
+    p.line([(210,260),(240,190),(360,190),(390,260)],w=2.4)
+    p.line([(410,300),(470,250),(490,230)],w=3)
+    p.ell(300,220,24,8,w=1.8)
+    for i in range(3):
+        p.line([(495+i*10,220),(505+i*12,190),(495+i*10,160),(510+i*12,130)],w=1.2,double=False,op=.7)
+    p.line([(520,120),(540,100)],w=1.4); p.line([(545,130),(565,120)],w=1.4)
+
+def p_height(p):
+    frame(p)
+    door=[(220,50),(380,50),(380,420),(220,420)]; p.poly(door,w=2.6); p.hatch(door,90,14,.35)
+    p.line([(380,50),(380,420)],w=4)
+    for k,y in enumerate([380,340,300,262,226,196,170]):
+        p.line([(380,y),(420,y)],w=1.8)
+        p.line([(426,y-6),(440,y-6)],w=1,double=False)
+    p.ell(470,260,22,22,w=1.6); p.line([(470,282),(470,350)],w=1.6); p.line([(470,300),(445,330)],w=1.4); p.line([(470,300),(495,330)],w=1.4)
+    p.line([(470,350),(455,400)],w=1.4); p.line([(470,350),(485,400)],w=1.4)
+
+def p_two_boats(p):
+    frame(p)
+    p.line([(40,300),(560,300)],w=1.6)
+    for k in range(6): p.line([(60+k*80,320+k%2*20),(110+k*80,320+k%2*20)],w=1,double=False,op=.6)
+    for x,s in [(170,1.0),(440,0.7)]:
+        hull=[(x-50*s,300),(x+50*s,300),(x+35*s,322*1),(x-35*s,322)]; p.fill(hull,PAPER,1); p.poly(hull,w=2.2)
+        sail=[(x,300),(x,300-110*s),(x+45*s,300)]; p.fill(sail,WASH,1); p.poly(sail,w=2)
+    p.line([(230,280),(380,270)],w=1,amp=3,double=False,op=.5)
+    p.cloud(300,110,0.8)
+
+def p_pebbles(p):
+    frame(p); p.ground(360, 60, 540)
+    shapes=[(110,330,34,22,0),(185,336,22,16,20),(250,326,40,30,-10),(330,338,18,14,0),(395,328,30,26,30),(470,334,26,18,-20)]
+    for i,(x,y,rx,ry,r) in enumerate(shapes):
+        e=p.ell_pts(x,y,rx,ry,rot=r); p.fill(e,WASH if i%2 else PAPER,1); p.line(e,w=2)
+        if i%3==0: p.hatch(e,45,5,.7)
+        elif i%3==1: p.stipple(e,30)
+    p.line([(80,250),(520,250)],w=1,amp=2,double=False,op=.4)
+
+def p_toolbox(p):
+    frame(p); p.ground(380, 80, 520)
+    box=[(170,280),(430,280),(430,375),(170,375)]; p.fill(box,WASH,.9); p.poly(box,w=2.6); p.hatch(box,0,7,.6)
+    p.line([(250,280),(250,250),(350,250),(350,280)],w=3)
+    p.line([(200,280),(240,160)],w=4); p.ell(245,150,16,12,w=2)
+    teeth=10; g=[]
+    for i in range(teeth*2):
+        a=math.radians(i*180/teeth); r=44 if i%2==0 else 34
+        g.append((380+math.cos(a)*r,180+math.sin(a)*r))
+    p.fill(g,PAPER,1); p.poly(g,w=2); p.ell(380,180,12,12,w=1.8)
+
+def p_book_door(p):
+    frame(p); p.ground(390, 60, 540)
+    l=[(110,360),(300,330),(300,390),(110,410)]; r=[(300,330),(490,360),(490,410),(300,390)]
+    for pg in (l,r): p.fill(pg,PAPER,1); p.poly(pg,w=2.2)
+    for k in range(4): p.line([(130,370+k*8),(280,345+k*8)],w=.8,double=False,op=.5)
+    door=[(340,330),(430,345),(430,170),(340,150)]; p.fill(door,WASH,1); p.poly(door,w=2.4); p.hatch(door,90,8,.6)
+    p.ell(420,265,4,4,w=1.4)
+    for x,y in [(220,180),(260,130),(470,110),(500,170)]:
+        p.line([(x-6,y),(x+6,y)],w=1.3); p.line([(x,y-6),(x,y+6)],w=1.3)
+
+NEW += [
+ ("plate28-the-scales","A pair of balance scales, one side heavier",p_scales),
+ ("plate29-the-signpost","A signpost with arrows pointing every way",p_signpost),
+ ("plate30-the-kettle","A kettle whistling and steaming",p_kettle),
+ ("plate31-the-height-marks","Height marks on a door frame, and a small child",p_height),
+ ("plate32-two-boats","Two sailboats drifting apart on calm water",p_two_boats),
+ ("plate33-the-pebbles","A row of pebbles, every one different",p_pebbles),
+ ("plate34-toolbox-and-gear","A toolbox with a spanner and a gear",p_toolbox),
+ ("plate35-the-book-door","An open book with a small door standing up from its pages",p_book_door),
+]

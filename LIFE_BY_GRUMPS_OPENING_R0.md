@@ -71,6 +71,9 @@ Then sit down with your grown-up and make a screen plan *together*. Bring your b
 
 **Memeable:** *Make more than you scroll.*
 
+![A small door standing up out of an open book](plates/plate35-the-book-door.svg)
+*Plate 35. Step in. Remember the way back out.*
+
 **Hypothesis 10: Every kid's first gift is stepping into a story.**
 
 There's a game at the back of this book called the Gift Hunt, where you ask old people what your gift is. Here's a secret: there's one gift almost every kid has, before they find any of the others.
@@ -118,6 +121,9 @@ And here's the best part. One day, years from now, you might bump into an old bu
 
 **Memeable:** *Bullies are teachers who don't know it yet.*
 
+![Two sailboats drifting apart](plates/plate32-two-boats.svg)
+*Plate 32. Still sailing, just not side by side.*
+
 **Hypothesis 15: Friends can drift, and it's nobody's fault.**
 
 One day your best friend starts sitting with someone else. It feels like the end of the world. I know. It happened to small Pip more than once.
@@ -125,6 +131,9 @@ One day your best friend starts sitting with someone else. It feels like the end
 Friendships are like boats. Some sail beside you for your whole life. Some sail with you for a summer and then the wind takes them somewhere else. That doesn't mean the summer wasn't real. Sometimes you can sail back together with a bit of honest talking: "I miss you. Did I do something?" Sometimes you can't, and that's sad, and it's alright to be sad. And then, slowly, a new boat comes alongside. It always does.
 
 **Memeable:** *A friendship that ends was still a friendship.*
+
+![A row of pebbles, every one different](plates/plate33-the-pebbles.svg)
+*Plate 33. Find the normal one.*
 
 **Hypothesis 14: Nobody is normal. Everybody is checking.**
 
@@ -187,6 +196,9 @@ And if the alarm goes off a lot, for a long time, tell a grown-up you trust. Lot
 
 **Memeable:** *Is it fire, or is it toast?*
 
+![A whistling kettle](plates/plate30-the-kettle.svg)
+*Plate 30. Big feelings, letting off steam.*
+
 **Hypothesis 16: When grown-ups shout, it's usually not about you.**
 
 Grown-ups get angry, tired, sad and scared, just like you. They're carrying things you can't see: money, work, their own parents, worries about you. Sometimes it spills out at the wrong person, at the wrong time, about the wrong thing, like spilled milk being the last straw on a very heavy day.
@@ -196,6 +208,9 @@ That doesn't make it okay to be shouted at. But it can help to know it's often n
 And if a grown-up's anger ever makes you feel unsafe, tell another grown-up you trust. Then another, if you need to.
 
 **Memeable:** *Big feelings spill on whoever's nearest.*
+
+![Height marks on a door frame](plates/plate31-the-height-marks.svg)
+*Plate 31. Growing, one line at a time.*
 
 **Hypothesis 19: Every question about bodies is a normal question.**
 
@@ -249,6 +264,9 @@ You'll meet Hypothesis 8 later. Power that feels like magic still needs a sandbo
 
 ## Part Three: The world out there
 
+![Balance scales, one side heavier](plates/plate28-the-scales.svg)
+*Plate 28. Not even, yet.*
+
 **Hypothesis 20: Life isn't fair. That's why you're here.**
 
 Some kids have lots and some have very little, and they didn't choose it. Some get sick. Some are born where there's war. Life isn't fair. Anyone who tells you it is hasn't looked very hard.
@@ -287,6 +305,9 @@ Is it okay to eat animals? Some people think yes, as long as the animals are tre
 Pip isn't going to tell you who's right. Some questions you have to work out for yourself, by learning, thinking, and talking with people who see it differently. That's true of lots of big questions. The trick is to keep being kind to the people who disagree with you, while you work it out.
 
 **Memeable:** *You can disagree and still sit at the same table.*
+
+![A toolbox with a spanner and a gear](plates/plate34-toolbox-and-gear.svg)
+*Plate 34. Some of these jobs don't have names yet.*
 
 **Hypothesis 24: The robots won't take your place. They'll change what your place is.**
 
@@ -415,6 +436,9 @@ And medicine that helps someone you love get better, or have more good years, is
 If someone you love has died, or might, and it hurts, please talk to a grown-up you trust. If they can't help, try another, and keep going until someone listens. Grief is love with nowhere to go. It needs somewhere to go.
 
 **Memeable:** *It's precious because it ends.*
+
+![A signpost pointing every way](plates/plate29-the-signpost.svg)
+*Plate 29. Every way is a way.*
 
 **Hypothesis 28: What are you for? Finding out is the whole adventure.**
 

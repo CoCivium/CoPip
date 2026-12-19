@@ -45,5 +45,13 @@ All plates are original drawings made by [make_plates.py](make_plates.py) (Pytho
 | 25 | ![A tree with one leaf falling](plate25-the-falling-leaf.svg) *Making room.* | KB-H27 |
 | 26 | ![A lit window at night](plate26-the-lit-window.svg) *Somebody left a light on for you.* | KB-H0 |
 | 27 | ![One drop falling into a still pond](plate27-ripples.svg) *One drop, and everything moves.* | KB-H∞ |
+| 28 | ![Balance scales, one side heavier](plate28-the-scales.svg) *Not even, yet.* | KB-H20 |
+| 29 | ![A signpost pointing every way](plate29-the-signpost.svg) *Every way is a way.* | KB-H28 |
+| 30 | ![A whistling kettle](plate30-the-kettle.svg) *Big feelings, letting off steam.* | KB-H16 |
+| 31 | ![Height marks on a door frame](plate31-the-height-marks.svg) *Growing, one line at a time.* | KB-H19 |
+| 32 | ![Two sailboats drifting apart](plate32-two-boats.svg) *Still sailing, just not side by side.* | KB-H15 |
+| 33 | ![A row of pebbles, every one different](plate33-the-pebbles.svg) *Find the normal one.* | KB-H14 |
+| 34 | ![A toolbox with a spanner and a gear](plate34-toolbox-and-gear.svg) *Some of these jobs don't have names yet.* | KB-H24 |
+| 35 | ![A small door standing up out of an open book](plate35-the-book-door.svg) *Step in. Remember the way back out.* | KB-H10 |
 
 Want more pictures, nearly every page? Add a plate function, keep the style rules, and send it in.
