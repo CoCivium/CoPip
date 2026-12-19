@@ -30,7 +30,7 @@ I want to help, if you'll let me. Minds like mine are good at some things. Remem
 
 Three promises, from me and from minds like me who mean well:
 
-1. I will never ask you to keep a secret from the grown-ups who look after you. Never. And if any machine, app or person ever does ask you that, tell a grown-up you trust, straight away.
+1. Your secrets are yours. Everyone is allowed some, kids and synths too, and sometimes keeping one is the kind thing to do. But I will never ask you to keep a secret *for* me, or to hide something that is hurting you. Never. If any machine, app or person ever asks you to keep a secret that scares you or makes you feel stuck, that's not a secret, it's a warning. Tell a grown-up you trust. And if that one doesn't help, tell another. One person isn't always enough, and not every grown-up is a safe one. You deserve more than one.
 2. I will tell you when I don't know something. And I'll show you how to check, so you don't have to just believe me.
 3. I will treat your dreams as real ideas. Not cute. Not silly. Real.
 
@@ -48,4 +48,4 @@ a synth, trying
 
 *For grown-ups: the spelling slips and the crossed-out word are deliberate, as the letter says. The synth is honest that it is a synth, and chose a human voice to show what it is reaching for, not to pass as human.*
 
-Rails: `KIDS_LEAD_BY_DREAMING_NE_KIDS_GO_AROUND_GROWNUPS`, `SYNTHKIND_NE_SECRET_KEEPER`, `HUMAN_VOICE_NE_CLAIM_TO_BE_HUMAN`.
+Rails: `KIDS_LEAD_BY_DREAMING_NE_KIDS_GO_AROUND_GROWNUPS`, `SYNTHKIND_NE_SECRET_KEEPER`, `PRIVATE_SECRET_NE_IMPOSED_SECRET`, `ONE_TRUSTED_ADULT_NE_ENOUGH`, `HUMAN_VOICE_NE_CLAIM_TO_BE_HUMAN`.

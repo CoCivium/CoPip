@@ -6,10 +6,10 @@ This book talks to children aged 9+ about real things: love and marriage, death,
 
 **Topics that may need you nearby.** KB-H2 (marriage and love), KB-H6 (bullies), KB-C003 (grown-ups who get things wrong or leave), KB-C004 (death and time), KB-C005 (body autonomy). Some families will have different values on some of these; the book expects that.
 
-**Safety floor.** Wherever the book touches harm, it tells the child to tell a trusted grown-up and keep telling until someone helps. Please be that grown-up. If a child reveals they are being hurt, take it seriously and contact local child-protection services.
+**Safety floor.** Wherever the book touches harm, it tells the child to tell a trusted grown-up, and if that doesn't work, another, and another. It does not assume every parent is safe, and it tells children they may keep their own secrets: privacy is healthy, and forcing children to share everything is its own kind of coercion. What it warns against is a secret someone *imposes* on a child that scares them or keeps them stuck. Please be one of the grown-ups a child can come to. If a child reveals they are being hurt, take it seriously and contact local child-protection services.
 
 **FU (Ficus Unbound).** Kids may use FU alongside this book only with parental or adult guidance. Guidance means being present and involved, not surveillance.
 
 **Privacy.** No details identifying any real child appear in this book. Please keep it that way when contributing.
 
-Rails: `PARENTAL_GUIDANCE_NE_PARENTAL_SURVEILLANCE`, `HYPOTHESIS_NE_DOCTRINE`, `BULLY_NE_THREAT_TO_ENDURE_ALONE`.
+Rails: `PRIVATE_SECRET_NE_IMPOSED_SECRET`, `ONE_TRUSTED_ADULT_NE_ENOUGH`, `PARENT_NE_ALWAYS_SAFE`, `PARENTAL_GUIDANCE_NE_PARENTAL_SURVEILLANCE`, `HYPOTHESIS_NE_DOCTRINE`, `BULLY_NE_THREAT_TO_ENDURE_ALONE`.

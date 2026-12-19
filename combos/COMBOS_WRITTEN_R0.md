@@ -30,7 +30,7 @@ Nobody lives forever, not even me. That sounds sad, but it's actually a treasure
 
 **KB-C005 — The Word "No"** (A07 your body is yours · A20 you don't have to do what everyone does · A32 telling isn't tattling)
 Your body belongs to you. You don't have to hug anyone, keep any secret that feels wrong, or go along with something because everybody else is.
-**Pow:** "No" is one of the bravest words there is. And if someone doesn't listen to your no, telling a grown-up you trust isn't tattling. It's the smartest, bravest move on the board.
+**Pow:** "No" is one of the bravest words there is. Your own secrets are yours to keep. But a secret someone *makes* you keep, one that scares you or makes you feel stuck, isn't really a secret. It's a warning. And if someone doesn't listen to your no, telling grown-ups you trust, more than one if you need to, isn't tattling. It's the smartest, bravest move on the board.
 **Memeable:** *No is the bravest little word.*
 
 **KB-C006 — The Backpack That Never Gets Heavy** (A40 money is a tool · A41 things get old, learning doesn't · A46 coscendence)
