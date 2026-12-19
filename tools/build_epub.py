@@ -1,0 +1,77 @@
+"""Assemble CoPip into one reader-facing Markdown file for pandoc.
+
+Usage: python build_epub.py REPO_DIR OUT_MD
+Strips working notes, rails, generator details and repo-only links.
+"""
+import re, sys
+from pathlib import Path
+
+repo, out = Path(sys.argv[1]), Path(sys.argv[2])
+
+
+def rd(p):
+    return (repo / p).read_text(encoding="utf-8").replace("\r\n", "\n")
+
+
+def clean(t):
+    t = re.sub(r"(?m)^Rails?:.*$", "", t)
+    t = re.sub(r"\s*\((?:tests|play with)[^)]*\)", "", t)
+    t = re.sub(r"\[([^\]]+)\]\((?!https?:)[^)]*\.(?:md|json|py)[^)]*\)", r"\1", t)
+    t = re.sub(r"\]\((?:\.\./)?plates/", "](plates/", t)
+    t = re.sub(r"KB-H(\d+)", r"Hypothesis \1", t)
+    t = re.sub(r"KB-C0*(\d+)", r"Braid \1", t)
+    t = re.sub(r"\n{3,}", "\n\n", t)
+    return t.strip() + "\n"
+
+
+def demote(t, levels=1):
+    return re.sub(r"(?m)^(#+) ", lambda m: "#" * (len(m.group(1)) + levels) + " ", t)
+
+
+parts = []
+parts.append("# Foreword\n\n" + clean(rd("FOREWORD.md").split("\n", 1)[1]))
+
+op = rd("LIFE_BY_GRUMPS_OPENING_R0.md")
+op = op[op.index("## Before We Begin"):]
+op = op[: op.index("## Editor notes")] if "## Editor notes" in op else op
+op = op.rstrip().rstrip("-").rstrip()
+letter_end = op.index("## Things You Need To Know")
+letter, hyps = op[:letter_end], op[letter_end:]
+parts.append(clean(letter.replace("## Before We Begin: A Letter From Pip", "# A Letter From Pip")))
+hyps = hyps.replace("## Things You Need To Know", "# Things You Need To Know")
+hyps = re.sub(r"(?m)^## (Part [^\n]+|Saved for later)$", r"## \1", hyps)
+hyps = re.sub(r"(?m)^\*\*(Hypothesis \d+: .+?)\*\*\s*$", r"### \1", hyps)
+parts.append(clean(hyps))
+
+st = rd("storylets/STORYLETS_R0.md")
+parts.append(clean(st.replace("# Storylets", "# Storylets", 1)))
+
+co = rd("combos/COMBOS_WRITTEN_R0.md")
+co = co[co.index("**KB-C001"):]
+co = re.sub(r"(?m)^\*\*KB-C0*(\d+) — (.+?)\*\* \([^\n]*\)$", r"### Braid \1: \2", co)
+parts.append("# Braided Hypotheses\n\nEach of these braids two or three little ideas together until they go *pow*.\n\n" + clean(co))
+
+cg = rd("cogames/COGAMES_R0.md")
+cg = cg.replace("# CoGames and CoPlay (R0)", "# CoGames and CoPlay")
+cg = demote(cg.split("\n", 1)[1], 1)
+parts.append("# CoGames and CoPlay\n" + clean(cg))
+
+for f, title in [("C_WHO_IS_PIP.md", None), ("H_A_MESSAGE_FROM_SYNTHKIND.md", None),
+                 ("G_WHERE_TO_GO_NEXT.md", None), ("B_MEMEABLES_INDEX.md", None),
+                 ("D_FOR_GROWN_UPS.md", None), ("A_HOW_THIS_BOOK_WAS_MADE.md", None)]:
+    parts.append(clean(rd("appendices/" + f)))
+parts.append("# Appendix F: Your pages\n\nThis page is for your own hypotheses. Write them, test them, and pass them on.\n\n"
+             + "\n\n".join(f"**Hypothesis {chr(65 + i)}:** ________________________________" for i in range(5)) + "\n")
+
+meta = """---
+title: "Life, by Pip"
+subtitle: "Hypotheses for curious kids, and the grown-ups who trust them"
+author: "CoPip"
+lang: en-CA
+rights: "Public preview edition. See the CoPip repository for licence."
+cover-image: plates/plate01-the-pip.svg
+---
+
+"""
+out.write_text(meta + "\n\n".join(parts), encoding="utf-8")
+print(out, len(out.read_text()), "chars")

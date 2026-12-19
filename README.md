@@ -7,6 +7,7 @@ Pip is a surrogate grown-up of either sex (not their real name) who may no longe
 Working title: *Life By Grumps*. Status: R0 working draft, not a released book.
 
 ## Start here
+- **[Read the ebook (preview release)](https://github.com/CoCivium/CoPip/releases/tag/preview)** · [Publishing plan](PUBLISHING.md)
 - [Ebook structure](EBOOK_STRUCTURE.md) · [Foreword](FOREWORD.md) · [Appendices](appendices/) (Appendix A says honestly how the book was made)
 - [Book overview](BOOK_README.md)
 - [Pip's opening letter + Things You Need To Know (KB-H0..H29, in reading order)](LIFE_BY_GRUMPS_OPENING_R0.md)
