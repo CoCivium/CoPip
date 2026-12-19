@@ -1,0 +1,25 @@
+# CoPip
+
+**CoPip is the home of the CoCivium kid book: life hypotheses for kids aged 9+, told by Pip.**
+
+Pip is a surrogate grown-up of either sex (not their real name) who may no longer be there, says sorry for it, and admits they were never as big or strong as kids imagine. Small Pip learned these lessons the hard way; you can learn some of them the easy way. This book isn't finished, and readers are invited to improve it.
+
+Working title: *Life By Grumps*. Status: R0 working draft, not a released book.
+
+## Start here
+- [Book overview](BOOK_README.md)
+- [Pip's opening letter + Things You Need To Know (KB-H0..H6)](LIFE_BY_GRUMPS_OPENING_R0.md)
+- [Combo hypotheses: 48 atoms, 999 slots, first written](combos/COMBOS_WRITTEN_R0.md)
+- [CoAll relationals (JSON)](KIDBOOK_COALL_RELATIONALS_R0.json)
+- [Rails + twin-book and FU crosswalk](KIDBOOK_COALL_RAILS_CROSSWALK_R0.md)
+- [CoScendence relational bundle](COSCENDENCE_RELATIONALS_KIDBOOK_R0.md)
+
+## Family
+Part of CoAll / CoCivium. Planned launch triple: *AIs & IAs* (adults, living ebook) + CoPip (kids) + FU, Ficus Unbound (everyone; kids with parental or adult guidance). A plan, not a release.
+
+Seeded from [CoCivium docs/Books/KidBook_LifeByGrumps](https://github.com/CoCivium/CoCivium/tree/main/docs/Books/KidBook_LifeByGrumps) at commit 3d117ca9. CoPip is now the primary home; the CoCivium folder points here.
+
+## Contribute
+Edit a hypothesis, write a combo slot, or propose a new atom through an issue or pull request. No identifying details of any real child, please.
+
+Licence: GPL-3.0 (same as CoCivium).
