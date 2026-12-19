@@ -1,13 +1,17 @@
 # CoPip
 
-**CoPip is the home of the CoCivium kid book: life hypotheses for kids aged 9+, told by Pip, by CoPip.**
+# Things You Need To Know
+
+![Cover](cover/cover.jpg)
+
+**Hypotheses for curious kids, and the grown-ups who trust them. As told by Pip, written by A. Zoic.** Free to read and share. [Who made this book](CREDITS.md).
 
 Pip is a surrogate grown-up of either sex (not their real name) who may no longer be there, says sorry for it, and admits they were never as big or strong as kids imagine. Small Pip learned these lessons the hard way; you can learn some of them the easy way. This book isn't finished, and readers are invited to improve it.
 
-Working title: *Life By Grumps*. Status: R0 working draft, not a released book.
+First free edition, 2026. (Earlier working titles: *Life By Grumps*, *Life, by Pip*.)
 
 ## Start here
-- **[Read the ebook (preview release)](https://github.com/CoCivium/CoPip/releases/tag/preview)** · [Publishing plan](PUBLISHING.md)
+- **[Download the free ebook](https://github.com/CoCivium/CoPip/releases/latest)** · [Publishing plan](PUBLISHING.md)
 - [Ebook structure](EBOOK_STRUCTURE.md) · [Foreword](FOREWORD.md) · [Appendices](appendices/) (Appendix A says honestly how the book was made)
 - [Book overview](BOOK_README.md)
 - [Pip's opening letter + Things You Need To Know (KB-H0..H29, in reading order)](LIFE_BY_GRUMPS_OPENING_R0.md)

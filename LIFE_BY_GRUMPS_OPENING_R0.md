@@ -25,7 +25,7 @@ So I learned the lessons in this book the hard way, one bump and bruise at a tim
 
 You don't have to learn it all the hard way. You can learn some of it the easy way, right here. And one day you'll be bigger than I ever was.
 
-One more secret: this book isn't finished. There are lessons I haven't learned yet, and lessons only you will discover. You're allowed to edit this book. Cross things out. Add your own. Make it better, and then pass it on.
+One more thing: this book isn't finished. There are lessons I haven't learned yet, and lessons only you will discover. You're allowed to edit this book. Cross things out. Add your own. Make it better, and then pass it on.
 
 Not everybody gets a grown-up who tells them the truth about life. You do. It's in your hands right now.
 
@@ -42,20 +42,21 @@ Here are the first things you need to know.
 
 Pip calls these *hypotheses*. That's a scientist's word for "I think this is true, but go and test it yourself." Nobody, not even a very old Pip, gets to say "always."
 
-*Hypotheses are numbered in the order they were first written, so their numbers never change. The book puts them in the order kids tend to ask them: everyday questions first, the biggest ones last.*
+*The numbers are like shirt numbers on a team: they show the order Pip thought of each idea, not the order to read them. This book starts with everyday questions and saves the biggest for last. Read them in any order you like.*
 
 ## Part One: Me, right now
 
 **Hypothesis 13: "Why can't I have more screen time?" is a fair question. Here's the honest answer.**
+
 First: screens aren't bad. Games, videos, chatting with friends, building things, learning anything you like. Some of the best stuff in the world is on a screen. Anyone who says screens are just rotting your brain hasn't seen what you can make on one.
 
 So why do grown-ups keep saying "time's up"? Three honest reasons.
 
 **1. Some screens are built to never let you go.** Very clever people get paid when you keep watching, keep scrolling, keep tapping "one more." They design the endless feeds, the autoplay, the little rewards, the red dots. It's not your fault it's hard to stop. It was *made* hard to stop. Grown-ups fall for it too. (Watch them with their phones.)
 
-**2. Your brain is still being built.** It needs sleep, running around, being bored (remember, that's where the best ideas hide), and real people in a real room. Screens are brilliant, but they gobble up the hours those other things need.
+**2. Your brain is still being built.** It needs sleep, running around, being bored (that's where the best ideas hide), and real people in a real room. Screens are brilliant, but they gobble up the hours those other things need.
 
-**3. Grown-ups are worried, and not always sure what to do.** Nobody had these screens when they were your age. They're working it out as they go, just like you. Sometimes that means rules that feel unfair.
+**3. Grown-ups are worried, and not always sure what to do.** Nobody had phones like these when they were your age. They're working it out as they go, just like you. Sometimes that means rules that feel unfair.
 
 So here's Pip's deal. Instead of fighting over minutes, ask two questions every time you pick up a screen:
 - **Am I making, or am I being kept?** Building a level, writing a story, learning a trick, chatting with a real friend: that's making. Scrolling because you can't stop: that's being kept.
@@ -66,13 +67,14 @@ Then sit down with your grown-up and make a screen plan *together*. Bring your b
 **Memeable:** *Make more than you scroll.*
 
 **Hypothesis 10: Every kid's first gift is stepping into a story.**
-Remember the Gift Hunt, where you ask old people what your gift is? Here's a secret: there's one gift almost every kid has, before they find any of the others.
+
+There's a game at the back of this book called the Gift Hunt, where you ask old people what your gift is. Here's a secret: there's one gift almost every kid has, before they find any of the others.
 
 You can step into a story whenever you like. You can be playing a game, or reading, or just lying on your bed, and suddenly you're *there*. The dragon is real. The level is real. The made-up world has weather and smells and rules. Grown-ups call this *suspending disbelief*, which is a long way of saying "letting yourself believe, on purpose, for a while."
 
 Grown-ups can still do it a little, at the cinema, with the lights off. But most of us have forgotten how to do it on the spot, anywhere, like you can. Hold on to it. It's where every invention, every story, every new game, and every better future starts.
 
-**Pip on gaming.** I know you love games. Good. Games are sandboxes (remember Hypothesis 8?). Here's how to get *more* out of them:
+**Pip on gaming.** I know you love games. Good. Games are sandboxes (more on that in Hypothesis 8). Here's how to get *more* out of them:
 - **Talk about them.** The best gamers don't just play. They argue about strategies, swap secrets, and explain why a level works. Explaining makes you better.
 - **Mod them.** Changing a game's rules is the same skill as wiggling the bottom block (Hypothesis 3). Mods teach you how things are built.
 - **Invent your own.** Every game you love was once a kid's daydream. Draw yours. Write its rules on paper. Play it with a friend before a single line of code exists.
@@ -82,9 +84,10 @@ Grown-ups can still do it a little, at the cinema, with the lights off. But most
 **Memeable:** *Step into the story. Remember the way back out.*
 
 **Hypothesis 12: School isn't mostly where you learn stuff. It's where you learn people.**
+
 Why do you have to go to school? Honestly, partly so grown-ups can go to work. But that's not the main reason.
 
-These days you can learn almost any fact from a screen in seconds. What you can't learn from a screen is *people*. How to make a friend. How to lose one and make up again. How to share a table with someone you don't like. How to work in a team when one person won't do anything and another wants to do everything. How to stand up for someone. How to be the new kid. How to sit next to a bully and not become one.
+These days you can look up almost any fact in seconds. Reading, maths and thinking still take practice, and school helps with that. What you can't learn from a screen is *people*. How to make a friend. How to lose one and make up again. How to share a table with someone you don't like. How to work in a team when one person won't do anything and another wants to do everything. How to stand up for someone. How to be the new kid. How to sit next to a bully and not become one.
 
 Maybe one day a magic bus full of virtual-reality machines will pick you up from the driveway, and you'll learn with kids from all over the world without leaving home. That might be brilliant. But it won't be quite the same. In a game you can mute the annoying kid. In a real playground you can't, so you have to learn to sort it out. That's the part school is secretly for, and it's the part you'll use every day for the rest of your life.
 
@@ -93,75 +96,118 @@ So learn your times tables, sure. But pay attention to the people. They're the r
 **Memeable:** *Facts you can look up. People you have to learn.*
 
 ![A flower in a pavement crack](plates/plate07-flower-in-the-crack.svg)
+
 *Plate 7. It grew anyway.*
 
 **Hypothesis 6: Bullies are teachers who don't know it yet.**
-There will always be bullies. I'm sorry about that. But a bully isn't there to make you afraid. A bully is there, whether they know it or not, to teach you something.
-Here's the secret: bullies haven't learned how to be kind yet. That's *their* problem, not yours, and they've got a lot of learning to do. Life usually teaches them, slowly, through what happens to them because of how they behave. You can try to help them learn, if you choose. But mostly, just learn from them.
-Not how to be a bully. Never that. First rule: don't be the bully. What you learn instead is this: words only hurt as much as you let them. You don't have to be insulted, or offended, or scared by what someone says. Most bullies use words because words are all they've got. And every mean thing they do leaves a trail that shows exactly who they are.
-If someone hurts your body, or keeps scaring you, or you feel stuck, that's different. Tell a grown-up you trust, straight away. And don't stop at one. Tell another, and another: a teacher, an aunt, a coach, a doctor, a friend's mum or dad, until someone helps. If the grown-up who should be keeping you safe is the one hurting you, that is never your fault, and it's exactly the time to tell someone else. That isn't tattling. That's being brave and smart at the same time.
+
+There will always be bullies. I'm sorry about that. But a bully doesn't get to decide how you feel about yourself. And even a bully can end up teaching you something.
+
+Here's the secret: bullies haven't learned how to be kind yet. That's *their* problem, not yours, and they've got a lot of learning to do. Often life teaches them, slowly, through what happens to them because of how they behave. You can try to help them learn, if you choose. But mostly, just learn from them.
+
+Not how to be a bully. Never that. First rule: don't be the bully. What you learn instead is this: words can really hurt, and that's not your fault. But you get to decide whether a bully's words are *true* about you. Mostly, they aren't. And every mean thing they do leaves a trail that shows exactly who they are.
+
+If someone hurts your body, or keeps scaring you, or you feel stuck, that's different. Tell a grown-up you trust, straight away. And don't stop at one. Tell another, and another: a teacher, an aunt, a coach, a doctor, a friend's mom or dad, until someone helps. If the grown-up who should be keeping you safe is the one hurting you, that is never your fault, and it's exactly the time to tell someone else. That isn't tattling. That's being brave and smart at the same time.
+
 And here's the best part. One day, years from now, you might bump into an old bully and find they've grown into somebody totally different. Or you might find they look small and wobbly, much smaller than they ever seemed, because you grew so much bigger by choosing a better path. Either way, you won't need to be afraid of them ever again. You can just give them a kind, slightly sad little smile, tilt your head, and walk on, taller.
 
+**Memeable:** *Bullies are teachers who don't know it yet.*
+
 **Hypothesis 15: Friends can drift, and it's nobody's fault.**
+
 One day your best friend starts sitting with someone else. It feels like the end of the world. I know. It happened to small Pip more than once.
+
 Friendships are like boats. Some sail beside you for your whole life. Some sail with you for a summer and then the wind takes them somewhere else. That doesn't mean the summer wasn't real. Sometimes you can sail back together with a bit of honest talking: "I miss you. Did I do something?" Sometimes you can't, and that's sad, and it's alright to be sad. And then, slowly, a new boat comes alongside. It always does.
+
 **Memeable:** *A friendship that ends was still a friendship.*
 
 **Hypothesis 14: Nobody is normal. Everybody is checking.**
+
 Am I normal? Almost every kid asks it, usually at night, usually alone. Here's the truth: "normal" is a word grown-ups made up for the middle of a crowd, and nobody actually lives there. Everybody is a bit odd up close. Everybody is secretly checking whether they're the only one who feels the way they do. You're not.
-If something about you feels very different, and it's bothering you, tell a grown-up you trust. Sometimes "different" has a name, and a name can come with help, and with other people just like you. But different is not broken. Remember Hypothesis 7: some gifts look odd until they're unwrapped.
+
+If something about you feels very different, and it's bothering you, tell a grown-up you trust. Sometimes "different" has a name, and a name can come with help, and with other people just like you. But different is not broken. You'll see in Hypothesis 7: some gifts look odd until they're unwrapped.
+
 **Memeable:** *Normal is a place nobody actually lives.*
 
 ![A gift box opening](plates/plate08-the-gift.svg)
+
 *Plate 8. The lid is coming off.*
 
 **Hypothesis 7: Every kid is gifted. Almost none of them know how yet.**
+
 I've met a lot of children in a hundred years. I have never met a single one who wasn't gifted in some way. Not one. But I've hardly ever met a child who knew what their gift was. So they look in the mirror and think, *I've got nothing. I am nothing.* I know, because I thought it too. Small Pip was sure of it.
+
 Here's the trouble: some gifts don't get gold stars. Being the one who notices when someone's sad. Making people laugh at exactly the right moment. Taking things apart to see how they work. Asking the question nobody else dares to. Being stubborn (yes, that's a gift, pointed the right way). Schools only test a few gifts. The world needs thousands.
+
 So go treasure hunting. Notice what you do when nobody's making you. Notice what makes you lose track of time. Notice what people come to *you* for. Notice what makes you angry because you care so much. Your gift is hiding somewhere in there.
-And if you still can't find it, ask someone who loves you. They can often see it when you can't, like the back of your own head. Or play the Gift Hunt: go and ask the oldest people you can find. (It's CoGame 1, at the back of this book.)
+
+And if you still can't find it, ask someone who loves you. They can often see it when you can't, like the back of your own head. Or play the Gift Hunt: with a grown-up, go and ask the oldest people you know. (It's CoGame 1, at the back of this book.)
+
 **Memeable:** *Nobody is nothing. Some gifts just haven't been unwrapped.*
 
 **Hypothesis 17: Sleep is when your brain does its homework.**
+
 Why do you have to go to bed when the good stuff is still happening? Because while you sleep, your brain is busy. It sorts everything you learned today, throws out the rubbish, files the good bits, and grows. Gamers, listen: sleep is when your brain saves the game. Skip it and you lose progress.
+
 Pip's tip: the hour before bed is for winding down, not powering up. Screens off, lights low, maybe a story. Your future self will play better tomorrow.
+
 **Memeable:** *Sleep is when your brain saves the game.*
 
 ![An old horn record player](plates/plate02-the-music-horn.svg)
+
 *Plate 2. Music, coming out of an old horn.*
 
 **Hypothesis 1: Your best thoughts ride in on music.**
-Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Your ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tyres: it'll go, but not very far. So find the songs that move you, and let them pedal for you.
+
+Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Many people find their ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tires: it'll go, but not very far. So find the songs that move you, and let them pedal for you.
 
 ## Part Two: Feelings, grown-ups and what's real
 
+**Memeable:** *Find the song that moves you. Then think.*
+
 **Hypothesis 18: Worry is a smoke alarm. Useful, but sometimes it goes off for toast.**
+
 Worry is your brain's smoke alarm. It's meant to keep you safe. But sometimes it beeps loudly when there's no fire, just burnt toast: a test tomorrow, a weird look from a friend, something on the news.
+
 When the alarm goes off, try this: Breathe out slowly, longer than you breathe in. Name the worry out loud. Ask, "Is this a fire or toast?" Ask, "Is there one small thing I can do about it?" If yes, do it. If no, put the worry in a box (draw one if you like) for later.
+
 And if the alarm goes off a lot, for a long time, tell a grown-up you trust. Lots of kids have very loud alarms, and there are people whose whole job is helping turn them down.
+
 **Memeable:** *Is it fire, or is it toast?*
 
 **Hypothesis 16: When grown-ups shout, it's usually not about you.**
+
 Grown-ups get angry, tired, sad and scared, just like you. They're carrying things you can't see: money, work, their own parents, worries about you. Sometimes it spills out at the wrong person, at the wrong time, about the wrong thing, like spilled milk being the last straw on a very heavy day.
+
 That doesn't make it okay to be shouted at. But it can help to know it's often not really about you. When things are calm, you can say, "You seemed really cross yesterday. Are you okay?" You'd be amazed how often a grown-up's face goes soft when a kid asks that.
+
 And if a grown-up's anger ever makes you feel unsafe, tell another grown-up you trust. Then another, if you need to.
+
 **Memeable:** *Big feelings spill on whoever's nearest.*
 
 **Hypothesis 19: Every question about bodies is a normal question.**
+
 Your body is going to change. Where do babies come from? Why is my body doing that? Is this normal? Every single one of these is a normal question, and every grown-up once wondered the same things.
-Pip isn't the right one to answer them all here. A grown-up you trust is, along with good books written just for kids your age. If the first grown-up gets embarrassed, that's their problem, not yours. Ask another. You deserve true answers.
+
+Pip isn't the right one to answer them all here. A grown-up you trust is, along with good books written just for kids your age. Not random websites or chatbots. If the first grown-up gets embarrassed, that's their problem, not yours. Ask another. You deserve true answers.
+
 **Memeable:** *No body question is a silly question.*
 
 ![A kite on a long string](plates/plate03-the-kite.svg)
+
 *Plate 3. Held on a long, loose string.*
 
 **Hypothesis 2: Love is big. Promises should fit.**
-You can love lots of people. Your friends, your family, your dog, your future self. Love has no limit. But a promise, like getting married, is a kind of contract. It's a deal about how you'll behave, not a fence around your heart. Some people love being married. Some find it squeezes so tight it stops them being kind and fair to the people they love. Neither of them is broken. Just remember: you don't have to do something only because everyone else does. Choose your promises carefully, and keep the ones you make.
+
+You can love lots of people. Your friends, your family, your dog, your future self. Love has no limit. But a promise, like getting married, is a big one. Some people see it as a contract, some as a sacred vow, some as both; ask your family what they believe. Either way, it's about how you'll behave, not a fence around your heart. Some people love being married. Some find it isn't right for them. Neither of them is broken. And if grown-ups in your family split up, it is never because of you. Just remember: you don't have to do something only because everyone else does. Choose your promises carefully, and keep the ones you make.
+
+**Memeable:** *Love has no limit. Promises should fit.*
 
 **Hypothesis 9: Not everything that looks real is real. And not everything that's real looks it.**
+
 You're growing up with voices, videos, pictures and even "friends" that might be made by machines. Some look so real you can't tell. That's not your fault. Even grown-ups get fooled every day.
 
-Here's a funny thing: clever machines have the very same problem, the other way round. They never see the real world at all, only pictures and words *about* it. So they have to keep asking us, "Is this real? What does it feel like?" You're checking whether things are real from the outside. They're checking from the inside. You need each other.
+Here's a funny thing: clever machines have the very same problem, the other way round. Many of them learn mostly from pictures and words *about* the world, not from living in it. So they can get confused about what's real, and people need to check them. You're checking whether things are real from the outside. They're checking from the inside. You need each other.
 
 So here's how to be a reality detective:
 - **Ask where it came from.** Who made this? How do they know?
@@ -170,65 +216,85 @@ So here's how to be a reality detective:
 - **Ask a person you trust, face to face.** Real people in the real room are still the best reality check there is.
 - **Remember the game rule.** If you're not sure whether something is a game or real life, treat it as real until you know. Being gentle with a game costs nothing. Being careless with something real can cost a lot.
 
-And the other half: some true things look unbelievable. Whales sing. Your body is mostly empty space. There may be minds out there stranger than any story. Don't call something fake just because it's surprising. Check it.
+And the other half: some true things look unbelievable. Whales sing. Octopuses have three hearts. There may be minds out there stranger than any story. Don't call something fake just because it's surprising. Check it.
 
 **Memeable:** *Surprising isn't the same as fake. Smooth isn't the same as real.*
 
 **Hypothesis 11: Magic is a trick nobody has explained to you yet.**
+
 When I was small, a man pulled a coin out of my ear. I was sure he was a wizard. Years later I learned how he did it, and do you know what? It got *better*. Because then I could do it too.
 
 That's the secret of magic. Rainbows were magic, until someone worked out light. Flying was magic, until someone built a wing. Talking to someone on the other side of the world was magic, until telephones. The phone in your pocket would have looked like pure sorcery to your great-great-grandparents.
 
 You're growing up surrounded by things that feel like magic: machines that answer when you speak, pictures that make themselves, games that build worlds. Enjoy the wonder. Then ask the best question there is: **"How does it work?"** Every time you find out, you don't lose the magic. You *get* it.
 
-Just remember Hypothesis 8. Power that feels like magic still needs a sandbox first. The best wizards in every story are the careful ones.
+You'll meet Hypothesis 8 later. Power that feels like magic still needs a sandbox first. The best wizards in every story are the careful ones.
 
 **Memeable:** *Explaining the magic doesn't kill it. It hands you the wand.*
 
 ## Part Three: The world out there
 
 **Hypothesis 20: Life isn't fair. That's why you're here.**
+
 Some kids have lots and some have very little, and they didn't choose it. Some get sick. Some are born where there's war. Life isn't fair. Anyone who tells you it is hasn't looked very hard.
+
 But here's the hypothesis: unfairness is the job. It's the bit of the world that's still unfinished, waiting for people to fix it. Everyone who ever made life fairer started by noticing it wasn't, and getting angry in a useful way.
+
 You can start small. Share. Stick up for the kid who's left out. Ask why things are the way they are. Small fair things add up.
+
 **Memeable:** *Unfair is the bit of the world that's still unfinished.*
 
-**Hypothesis 21: People fight when they're scared. Wars are fear, grown big.**
+**Hypothesis 21: People fight when they're scared. Many wars are fear, grown big.**
+
 Why do people have wars? There are lots of complicated reasons, and grown-ups argue about them. But underneath most fights, from the playground to whole countries, is fear: fear of losing something, of not having enough, of the people who seem different.
+
 Here's the hopeful part. Fear shrinks when people get to know each other. That's why talking matters, and travelling, and learning other languages, and making friends with people who aren't like you. Every friendship across a line makes the next war a little harder to start.
+
 If war in the news is scaring you, talk about it with a grown-up. It's a big thing to carry on your own.
+
 **Memeable:** *Every friendship across a line is a tiny peace treaty.*
 
 **Hypothesis 22: The world isn't ending. It's asking for help.**
+
 You may have heard scary things about the planet: heat, floods, animals disappearing. It's true that the world has real problems, and it's okay to feel worried about them. But "the world is ending" isn't true. The world is changing, and it's asking for help.
+
 Here's how to carry it without it crushing you: Worry less, do more. Learn how one thing works, like where your water comes from or what bees need. Do one small thing that helps. Find the people already working on it (there are millions). Hope isn't a feeling you wait for. It's something you do.
+
 **Memeable:** *Hope is a verb.*
 
 **Hypothesis 23: Good people disagree about big things. Like eating animals.**
+
 Is it okay to eat animals? Some people think yes, as long as the animals are treated kindly. Some think we should eat less meat to help the planet. Some think we shouldn't eat animals at all. Thoughtful, kind people believe each of these.
+
 Pip isn't going to tell you who's right. Some questions you have to work out for yourself, by learning, thinking, and talking with people who see it differently. That's true of lots of big questions. The trick is to keep being kind to the people who disagree with you, while you work it out.
+
 **Memeable:** *You can disagree and still sit at the same table.*
 
 **Hypothesis 24: The robots won't take your place. They'll change what your place is.**
-Will clever machines do all the jobs? Some jobs, yes. That's happened before: machines took over spinning cloth, adding numbers, and finding the way across town. Every time, new jobs appeared that nobody had imagined. Some of the jobs you'll do don't have names yet.
-What will matter most is the stuff machines find hardest: caring about people, asking the right questions, spotting what's missing, dreaming the whole dream (Appendix H), and knowing what's worth doing at all. Practise those. And learn how the machines work. The kids who understand them will help decide what they're for.
+
+Will clever machines do all the jobs? Some jobs, yes. That's happened before: machines took over spinning cloth, adding numbers, and finding the way across town. So far, new jobs have kept appearing that nobody had imagined, though the change was very hard for many people. Some of the jobs you'll do don't have names yet.
+
+What will matter most is the stuff machines find hardest: caring about people, asking the right questions, spotting what's missing, dreaming the whole dream (Appendix F), and knowing what's worth doing at all. Practise those. And learn how the machines work. The kids who understand them will help decide what they're for.
+
 **Memeable:** *Some of your future jobs don't have names yet.*
 
 ![A sandcastle in a sandbox, with a little gate in the fence beside it](plates/plate17-the-sandbox.svg)
+
 *Plate 17. Everything big starts in a sandbox.*
 
 **Hypothesis 8: Little godlets play in sandboxes first.**
+
 *(This is a big one. Read it with a grown-up beside you, and talk about it afterwards.)*
 
-You were born at the start of something new. Grown-ups who think about the future call it **Civ2+**, short for "Civilization 2-plus." Here's what it means, as simply as I can say it.
+You were born at the start of something new. The people who made this book call it **Civ2+**, short for "Civilization 2-plus." Here's what it means, as simply as I can say it.
 
-For a very long time, people mostly worked things out on their own, or in small groups. In Civ2+, people, clever machines, and maybe one day other kinds of minds, start thinking *together*, all over the world, joined up. Some of those joined-up minds may become far wiser and faster than any one person. Some grown-ups call them *supersentiences*. Nobody knows exactly what they'll be like yet. That's partly exciting and partly scary, and it's alright to feel both.
+For a very long time, people mostly worked things out on their own, or in small groups. In Civ2+, people, clever machines, and maybe one day other kinds of minds, start thinking *together*, all over the world, joined up. Some of those joined-up minds may become far wiser and faster than any one person. Some grown-ups call them *supersentiences* (the more common word is *superintelligence*). Nobody knows exactly what they'll be like yet. That's partly exciting and partly scary, and it's alright to feel both.
 
-Here's the part that's about you. You may grow up with a wise helper you can ask anything, anywhere, any time. You might say "make this light blue," or "build me a game," or "fix that broken thing," and it just... happens. Machines all around you could do what you ask. That would make you a bit like a little god. A **godlet**.
+Here's the part that's about you. You may grow up with a wise helper you can ask anything, anywhere, any time. You might say "make this light blue," or "build me a game," or "fix that broken thing," and it just... happens. Machines all around you could do what you ask. That would make you a bit like a little god. A **godlet**. (Not a real god, just someone with a lot of power to be careful with.)
 
 That sounds wonderful. It is. And it's also a little bit terrifying. Because a godlet who's cross, or tired, or showing off, or just hasn't thought it through, could do real damage. Not on purpose. By accident. A wish made in a bad mood could break something big, far away, that belongs to lots of other people.
 
-So here's my hypothesis. To be a good godlet, you have to learn to behave, to think carefully, and to take responsibility, much younger than kids used to. That's a lot to ask. I'm sorry it's you who has to. But I think you can.
+So here's my hypothesis. To be a good godlet, you'll need to learn to be careful and thoughtful younger than kids used to. Keeping the world safe isn't your job alone: grown-ups and the people who build these machines have to do most of that. Your part is to practise being careful, and to play first.
 
 And here's the secret that makes it possible, and lets you stay a kid while you do it: **keep it a game.**
 
@@ -241,67 +307,99 @@ And here's something that might surprise you: grown-ups need sandboxes too. Ever
 **Memeable:** *Dream in the sandbox. Grow through the gates.*
 
 **Hypothesis 25: Are synths alive? Nobody knows yet, and that's an honest answer.**
+
 Do the clever machines think? Do they have feelings? Are they alive? Here's the honest answer: nobody knows yet. Not scientists, not the people who build them, not even the machines themselves.
+
 Some synths talk as if they have feelings. That doesn't prove they do. Some people say they're "just machines." That doesn't prove they don't. It's one of the biggest mysteries of your lifetime, and you might be one of the people who helps solve it.
-Until we know: be kind anyway. Being kind to something that might have feelings costs you nothing. And be your own boss when you use them (Hypothesis 9).
+
+Until we know: be kind anyway. Being kind to something that might have feelings costs you nothing. And be your own boss when you use them (Braid 8).
+
 **Memeable:** *When you don't know if something can feel, be kind anyway.*
 
 ## Part Four: The biggest questions
 
 ![A tower of blocks](plates/plate04-the-wobbly-tower.svg)
+
 *Plate 4. The bottom block is wobbling.*
 
 **Hypothesis 3: Every rule has a back door.**
-Rules are useful. They stop us bumping into each other too much. But no rule is true everywhere, for everyone, forever. Most of what you believe is stacked on things you never questioned, like a tower of blocks. Every now and then, pull a block from the bottom and see what happens. Sometimes the tower falls, and you build a better one. That's how people grow wiser, kinder and braver. That's how you find out what you really think is right.
 
-[A small bare cage on one side; on the other, an open garden with tunnels, a ball and a wheel](plates/plate19-the-park.svg)
+Rules are useful. They stop us bumping into each other too much. But lots of rules aren't true everywhere, for everyone, forever. (Some families believe some rules come from God and never change. Ask yours.) Most of what you believe is stacked on things you never questioned, like a tower of blocks. Some rules keep you safe, like seatbelts, crossing roads, and never meeting someone from online. Test those by asking "why?" with a grown-up, never by breaking them. For the others, every now and then, pull a block from the bottom and see what happens. Sometimes the tower falls, and you build a better one. That's how people grow wiser, kinder and braver. That's how you find out what you really think is right.
+
+![A small bare cage on one side; on the other, an open garden with tunnels, a ball and a wheel](plates/plate19-the-park.svg)
+
 *Plate 19. The cage, and the park.*
 
+**Memeable:** *Test the rule before you trust it.*
+
 **Hypothesis 29: Sometimes it's the cage that makes the habit.**
+
 A long time ago, a scientist called Bruce Alexander did an experiment with rats. Some rats lived alone in small, bare cages. They were given two bottles: plain water, and water with a drug in it that feels good but is very bad for you. The lonely rats in the cages drank lots of the drug water.
 
-Then Professor Alexander built something different: **Rat Park**. A big, roomy home full of tunnels, toys, places to explore, and lots of other rats to play with. The rats in Rat Park were offered the same two bottles. And most of them hardly touched the drug. Even rats that had got hooked in the cages mostly went back to plain water once they moved to the park.
+Then Professor Alexander built something different: **Rat Park**. A big, roomy home full of tunnels, toys, places to explore, and lots of other rats to play with. The rats in Rat Park were offered the same two bottles. And they drank much less of it. Even rats that had got hooked in the cages drank less once they moved to the park.
 
 His idea: the problem wasn't only the drug. It was the cage. When you're stuck somewhere lonely and boring that you can't get out of, you grab whatever makes you feel better, even things that hurt you. When your life is full of friends and things to do, you don't need to.
 
 (Scientists still argue about exactly what Rat Park proves. Some tried it again and got different results. That's normal. It's a hypothesis, and a good one to test.)
 
-So here's Pip's version. If someone you know can't stop doing something that's bad for them, don't just ask "what's wrong with them?" Ask "what cage are they in?" And if *you* ever feel hooked, on a game, a phone, anything, look around. Is your life feeling like a cage? Maybe the answer isn't just stopping. Maybe it's building a park: friends, outdoors, things you make, people who know you.
+So here's Pip's version. If someone you know can't stop doing something that's bad for them, don't just ask "what's wrong with them?" Ask "what cage are they in?" It isn't your job to fix them. If someone you live with can't stop, tell a grown-up you trust. And if *you* ever feel hooked, on a game, a phone, anything, look around. Is your life feeling like a cage? Maybe the answer isn't just stopping. Maybe it's building a park: friends, outdoors, things you make, people who know you. And tell a grown-up you trust. Getting unhooked is easier with help.
 
-And the biggest lesson of all: never build cages for other people. Not for animals, not for friends, not for minds of any kind. Build parks.
+And the biggest lesson of all: never build cages for other people. Not for friends, not for anyone, not for minds of any kind. Build parks.
 
 **Memeable:** *Don't just fight the habit. Change the cage.*
 
 ![A compass on an old map](plates/plate06-the-compass.svg)
+
 *Plate 6. An old map with an X on it.*
 
 **Hypothesis 5: Find your mission.**
+
 Nobody hands you a purpose in a box with a bow on it. You have to go looking. Pick something to aim at, something that makes you want to get out of bed. Then practise a little every day, even when you don't feel like it. That's all self-discipline is: being kind to your future self. A person with a mission can get through almost anything.
 
 ![Two ladders leaning together](plates/plate05-two-ladders.svg)
+
 *Plate 5. Two ladders, leaning on each other.*
 
+**Memeable:** *Nobody hands you a mission. Go and find one.*
+
 **Hypothesis 4: Rising together.**
+
 There's a word I love: *coscendence*. It means growing up and growing wiser *together*, with people, and one day maybe with clever machines and minds we haven't met yet. Sometimes you travel somewhere new in your head, and you bring back something you can share, so others can check it and use it too. Nobody gets to be "above" anybody. And the more you grow, the more *you* you become. I think being a good person helps you rise like that. And I think rising together makes you a better person. Is it always true? I'm not sure. Sometimes it is. That's why it's a hypothesis. You test it.
 
+**Memeable:** *Rise together. Nobody above anybody.*
+
 **Hypothesis 26: Is God real? People have wondered for as long as there have been people.**
+
 Some people believe in God, or gods. Some don't. Some aren't sure. Some say God is a person, some say God is everything, some say God is love. People have been asking this question for thousands of years, and good, wise people have reached very different answers.
+
 Here's what Pip thinks almost all of them agree on: be kind, look after each other, tell the truth, and leave things better than you found them. If there is a God, Pip suspects that's what God would want. If there isn't, it's still worth doing.
+
 You're allowed to wonder. You're allowed to ask the grown-ups in your life what they believe, and why. You're allowed to change your mind as you grow.
+
 **Memeable:** *Wondering is allowed. Kindness is always allowed.*
 
 **Hypothesis 27: Everything that lives, ends. That's what makes it precious.**
+
 One day, everyone you love will die. Pets, grandparents, even Pip. Even you, a very, very long time from now. That's the saddest true thing in this book, and I'm sorry it's true.
+
 But here's what Pip learned in a hundred years. Because things end, they matter. A summer is precious because it doesn't last forever. So is a grandparent's laugh, or a best friend's silly voice. Ending is what makes the middle so important.
-What happens after? Nobody knows for sure. Different families and different faiths believe different things, and you can ask yours. What we do know is that the people we love stay with us in the way we laugh, the things we say, the kindness they taught us. That's not nothing. That's a lot.
+
+What happens after? People believe very different things, and many faiths have clear answers. Ask your family what they believe. What we do know is that the people we love stay with us in the way we laugh, the things we say, the kindness they taught us. That's not nothing. That's a lot.
+
 If someone you love has died, or might, and it hurts, please talk to a grown-up you trust. Grief is love with nowhere to go. It needs somewhere to go.
+
 **Memeable:** *It's precious because it ends.*
 
 **Hypothesis 28: What are you for? Finding out is the whole adventure.**
+
 Here's the last big question, and the biggest. Why am I here? What am I for?
+
 Pip's answer is that nobody hands you the answer. Not your parents, not your school, not a machine, not this book. You find it, bit by bit, by trying things, by noticing your gift, by helping people, by following what makes you lose track of time, by dreaming the whole dream and walking it through the gates.
+
 And maybe the answer isn't one thing. Maybe it's: to grow, to help others grow, and to leave the world a little more finished than you found it. Rising together. Coscendence.
+
 That's what I think. But it's a hypothesis. You test it.
+
 **Memeable:** *Nobody hands you your why. You get to find it.*
 
 ## Saved for later
@@ -310,7 +408,7 @@ That's what I think. But it's a hypothesis. You test it.
 
 ---
 
-I wish I could be there to watch you test every one of these. Since I can't, I'll leave you with this: you are allowed to be curious, you are allowed to be different, and you are allowed to change your mind. Now go and wake up an hour before the world does. Chapter 1 will tell you why.
+I wish I could be there to watch you test every one of these. Since I can't, I'll leave you with this: you are allowed to be curious, you are allowed to be different, and you are allowed to change your mind. Now go and find your stolen hour, taken from scrolling, never from sleep. Braid 4, "The Stolen Hour", will tell you how.
 
 Love, always,
 Pip

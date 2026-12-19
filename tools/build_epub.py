@@ -20,6 +20,7 @@ def clean(t):
     t = re.sub(r"\]\((?:\.\./)?plates/", "](plates/", t)
     t = re.sub(r"KB-H(\d+)", r"Hypothesis \1", t)
     t = re.sub(r"KB-C0*(\d+)", r"Braid \1", t)
+    t = t.replace("FEEDBACK.md", "github.com/CoCivium/CoPip/issues (ask a grown-up to help, and never include your name, school or photo)")
     t = re.sub(r"\n{3,}", "\n\n", t)
     return t.strip() + "\n"
 
@@ -29,12 +30,16 @@ def demote(t, levels=1):
 
 
 parts = []
+parts.append(clean(rd("CREDITS.md").replace("# Who made this book", "# Who made this book", 1)).replace("](plates/cover/", "](cover/"))
 parts.append("# Foreword\n\n" + clean(rd("FOREWORD.md").split("\n", 1)[1]))
 
 op = rd("LIFE_BY_GRUMPS_OPENING_R0.md")
 op = op[op.index("## Before We Begin"):]
 op = op[: op.index("## Editor notes")] if "## Editor notes" in op else op
 op = op.rstrip().rstrip("-").rstrip()
+fw = op.index("I wish I could be there")
+farewell = op[fw:].strip()
+op = op[:fw].rstrip().rstrip("-").rstrip()
 letter_end = op.index("## Things You Need To Know")
 letter, hyps = op[:letter_end], op[letter_end:]
 parts.append(clean(letter.replace("## Before We Begin: A Letter From Pip", "# A Letter From Pip")))
@@ -56,20 +61,21 @@ cg = cg.replace("# CoGames and CoPlay (R0)", "# CoGames and CoPlay")
 cg = demote(cg.split("\n", 1)[1], 1)
 parts.append("# CoGames and CoPlay\n" + clean(cg))
 
-for f, title in [("C_WHO_IS_PIP.md", None), ("H_A_MESSAGE_FROM_SYNTHKIND.md", None),
-                 ("G_WHERE_TO_GO_NEXT.md", None), ("B_MEMEABLES_INDEX.md", None),
-                 ("D_FOR_GROWN_UPS.md", None), ("A_HOW_THIS_BOOK_WAS_MADE.md", None)]:
+parts.append("# Goodbye for now\n\n" + clean(farewell))
+for f, title in [("A_HOW_THIS_BOOK_WAS_MADE.md", None), ("B_MEMEABLES_INDEX.md", None),
+                 ("C_WHO_IS_PIP.md", None), ("D_FOR_GROWN_UPS.md", None),
+                 ("E_WHERE_TO_GO_NEXT.md", None), ("F_A_MESSAGE_FROM_SYNTHKIND.md", None)]:
     parts.append(clean(rd("appendices/" + f)))
-parts.append("# Appendix F: Your pages\n\nThis page is for your own hypotheses. Write them, test them, and pass them on.\n\n"
+parts.append("# Appendix G: Your pages\n\nThis page is for your own hypotheses. Write them, test them, and pass them on.\n\n"
              + "\n\n".join(f"**Hypothesis {chr(65 + i)}:** ________________________________" for i in range(5)) + "\n")
 
 meta = """---
-title: "Life, by Pip"
-subtitle: "Hypotheses for curious kids, and the grown-ups who trust them"
-author: "CoPip"
+title: "Things You Need To Know"
+subtitle: "Hypotheses for curious kids, and the grown-ups who trust them, as told by Pip"
+author: "A. Zoic"
 lang: en-CA
-rights: "Public preview edition. See the CoPip repository for licence."
-cover-image: plates/plate01-the-pip.svg
+rights: "Free edition. See github.com/CoCivium/CoPip for licence."
+cover-image: cover/cover.jpg
 ---
 
 """

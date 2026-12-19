@@ -1,12 +1,12 @@
 # Appendix B: Memeables index
 
-Each memeable is meant to travel on its own and lead back to its combo. Share freely; please keep the ID so people can find the story behind it.
+Each memeable is meant to travel on its own and lead back to the idea it came from. Share freely; please keep the ID so people can find the story behind it.
 
-| ID | Combo | Memeable |
+| Where | Idea | Memeable |
 |---|---|---|
 | KB-C001 | The Opinion Monster | *Every insult is a ladder in disguise.* |
 | KB-C002 | The Weather Radio | *Let the storm pass. The idea is right behind it.* |
-| KB-C003 | The Grown-ups Who Got It Wrong | *Let the hurting stop with you.* |
+| KB-C003 | The Grown-ups Who Got It Wrong | *Their mistakes are not your fault.* |
 | KB-C004 | The Stolen Hour | *Steal an hour a day. Build a second life.* |
 | KB-C005 | The Word "No" | *No is the bravest little word.* |
 | KB-C006 | The Backpack That Never Gets Heavy | *Fill your backpack with what you learn, not what you buy.* |

@@ -18,17 +18,17 @@ jobs:
       - name: Assemble and build
         run: |
           python3 tools/build_epub.py . _book.md
-          pandoc _book.md -o "Life-by-Pip-preview.epub" --toc --toc-depth=2 --split-level=1 --resource-path=.
-          sha256sum Life-by-Pip-preview.epub | tee Life-by-Pip-preview.epub.sha256
+          pandoc _book.md -o "Things-You-Need-To-Know.epub" --toc --toc-depth=2 --split-level=1 --resource-path=.
+          sha256sum Things-You-Need-To-Know.epub | tee Things-You-Need-To-Know.epub.sha256
       - uses: actions/upload-artifact@v4
         with:
           name: life-by-pip-epub
           path: |
-            Life-by-Pip-preview.epub
-            Life-by-Pip-preview.epub.sha256
+            Things-You-Need-To-Know.epub
+            Things-You-Need-To-Know.epub.sha256
       - name: Update rolling preview release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view preview >/dev/null 2>&1 || gh release create preview --prerelease --title "Life, by Pip (public preview)" --notes "Rolling preview ebook, rebuilt on every change to main. Not a finished book."
-          gh release upload preview Life-by-Pip-preview.epub Life-by-Pip-preview.epub.sha256 --clobber
+          gh release view preview >/dev/null 2>&1 || gh release create preview --prerelease --title "Things You Need To Know (rolling edition)" --notes "Rolling preview ebook, rebuilt on every change to main. Not a finished book."
+          gh release upload preview Things-You-Need-To-Know.epub Things-You-Need-To-Know.epub.sha256 --clobber

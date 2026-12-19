@@ -13,7 +13,6 @@ Rules for every CoGame:
 ![An armchair with tea and juice](../plates/plate09-the-armchair.svg)
 *Plate 9. Tea for them. Juice for you.*
 
-*Rick's original.*
 
 Old people know things. Really old people know *lots* of things, and most of them would love to talk to a young person who actually wants to listen.
 
@@ -36,30 +35,27 @@ Old people know things. Really old people know *lots* of things, and most of the
 Write down three mean or worrying things someone has said about you (or that you say to yourself). For each one, play detective: is it a **fact** anyone could check, or an **opinion**? Most turn out to be opinions. Cross those out with a big satisfying line.
 
 ## CoGame 3: The Bottom Block (tests KB-H3, KB-C007)
-Pick one thing "everybody knows" (e.g. *kids should go to bed at 8*, *homework helps you learn*). Ask "how do you know?" five times in a row, each time about the last answer. Did you reach a solid block, or a wobbly one? Talk about it with a grown-up.
+Pick one thing "everybody knows" (like *kids should go to bed at 8*, or *homework helps you learn*). Ask "how do you know?" five times in a row, each time about the last answer. Did you reach a solid block, or a wobbly one? Talk about it with a grown-up.
 
 ## CoGame 4: The Stolen Hour Challenge (tests KB-C004)
-For one week, get up earlier than everyone else (with a grown-up's OK). Use the hour for one small thing you choose. At the end of the week, show someone what you made.
+For one week, find one spare hour, from screen time, not sleep (with a grown-up's OK). Use the hour for one small thing you choose. At the end of the week, show someone what you made.
 
 ## CoGame 5: The Weather Report (tests KB-C002)
 Three times a day, give your feelings a weather forecast: sunny, cloudy, stormy, foggy. After a week, look back. Did every storm pass? What song changed the weather fastest?
 
 ## CoGame 6: Argue With the Machine (tests KB-C008, with FU and a grown-up)
-Pick any memeable from Appendix B. Ask an AI (FU, or another one your grown-up approves) to argue *against* it. Then you argue back. Decide together who made the best point. Check at least one thing the machine said, so you're its boss.
+Pick any memeable from Appendix B. With your grown-up running it, ask an AI (FU, or another one your grown-up approves) to argue *against* it. Then you argue back. Decide together who made the best point. Check at least one thing the machine said, so you're its boss.
 
 ## CoGame 7: The U-Turn Jar (tests KB-C010)
 Every time someone in your house says "I was wrong, I think differently now," they put a token (a button, a bean) in a jar. When the jar is full, the family gets a treat. Grown-ups count too. Especially grown-ups.
 
 ## CoGame 8: Bully Translator (tests KB-H6)
-With a friend, take turns saying a (made-up, not too mean) insult. The other person translates it into what the bully is *really* saying underneath: "I feel small," "I'm scared nobody likes me," "someone is mean to me at home." Practise the kind, slightly sad smile.
+With a friend, take turns saying a (made-up, not too mean) insult. The other person translates it into what the bully is *really* saying underneath: "I feel small," "I'm scared nobody likes me," "I want to look tough." Practise the kind, slightly sad smile.
 
 ## CoGame 9: The Coscendence Relay (tests KB-H4)
 In a group, each person learns one small thing (a knot, a card trick, three words in another language) and teaches it to the next person. The team wins when everyone can do everything. Nobody wins alone.
 
 ## CoGame 10: Through the Gates (tests KB-H8; play with a grown-up)
-![A sandcastle in a sandbox, with a little gate in the fence beside it](../plates/plate17-the-sandbox.svg)
-*Plate 17. Everything big starts in a sandbox.*
-
 Think of one big change you'd love to make to your home, school or town. Then walk it through the gates:
 1. **Sandbox gate:** draw it, build it in a game, or make a cardboard model. Break it on purpose. What goes wrong?
 2. **Friends gate:** show two friends. What do they like? What worries them?

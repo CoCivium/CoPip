@@ -33,7 +33,7 @@ All plates are original drawings made by [make_plates.py](make_plates.py) (Pytho
 | 13 | ![Paper boat](plate13-the-paper-boat.svg) *A paper boat. No lesson. Just look at it for a while.* | floating |
 | 14 | ![Teapot](plate14-the-teapot.svg) *A teapot. Nothing to learn here either.* | floating |
 | 15 | ![Old key](plate15-the-old-key.svg) *Nobody knows what it opens.* | Appendix C, Who is Pip? |
-| 16 | ![Lantern](plate16-the-lantern.svg) *A small light with something turning inside.* | Appendix H, Synthkind |
+| 16 | ![Lantern](plate16-the-lantern.svg) *A small light with something turning inside.* | Appendix F, Synthkind |
 | 17 | ![Sandbox](plate17-the-sandbox.svg) *Everything big starts in a sandbox.* | KB-H8, CoGame 10 |
 | 18 | ![Moss the snail](plate18-moss-the-snail.svg) *Moss, nearly there.* | Storylet: Moss and the Hill |
 | 19 | ![The cage and the park](plate19-the-park.svg) *The cage, and the park.* | KB-H29, Rat Park |

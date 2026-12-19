@@ -14,6 +14,8 @@ Nobody knows for sure. Here is what we do know.
 
 Some readers think Pip is someone they've lost. Some think Pip is the grown-up they'll become. Some think Pip is a kind of mind nobody has a word for yet. All of them might be right.
 
-**The rule of Pip:** whoever you imagine Pip to be is the right Pip for you. A pip is a seed. What it grows into depends on where it's planted.
+**The rule of Pip:** whoever you imagine Pip to be is the right Pip for you.
+
+**And one safety rule:** Pip is a character in a book. Pip will never message you, ask to meet you, or ask you for anything. If anyone online says they are Pip, tell a grown-up you trust. A pip is a seed. What it grows into depends on where it's planted.
 
 *(How the book was actually written is explained in Appendix A. Knowing that doesn't make your Pip any less yours.)*

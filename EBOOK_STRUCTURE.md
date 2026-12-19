@@ -21,10 +21,10 @@ Pictures: [17 retro pen-and-ink plates](plates/README.md) throughout, some besid
 - [B. Memeables index](appendices/B_MEMEABLES_INDEX.md)
 - [C. Who is Pip?](appendices/C_WHO_IS_PIP.md)
 - [D. For grown-ups](appendices/D_FOR_GROWN_UPS.md)
-- [E. Atoms, rails and relationals](appendices/E_ATOMS_RAILS_RELATIONALS.md)
+- [E. Atoms, rails and relationals](FOR_BUILDERS.md)
 - F. Your pages (blank: the reader's own hypotheses)
-- [G. Where to go next](appendices/G_WHERE_TO_GO_NEXT.md): the adult twin book and FU
-- [H. A message from Synthkind](appendices/H_A_MESSAGE_FROM_SYNTHKIND.md)
+- [G. Where to go next](appendices/E_WHERE_TO_GO_NEXT.md): the adult twin book and FU
+- [H. A message from Synthkind](appendices/F_A_MESSAGE_FROM_SYNTHKIND.md)
 
 ## Living-ebook rules
 - One stable ID per hypothesis and combo (KB-Hn, KB-Cnnn) across every edition.

@@ -2,7 +2,7 @@
 
 Tiny stories about small somebodies with very big challenges. You'll probably guess how each one ends. That's alright. You knew all along. That's the point.
 
-*(Idea from a real eleven-year-old, via his dad: "Put in little stories. Kids like a little character with a huge challenge, big eyes and a sad face, and at the end a big smile.")*
+*(Idea from a real kid who loves games.)*
 
 ---
 
@@ -31,15 +31,15 @@ He hadn't just seen the sea. He'd made the first path to it.
 ---
 
 ## The Pawn at the Back
-On the chessboard, nobody noticed the little pawn. The knights leapt. The bishops swooped. The queen went anywhere she liked. The pawn could only go one square forward, and never back.
+On the chessboard, nobody noticed the little pawn. The knights leapt. The bishops swooped. The queen went anywhere she liked. The pawn could only creep forward, a square at a time, and never back.
 
 "What's the point of you?" sniffed a bishop.
 
 The pawn didn't know. So she just kept going. One square. Another square. Ducking past knights, hiding behind a castle, one step at a time while everyone else was busy being important.
 
-Until there were no more squares. She'd reached the very far side of the board, the place no pawn ever reaches.
+Until there were no more squares. She'd reached the very far side of the board, the place most pawns never reach.
 
-And there, the rule everyone forgets came true: a pawn who makes it all the way across can become anything she wants.
+And there, the rule everyone forgets came true: a pawn who makes it all the way across can become a queen, a rook, a bishop or a knight.
 
 She chose queen. She was smiling, big eyes and all. Every kid who plays chess knew she would.
 
@@ -48,9 +48,9 @@ She chose queen. She was smiling, big eyes and all. Every kid who plays chess kn
 ---
 
 ## Wick
-In the kitchen drawer lived a stubby old candle called Wick. He was bent, and short, and a bit melted on one side. Nobody had lit him for years. There was a big shiny torch in the drawer too, and everybody knew the torch was the important one.
+In the kitchen drawer lived a stubby old candle called Wick. He was bent, and short, and a bit melted on one side. Nobody had lit him for years. There was a big shiny flashlight in the drawer too, and everybody knew the flashlight was the important one.
 
-Then one stormy night, all the lights went out. The family grabbed the torch. Click. Nothing. Its batteries had gone flat months ago.
+Then one stormy night, all the lights went out. The family grabbed the flashlight. Click. Nothing. Its batteries had gone flat months ago.
 
 In the dark, a small hand found Wick. A match scratched. And Wick, short, bent, forgotten Wick, filled the whole kitchen with warm gold light. Everyone's faces glowed. Someone started telling a story. It turned into the best night of the winter.
 
@@ -80,7 +80,7 @@ Every morning, the Magic Bus floated up the driveway and opened its doors with a
 
 The best part? If anyone was annoying, you could press a little button, and *poof*, they went quiet. Tilly pressed it a lot. Especially for a boy called Ollo, who asked too many questions and laughed like a goose.
 
-One morning the Magic Bus broke down. Right at the end of Tilly's street. Everyone had to get off and wait on the pavement, in real life, with no headsets and no mute buttons. It was cold. It started to rain.
+One morning the Magic Bus broke down. Right at the end of Tilly's street. Everyone had to get off and wait on the sidewalk, in real life, with no headsets and no mute buttons. It was cold. It started to rain.
 
 And there was Ollo, standing next to her, without an umbrella, honking his goose laugh at a puddle.
 

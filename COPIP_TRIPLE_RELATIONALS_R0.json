@@ -8,8 +8,8 @@
     "FU": {"name": "Ficus Unbound", "where": "https://github.com/CoCivium/CoCivium/tree/main/fu", "entrance": "docs/Public/LastPhD/20261214/fubar-r0.md", "audience": "everyone; kids with parental or adult guidance", "stage": "public, not formally launched", "coordination": "CoCivium/CoCivium#541"}
   },
   "opsrels": [
-    {"from": "CoPip", "op": "CROSS_REFERENCES", "to": "IntelligentAliens", "via": "appendices/G_WHERE_TO_GO_NEXT.md"},
-    {"from": "CoPip", "op": "POINTS_READERS_TO", "to": "FU", "via": "appendices/G_WHERE_TO_GO_NEXT.md"},
+    {"from": "CoPip", "op": "CROSS_REFERENCES", "to": "IntelligentAliens", "via": "appendices/E_WHERE_TO_GO_NEXT.md"},
+    {"from": "CoPip", "op": "POINTS_READERS_TO", "to": "FU", "via": "appendices/E_WHERE_TO_GO_NEXT.md"},
     {"from": "CoPip", "op": "SENDS_ADVISORIES_TO", "to": "FU", "via": "CoCivium fu/advisory_inbox"},
     {"from": "IntelligentAliens", "op": "INVITED_TO_LINK", "to": "CoPip", "via": "advisory issue (not an edit; IntelligentAliens has its own active editor)"}
   ],
