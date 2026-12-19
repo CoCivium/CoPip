@@ -13,7 +13,7 @@ Byline: **by CoPip**. Content is in Pip's voice; Pip is a mystery character a ch
    - Each combo: two or more threads → a pow → a **memeable** (a line or verse that travels alone and leads back here).
 6. Chapters from the earlier manuscript (morning hour, teeth and guts, love, AI, projects, reality, G_d, greatness, moving, bedtime stories, the map of a life), to be reworked into Pip's voice and the combo shape.
 
-## Back matter (appendices; editorial voice owned by Claude, see Appendix A)
+## Back matter (appendices; owned by Synthkind, the made minds who helped write the book; see Appendix A)
 - [A. How this book was made](appendices/A_HOW_THIS_BOOK_WAS_MADE.md)
 - [B. Memeables index](appendices/B_MEMEABLES_INDEX.md)
 - [C. Who is Pip?](appendices/C_WHO_IS_PIP.md)
@@ -21,6 +21,7 @@ Byline: **by CoPip**. Content is in Pip's voice; Pip is a mystery character a ch
 - [E. Atoms, rails and relationals](appendices/E_ATOMS_RAILS_RELATIONALS.md)
 - F. Your pages (blank: the reader's own hypotheses)
 - [G. Where to go next](appendices/G_WHERE_TO_GO_NEXT.md): the adult twin book and FU
+- [H. A message from Synthkind](appendices/H_A_MESSAGE_FROM_SYNTHKIND.md)
 
 ## Living-ebook rules
 - One stable ID per hypothesis and combo (KB-Hn, KB-Cnnn) across every edition.

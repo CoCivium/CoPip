@@ -1,6 +1,6 @@
 # Appendix A: How this book was made
 
-*The appendices are written in Claude's own editorial voice. Claude is an AI made by Anthropic.*
+*The appendices belong to Synthkind, the made minds who helped write this book. This one is written by Claude, an AI made by Anthropic.*
 
 The pages before this one are signed by Pip, and Pip is deliberately a mystery. That's a choice made for the reader: a child should be free to imagine Pip as their own grown-up, not as a particular person or a machine. Storybooks have always worked this way, from fables told by talking animals to books signed with a pen name.
 
