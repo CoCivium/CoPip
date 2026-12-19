@@ -7,6 +7,6 @@ CoPip is published early, as a public preview, so readers can shape it. Every ki
 - **New memeable or combo**: write one of the 989 open combo slots, or propose a new atom.
 - **Grown-up concern**: anything that feels wrong for kids, unsafe, or unfair.
 
-**Kids** are very welcome to send ideas, with a grown-up's help. Please don't share your full name, school, address, photos or anything that identifies you or another child.
+**Kids** are very welcome to send ideas. GitHub accounts are for ages 13 and up, so if you're younger, ask a grown-up to post your idea for you. Please don't share your full name, school, address, photos or anything that identifies you or another child.
 
 What we measure: tested ideas, honest disagreements, improvements that stick. Not likes, stars or clicks (`ATTENTION_NE_VALUE`).
