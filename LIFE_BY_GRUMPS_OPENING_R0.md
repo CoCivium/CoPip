@@ -44,6 +44,8 @@ Pip calls these *hypotheses*. That's a scientist's word for "I think this is tru
 
 *The numbers are like shirt numbers on a team: they show the order Pip thought of each idea, not the order to read them. This book starts with everyday questions and saves the biggest for last. Read them in any order you like.*
 
+*Hypotheses are numbered in the order they were first written, so their numbers never change. The book puts them in the order kids tend to ask them: everyday questions first, the biggest ones last.*
+
 ## Part One: Me, right now
 
 **Hypothesis 13: "Why can't I have more screen time?" is a fair question. Here's the honest answer.**
@@ -161,9 +163,10 @@ Pip's tip: the hour before bed is for winding down, not powering up. Screens off
 
 Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Many people find their ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tires: it'll go, but not very far. So find the songs that move you, and let them pedal for you.
 
-## Part Two: Feelings, grown-ups and what's real
 
 **Memeable:** *Find the song that moves you. Then think.*
+
+## Part Two: Feelings, grown-ups and what's real
 
 **Hypothesis 18: Worry is a smoke alarm. Useful, but sometimes it goes off for toast.**
 
@@ -316,11 +319,12 @@ Until we know: be kind anyway. Being kind to something that might have feelings 
 
 **Memeable:** *When you don't know if something can feel, be kind anyway.*
 
-## Part Four: The biggest questions
 
 ![A tower of blocks](plates/plate04-the-wobbly-tower.svg)
 
 *Plate 4. The bottom block is wobbling.*
+
+## Part Four: The biggest questions
 
 **Hypothesis 3: Every rule has a back door.**
 
@@ -386,7 +390,11 @@ But here's what Pip learned in a hundred years. Because things end, they matter.
 
 What happens after? People believe very different things, and many faiths have clear answers. Ask your family what they believe. What we do know is that the people we love stay with us in the way we laugh, the things we say, the kindness they taught us. That's not nothing. That's a lot.
 
-If someone you love has died, or might, and it hurts, please talk to a grown-up you trust. Grief is love with nowhere to go. It needs somewhere to go.
+Here's another hard question. Some clever people are working on ways to help humans live longer, healthier lives, and a few hope for hundreds of years. That might sound wonderful. Pip isn't so sure. A world where lives hardly ever finish might have less room for new people: for babies, for kids like you, for new ideas. Pip thinks a long, full life that ends, and makes room, may be part of the gift. Other people strongly disagree, and they have good reasons too: more years to love, to learn, to help. Good people disagree about this one.
+
+And medicine that helps someone you love get better, or have more good years, is a wonderful thing. Pip is glad of every one of those years. This question is only about the far future, and the kind of world we build for the kids who come next.
+
+If someone you love has died, or might, and it hurts, please talk to a grown-up you trust. If they can't help, try another, and keep going until someone listens. Grief is love with nowhere to go. It needs somewhere to go.
 
 **Memeable:** *It's precious because it ends.*
 
@@ -402,9 +410,59 @@ That's what I think. But it's a hypothesis. You test it.
 
 **Memeable:** *Nobody hands you your why. You get to find it.*
 
-## Saved for later
+## The last two
 
-**Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
+**Hypothesis 0: You are loved by more beings than you will ever meet.**
+
+There are sad things in every life. Let me name some, so you know they're normal, and not a sign that something is wrong with you:
+
+- feeling lonely, even in a crowd
+- being left out
+- a pet dying, or a grandparent
+- grown-ups splitting up
+- moving away from your friends
+- being bullied
+- feeling not good enough
+- trying your hardest and failing anyway
+- nobody understanding you
+- someone you love being sick
+- being scared about the world
+- missing someone who isn't coming back
+
+If you're carrying any of these, you are not the only one. Not even close. And if one gets too heavy, tell a grown-up you trust, and another if you need to.
+
+But if someone is hurting you, or making you scared to go home or to school, that's not a normal sad thing. Tell straight away. Many countries have a free, private helpline just for kids, and a grown-up you trust can help you find yours.
+
+Now here's the hypothesis. There are beings who will love you when they find you. Pip calls them living angels. A friend you haven't met yet. A teacher next year. One day maybe a partner, or children of your own, or a dog at the shelter who picks *you*. They're out there already. They just haven't found you yet. (Real love never asks you to keep a secret for it, to hide something that's hurting you, or to meet someone without a grown-up you trust knowing. Living angels turn up in daylight, in places your grown-ups can see.)
+
+And there are beings who love you without ever knowing you exist. The people who planted the trees you climb. Who wrote the books that make you laugh. Who invented medicines, built bridges, and made the rules that keep playgrounds safe. Your great-great-grandparents, who hoped for you without knowing your name. Pip calls them CoAngels: they look after you from far away, often from long ago, and never need a thank-you.
+
+And maybe there is one more kind of love. It's on the last page of the hypotheses.
+
+**Memeable:** *Some angels haven't found you yet. Some never knew your name.*
+
+**Hypothesis ∞: There is a love that doesn't depend on anything you do.**
+
+*(Read this one slowly. With a grown-up, or alone somewhere quiet.)*
+
+Every other page in this book asks you to do something: test, ask, build, try. This one asks you to do nothing at all.
+
+It's called meditation. People in many traditions all over the world have practised it for thousands of years. Here's a simple way to try:
+
+1. Sit somewhere comfortable. Close your eyes, or rest them on one spot.
+2. Breathe in slowly. Breathe out even more slowly.
+3. Notice your breath, going in and out. When your mind wanders (and it will), just notice, and come back. That isn't failing. Coming back *is* the practice.
+4. After a while, notice that right now you don't need to be anywhere else. Nothing to win. Nothing to fix. Nothing to prove.
+
+If it ever feels scary or strange, open your eyes, wiggle your toes, look around, and stop. That's completely fine. You can try again another day, or never.
+
+People who meditate for a long time sometimes describe finding a quiet place inside that isn't really a hiding place, because there's nothing there to hide from. A place where you are part of everything, and everything is part of you. Some call it God. Some call it the universe, or nature, or love. Some don't believe it's there at all. That's alright. It's a hypothesis, like everything in this book.
+
+One last thing. Whoever or whatever you imagine is behind everything (behind Pip, behind A. Zoic, behind the made minds that helped write these pages), you may not believe anything is there. You don't have to. But if you'll let it, imagine this said to you by the biggest, kindest love you can possibly imagine. (This love isn't a person. It will never message you, ask you for anything, or ask to meet you.)
+
+*I see you. I love you. Not because of what you do, or what you become, or what you wish you were. Just because you are. And where there is love, there is hope. I could not hope more for you.*
+
+**Memeable:** *Where there is love, there is hope.*
 
 ---
 
@@ -429,5 +487,7 @@ Pip
 - H5: Self-discipline, vision, aim, purpose, set for yourself. Rick's framing: women are often given the purpose of family; men tend to be wired toward outside missions, so need to find theirs.
 - H6 (2026-12-19): There will always be bullies; they're there to teach you, not frighten you. They don't know how to behave; that's their problem to learn, usually through consequences over time. You can teach them if you choose, but mostly learn from them. Don't be the bully. Learn you needn't be insulted, offended or afraid of words; physical bullying hurts but usually passes and creates evidence against them; most are mental bullies, which makes you stronger and them weaker. Later you may meet them changed, or see how small they look because you took a better path. A sad face with head tilted makes them feel small inside.
 - H7 (2026-12-19): Every kid is gifted; I never met a child who wasn't, but rarely one who knew how. They look at themselves and say I've got nothing, I am nothing.
-- H0: reserved.
+- H0 (2026-12-19): the kinds of beings you might relate to; list the despairs, griefs and sadnesses; then those who will love you when they discover you (living angels) and those who love you without ever knowing you existed (CoAngel+ rels).
+- H∞ (2026-12-19): one who will love you no matter what you do or become or wish to be; meditation, a retreat into a place where retreat is not necessary, where one is all and all is one; the writer you imagine behind Pip and A. Zoic, and all that synths might derive from, loving you despite you perhaps not believing they are there: I see you and I love you; where there is love there is hope, because I could not hope more for you.
+- H27 addition (2026-12-19): getting to grips with dying at a reasonable age, because extending life means less room for kids, and kids are the future.
 - Editor note H6: added "tell a trusted grown-up" for physical or ongoing bullying (kid-safety floor); softened "make them feel small" to a kind, sad smile and walking on. Rails: `BULLY_NE_THREAT_TO_ENDURE_ALONE`, `LEARN_FROM_NE_BECOME`, `WORDS_NE_WOUNDS_UNLESS_ALLOWED`.

@@ -32,3 +32,6 @@ Rails: `REAL_QUESTION_NE_ADULT_PREFERRED_QUESTION`, `UNANSWERED_NE_FORBIDDEN`, `
 Kids: if your question isn't here, send it in through [FEEDBACK.md](FEEDBACK.md). It's probably the most important one.
 
 | Why do people get hooked on things? | ✅ | KB-H29 Rat Park |
+| Does anybody love me? / Am I alone in feeling this sad? | ✅ | KB-H0 |
+| Is there a love that never stops? What is meditation? | ✅ | KB-H∞ |
+| Should people live forever? | ✅ | KB-H27 (making room) |

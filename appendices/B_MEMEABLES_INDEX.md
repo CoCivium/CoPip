@@ -43,3 +43,5 @@ Each memeable is meant to travel on its own and lead back to the idea it came fr
 | KB-H27 | Everything that lives, ends. That's what makes it precious. | *It's precious because it ends.* |
 | KB-H28 | What are you for? Finding out is the whole adventure. | *Nobody hands you your why. You get to find it.* |
 | KB-H29 | Sometimes it's the cage that makes the habit. | *Don't just fight the habit. Change the cage.* |
+| KB-H0 | You are loved by more beings than you will ever meet | *Some angels haven't found you yet. Some never knew your name.* |
+| KB-H∞ | There is a love that doesn't depend on anything you do | *Where there is love, there is hope.* |

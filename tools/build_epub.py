@@ -45,7 +45,7 @@ letter, hyps = op[:letter_end], op[letter_end:]
 parts.append(clean(letter.replace("## Before We Begin: A Letter From Pip", "# A Letter From Pip")))
 hyps = hyps.replace("## Things You Need To Know", "# Things You Need To Know")
 hyps = re.sub(r"(?m)^## (Part [^\n]+|Saved for later)$", r"## \1", hyps)
-hyps = re.sub(r"(?m)^\*\*(Hypothesis \d+: .+?)\*\*\s*$", r"### \1", hyps)
+hyps = re.sub(r"(?m)^\*\*(Hypothesis (?:\d+|∞): .+?)\*\*\s*$", r"### \1", hyps)
 parts.append(clean(hyps))
 
 st = rd("storylets/STORYLETS_R0.md")

@@ -38,9 +38,14 @@
   "hypotheses": [
     {
       "id": "KB-H0",
-      "title": "Saved for later",
+      "title": "You are loved by more beings than you will ever meet",
       "rails": [
-        "UNWRITTEN_NE_EMPTY"
+        "LIVING_ANGEL_NE_STRANGER_WHO_ASKS_FOR_SECRETS"
+      ],
+      "memeable": "Some angels haven't found you yet. Some never knew your name.",
+      "rels": [
+        "CoAngel",
+        "CoAngelsAbide"
       ]
     },
     {
@@ -239,6 +244,23 @@
       "id": "KB-H29",
       "title": "Sometimes it's the cage that makes the habit.",
       "memeable": "Don't just fight the habit. Change the cage."
+    },
+    {
+      "id": "KB-HINF",
+      "title": "There is a love that doesn't depend on anything you do",
+      "memeable": "Where there is love, there is hope.",
+      "rels": [
+        "CoMetaAttractor+",
+        "G_dSide+",
+        "CoHope",
+        "CoLove"
+      ],
+      "rails": [
+        "UNCONDITIONAL_LOVE_NE_PERSON_WHO_CONTACTS_YOU",
+        "MEDITATION_NE_ESCAPE",
+        "HYPOTHESIS_NE_DOCTRINE"
+      ],
+      "source": "rick Ballard, 2026-12-19"
     }
   ],
   "relations": [
@@ -334,8 +356,9 @@
       27,
       28
     ],
-    "Saved": [
-      0
+    "The last two": [
+      0,
+      "∞"
     ]
   }
 }

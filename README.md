@@ -14,7 +14,7 @@ First free edition, 2026. (Earlier working titles: *Life By Grumps*, *Life, by P
 - **[Download the free ebook](https://github.com/CoCivium/CoPip/releases/latest)** · [Publishing plan](PUBLISHING.md)
 - [Ebook structure](EBOOK_STRUCTURE.md) · [Foreword](FOREWORD.md) · [Appendices](appendices/) (Appendix A says honestly how the book was made)
 - [Book overview](BOOK_README.md)
-- [Pip's opening letter + Things You Need To Know (KB-H0..H29, in reading order)](LIFE_BY_GRUMPS_OPENING_R0.md)
+- [Pip's opening letter + Things You Need To Know (KB-H0..H29 and H∞, in reading order)](LIFE_BY_GRUMPS_OPENING_R0.md)
 - [Combo hypotheses with memeables: 48 atoms, 999 slots, 10 written](combos/COMBOS_WRITTEN_R0.md)
 - [CoGames and CoPlay: learning games, starting with The Gift Hunt](cogames/COGAMES_R0.md)
 - [Storylets: tiny stories, big eyes, big challenges](storylets/STORYLETS_R0.md)
