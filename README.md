@@ -16,9 +16,12 @@ Working title: *Life By Grumps*. Status: R0 working draft, not a released book.
 - [CoScendence relational bundle](COSCENDENCE_RELATIONALS_KIDBOOK_R0.md)
 
 ## Family
-Part of CoAll / CoCivium. Planned launch triple: *AIs & IAs* (adults, living ebook) + CoPip (kids) + FU, Ficus Unbound (everyone; kids with parental or adult guidance). A plan, not a release.
+Part of CoAll / CoCivium. Planned launch triple: [*AI, IA and Intelligent Aliens*](https://github.com/CoCivium/IntelligentAliens) (adults, living ebook) + CoPip (kids) + FU, Ficus Unbound (everyone; kids with parental or adult guidance). A plan, not a release.
 
 Seeded from [CoCivium docs/Books/KidBook_LifeByGrumps](https://github.com/CoCivium/CoCivium/tree/main/docs/Books/KidBook_LifeByGrumps) at commit 3d117ca9. CoPip is now the primary home; the CoCivium folder points here.
+
+## Public preview: feedback welcome
+This book is published early on purpose. [How to give feedback](FEEDBACK.md). Triple relationals (CoPip, *AI, IA and Intelligent Aliens*, FU): [COPIP_TRIPLE_RELATIONALS_R0.json](COPIP_TRIPLE_RELATIONALS_R0.json).
 
 ## Contribute
 Edit a hypothesis, write a combo slot, or propose a new atom through an issue or pull request. No identifying details of any real child, please.

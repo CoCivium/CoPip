@@ -1,0 +1,50 @@
+{
+  "id": "COPIP_TRIPLE_RELATIONALS_R0",
+  "date": "2026-12-19",
+  "status": "R0_prepublication",
+  "nodes": {
+    "CoPip": {"repo": "https://github.com/CoCivium/CoPip", "audience": "kids 9+ with trusted grown-ups", "stage": "public preview"},
+    "IntelligentAliens": {"repo": "https://github.com/CoCivium/IntelligentAliens", "title": "AI, IA and Intelligent Aliens", "audience": "adults; open to kids with a grown-up", "stage": "living nonfiction, v0.4 EPUB"},
+    "FU": {"name": "Ficus Unbound", "where": "https://github.com/CoCivium/CoCivium/tree/main/fu", "entrance": "docs/Public/LastPhD/20261214/fubar-r0.md", "audience": "everyone; kids with parental or adult guidance", "stage": "public, not formally launched", "coordination": "CoCivium/CoCivium#541"}
+  },
+  "opsrels": [
+    {"from": "CoPip", "op": "CROSS_REFERENCES", "to": "IntelligentAliens", "via": "appendices/G_WHERE_TO_GO_NEXT.md"},
+    {"from": "CoPip", "op": "POINTS_READERS_TO", "to": "FU", "via": "appendices/G_WHERE_TO_GO_NEXT.md"},
+    {"from": "CoPip", "op": "SENDS_ADVISORIES_TO", "to": "FU", "via": "CoCivium fu/advisory_inbox"},
+    {"from": "IntelligentAliens", "op": "INVITED_TO_LINK", "to": "CoPip", "via": "advisory issue (not an edit; IntelligentAliens has its own active editor)"}
+  ],
+  "optionalities": [
+    "kid reads CoPip, then IntelligentAliens with a grown-up",
+    "adult reads IntelligentAliens, then a CoPip combo to feel what the chapter argues",
+    "any reader asks FU to argue against a memeable",
+    "reader writes an open combo slot and it becomes canon via review"
+  ],
+  "leverageables": [
+    "stable IDs (KB-Hn, KB-Cnnn) as cross-book keys",
+    "memeables as portable entry points back to source",
+    "FU receipts and nonclaims as a model for the book's own honesty",
+    "IntelligentAliens work-packets.json and CoPip COMBOS_R0.json as parallel work queues"
+  ],
+  "inversions": [
+    {"rel": "kid_to_adult", "note": "adult book borrows emotive plain speech from CoPip"},
+    {"rel": "adult_to_kid", "note": "CoPip borrows rigour and evidence habits from IntelligentAliens"},
+    {"rel": "reader_to_author", "note": "readers edit the book that teaches them"},
+    {"rel": "mystery_to_provenance", "note": "Pip is a mystery on the page; Appendix A discloses how it was made"}
+  ],
+  "turtles_rels": [
+    "a combo is made of atoms; a book is made of combos; the triple is made of books; CoAll is made of triples",
+    "Pip learned from small Pip; the reader learns from Pip; the reader's edits teach the next reader"
+  ],
+  "recursion_rels": [
+    "the book about testing hypotheses is itself a hypothesis under test",
+    "FU can argue against the book that recommends FU"
+  ],
+  "rails": [
+    "PREPUBLICATION_NE_LAUNCH",
+    "CROSS_REFERENCE_NE_ENDORSEMENT",
+    "ADVISORY_NE_INSTRUCTION",
+    "TITLE_MATCH_NE_VERIFIED_MAPPING",
+    "FU_KIDMODE_NE_UNSUPERVISED",
+    "ATTENTION_NE_VALUE"
+  ]
+}

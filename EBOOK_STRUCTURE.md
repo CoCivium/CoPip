@@ -20,6 +20,7 @@ Byline: **by CoPip**. Content is in Pip's voice; Pip is a mystery character a ch
 - [D. For grown-ups](appendices/D_FOR_GROWN_UPS.md)
 - [E. Atoms, rails and relationals](appendices/E_ATOMS_RAILS_RELATIONALS.md)
 - F. Your pages (blank: the reader's own hypotheses)
+- [G. Where to go next](appendices/G_WHERE_TO_GO_NEXT.md): the adult twin book and FU
 
 ## Living-ebook rules
 - One stable ID per hypothesis and combo (KB-Hn, KB-Cnnn) across every edition.
