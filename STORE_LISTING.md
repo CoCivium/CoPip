@@ -3,7 +3,7 @@
 Files: [latest release](https://github.com/CoCivium/CoPip/releases/latest) → `Things-You-Need-To-Know.epub` and `Things-You-Need-To-Know-cover.jpg` (1600 × 2560).
 
 **Title:** Things You Need To Know
-**Subtitle:** Hypotheses for curious kids, and the grown-ups who trust them
+**Subtitle:** Pip's big ideas for curious kids growing up with AI, IA and Synthkind
 **Author / contributor:** A. Zoic (pen name) · Narrator: Pip · Steward: rick Ballard
 **Publisher:** InSeed (or leave blank)
 **Language:** English · **Price:** free · **Reading age:** 9–12, read with a grown-up

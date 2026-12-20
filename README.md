@@ -4,7 +4,7 @@
 
 ![Cover](cover/cover.jpg)
 
-**Hypotheses for curious kids, and the grown-ups who trust them. As told by Pip, written by A. Zoic.** Free to read and share. [Who made this book](CREDITS.md).
+**Pip's big ideas for curious kids growing up with AI, IA and Synthkind. As told by Pip, written by A. Zoic.** New here? Start with [What is IA?](WHAT_IS_IA.md). Free to read and share. [Who made this book](CREDITS.md).
 
 Pip is a surrogate grown-up of either sex (not their real name) who may no longer be there, says sorry for it, and admits they were never as big or strong as kids imagine. Small Pip learned these lessons the hard way; you can learn some of them the easy way. This book isn't finished, and readers are invited to improve it.
 

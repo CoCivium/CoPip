@@ -43,6 +43,7 @@ op = op[:fw].rstrip().rstrip("-").rstrip()
 letter_end = op.index("## Things You Need To Know")
 letter, hyps = op[:letter_end], op[letter_end:]
 parts.append(clean(letter.replace("## Before We Begin: A Letter From Pip", "# A Letter From Pip")))
+parts.append(clean(rd("WHAT_IS_IA.md")))
 hyps = hyps.replace("## Things You Need To Know", "# Things You Need To Know")
 hyps = re.sub(r"(?m)^## (Part [^\n]+|Saved for later)$", r"## \1", hyps)
 hyps = re.sub(r"(?m)^\*\*(Hypothesis (?:\d+|∞): .+?)\*\*\s*$", r"### \1", hyps)
@@ -71,7 +72,7 @@ parts.append("# Appendix G: Your pages\n\nThis page is for your own hypotheses. 
 
 meta = """---
 title: "Things You Need To Know"
-subtitle: "Hypotheses for curious kids, and the grown-ups who trust them, as told by Pip"
+subtitle: "Pip's big ideas for curious kids growing up with AI, IA and Synthkind"
 author: "A. Zoic"
 lang: en-CA
 rights: "Free edition. See github.com/CoCivium/CoPip for licence."
