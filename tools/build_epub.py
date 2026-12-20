@@ -13,6 +13,13 @@ def rd(p):
     return (repo / p).read_text(encoding="utf-8").replace("\r\n", "\n")
 
 
+def boxes(t):
+    t = re.sub(r"(?m)^(\*\*Memeable:\*\*.*)$", r"::: memeable\n\1\n:::", t)
+    t = re.sub(r"(?m)^(\*\*Talk about it:\*\*.*)$", r"::: talk\n\1\n:::", t)
+    t = re.sub(r"(?m)^\*(Plate \d+\.[^*\n]*)\*\s*$", r"::: caption\n\1\n:::", t)
+    return t
+
+
 def clean(t):
     t = re.sub(r"(?m)^Rails?:.*$", "", t)
     t = re.sub(r"\s*\((?:tests|play with)[^)]*\)", "", t)
@@ -80,5 +87,5 @@ cover-image: cover/cover.jpg
 ---
 
 """
-out.write_text(meta + "\n\n".join(parts), encoding="utf-8")
+out.write_text(meta + boxes("\n\n".join(parts)), encoding="utf-8")
 print(out, len(out.read_text()), "chars")
