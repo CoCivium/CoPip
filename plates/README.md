@@ -55,3 +55,9 @@ All plates are original drawings made by [make_plates.py](make_plates.py) (Pytho
 | 35 | ![A small door standing up out of an open book](plate35-the-book-door.svg) *Step in. Remember the way back out.* | KB-H10 |
 
 Want more pictures, nearly every page? Add a plate function, keep the style rules, and send it in.
+| 36 | ![A magnifying glass held over two leaves, one real and one paper](plate36-the-magnifier.svg) | A magnifying glass held over two leaves, one real and one paper |
+| 37 | ![Two kids at desks side by side, a folded note passing between them](plate37-two-desks.svg) | Two kids at desks side by side, a folded note passing between them |
+| 38 | ![Two hands reaching to meet across a dividing line](plate38-hands-across-the-line.svg) | Two hands reaching to meet across a dividing line |
+| 39 | ![A round table with two different dinners and two chairs](plate39-the-round-table.svg) | A round table with two different dinners and two chairs |
+| 40 | ![A small robot kneeling by a sprout, a question mark above](plate40-sprout-and-bot.svg) | A small robot kneeling by a sprout, a question mark above |
+| 41 | ![A small figure on a hill looking up at many stars](plate41-under-the-stars.svg) | A small figure on a hill looking up at many stars |

@@ -17,7 +17,7 @@ Thirty-one honest hypotheses for curious kids about screens, bullies, friends, w
 
 Pip was once small, scared, bullied, and sure every mean word was true. Pip learned these lessons the hard way, so you can learn some of them the easy way.
 
-Inside: 31 hypotheses, from "Why can't I have more screen time?" to "What are you for?"; five short storylets about small somebodies with big challenges; ten braided ideas that go *pow*; twelve games to test the ideas with friends, family and the oldest people you know; thirty-five hand-drawn pictures; and honest notes for grown-ups.
+Inside: 31 hypotheses, from "Why can't I have more screen time?" to "What are you for?"; five short storylets about small somebodies with big challenges; ten braided ideas that go *pow*; twelve games to test the ideas with friends, family and the oldest people you know; forty-one hand-drawn pictures; and honest notes for grown-ups.
 
 Every safety page sends kids to more than one trusted grown-up. Contested questions (God, death, marriage, eating animals, whether machines can feel) are shown from several sides, without picking one.
 

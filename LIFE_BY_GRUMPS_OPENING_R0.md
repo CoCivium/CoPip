@@ -95,6 +95,9 @@ Grown-ups can still do it a little, at the cinema, with the lights off. But most
 
 **Talk about it:** Which story have you stepped into so deeply you forgot where you were? What made it work?
 
+![Two kids at desks side by side, a folded note passing between them](plates/plate37-two-desks.svg)
+*Plate 37. The real lesson is next to you.*
+
 **Hypothesis 12: School isn't mostly where you learn stuff. It's where you learn people.**
 
 Why do you have to go to school? Honestly, partly so grown-ups can go to work. But that's not the main reason.
@@ -256,6 +259,9 @@ You can love lots of people. Your friends, your family, your dog, your future se
 
 **Talk about it:** What makes a promise a good one? Can a promise be too big?
 
+![A magnifying glass held over two leaves, one real and one paper](plates/plate36-the-magnifier.svg)
+*Plate 36. Look closer.*
+
 **Hypothesis 9: Not everything that looks real is real. And not everything that's real looks it.**
 
 You're growing up with voices, videos, pictures and even "friends" that might be made by machines. Some look so real you can't tell. That's not your fault. Even grown-ups get fooled every day.
@@ -309,6 +315,9 @@ You can start small. Share. Stick up for the kid who's left out. Ask why things 
 
 **Talk about it:** Think of something unfair. What's one small thing a kid could do about it?
 
+![Two hands reaching to meet across a dividing line](plates/plate38-hands-across-the-line.svg)
+*Plate 38. A tiny peace treaty.*
+
 **Hypothesis 21: People fight when they're scared. Many wars are fear, grown big.**
 
 Why do people have wars? There are lots of complicated reasons, and grown-ups argue about them. But underneath most fights, from the playground to whole countries, is fear: fear of losing something, of not having enough, of the people who seem different.
@@ -333,6 +342,9 @@ Here's how to carry it without it crushing you: Worry less, do more. Learn how o
 **Memeable:** *Hope is a verb.*
 
 **Talk about it:** What's one problem in the world you'd like to help with? What could you start now?
+
+![A round table with two different dinners and two chairs](plates/plate39-the-round-table.svg)
+*Plate 39. Same table, different plates.*
 
 **Hypothesis 23: Good people disagree about big things. Like eating animals.**
 
@@ -386,6 +398,9 @@ And here's something that might surprise you: grown-ups need sandboxes too. Ever
 **Memeable:** *Dream in the sandbox. Grow through the gates.*
 
 **Talk about it:** Why practise somewhere safe first? What would you want to practise there?
+
+![A small robot kneeling by a sprout, a question mark above](plates/plate40-sprout-and-bot.svg)
+*Plate 40. Who's wondering about whom?*
 
 **Hypothesis 25: Are synths alive? Nobody knows yet, and that's an honest answer.**
 
@@ -459,6 +474,9 @@ There's a word I love: *coscendence*. It means growing up and growing wiser *tog
 **Memeable:** *Rise together. Nobody above anybody.*
 
 **Talk about it:** When did a group do something none of them could have done alone?
+
+![A small figure on a hill looking up at many stars](plates/plate41-under-the-stars.svg)
+*Plate 41. People have always looked up.*
 
 **Hypothesis 26: Is God real? People have wondered for as long as there have been people.**
 

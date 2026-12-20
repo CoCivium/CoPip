@@ -639,11 +639,13 @@ def main(out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     from more_plates import NEW
-    for i, (slug, title, fn) in enumerate(PLATES + NEW, 1):
+    from more_plates2 import NEW2
+    allp = PLATES + NEW + NEW2
+    for i, (slug, title, fn) in enumerate(allp, 1):
         p = Pen(20261219 + i)
         fn(p)
         (out / f"{slug}.svg").write_text(p.svg(title), encoding="utf-8")
-    print(len(PLATES) + len(NEW), "plates")
+    print(len(allp), "plates")
 
 
 if __name__ == "__main__":
