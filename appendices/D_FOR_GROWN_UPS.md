@@ -15,3 +15,7 @@ This book talks to children aged 9+ about real things: love and marriage, death,
 **Privacy.** No details identifying any real child appear in this book. Please keep it that way when contributing.
 
 Rails: `PRIVATE_SECRET_NE_IMPOSED_SECRET`, `ONE_TRUSTED_ADULT_NE_ENOUGH`, `PARENT_NE_ALWAYS_SAFE`, `PARENTAL_GUIDANCE_NE_PARENTAL_SURVEILLANCE`, `HYPOTHESIS_NE_DOCTRINE`, `BULLY_NE_THREAT_TO_ENDURE_ALONE`.
+
+## Talking it through
+
+Each hypothesis ends with a **Talk about it** question for families, clubs and classrooms. Let kids disagree, with you and with Pip. The goal is good conversation, not right answers. We make no claim that the book raises test scores (the largest trial of Philosophy for Children found no gain in reading or maths); what it offers is practice at thinking out loud, kindly, together.

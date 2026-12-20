@@ -71,6 +71,8 @@ Then sit down with your grown-up and make a screen plan *together*. Bring your b
 
 **Memeable:** *Make more than you scroll.*
 
+**Talk about it:** What's one thing a screen gives you that nothing else does, and one thing it takes away?
+
 ![A small door standing up out of an open book](plates/plate35-the-book-door.svg)
 *Plate 35. Step in. Remember the way back out.*
 
@@ -91,6 +93,8 @@ Grown-ups can still do it a little, at the cinema, with the lights off. But most
 
 **Memeable:** *Step into the story. Remember the way back out.*
 
+**Talk about it:** Which story have you stepped into so deeply you forgot where you were? What made it work?
+
 **Hypothesis 12: School isn't mostly where you learn stuff. It's where you learn people.**
 
 Why do you have to go to school? Honestly, partly so grown-ups can go to work. But that's not the main reason.
@@ -102,6 +106,8 @@ Maybe one day a magic bus full of virtual-reality machines will pick you up from
 So learn your times tables, sure. But pay attention to the people. They're the real lesson.
 
 **Memeable:** *Facts you can look up. People you have to learn.*
+
+**Talk about it:** What have you learned from a person at school that wasn't on any lesson plan?
 
 ![A flower in a pavement crack](plates/plate07-flower-in-the-crack.svg)
 
@@ -121,6 +127,8 @@ And here's the best part. One day, years from now, you might bump into an old bu
 
 **Memeable:** *Bullies are teachers who don't know it yet.*
 
+**Talk about it:** Why do you think some people try to make others feel small? What could help stop it?
+
 ![Two sailboats drifting apart](plates/plate32-two-boats.svg)
 *Plate 32. Still sailing, just not side by side.*
 
@@ -132,6 +140,8 @@ Friendships are like boats. Some sail beside you for your whole life. Some sail 
 
 **Memeable:** *A friendship that ends was still a friendship.*
 
+**Talk about it:** Can a friendship change without anyone doing anything wrong? How?
+
 ![A row of pebbles, every one different](plates/plate33-the-pebbles.svg)
 *Plate 33. Find the normal one.*
 
@@ -142,6 +152,8 @@ Am I normal? Almost every kid asks it, usually at night, usually alone. Here's t
 If something about you feels very different, and it's bothering you, tell a grown-up you trust. Sometimes "different" has a name, and a name can come with help, and with other people just like you. But different is not broken. You'll see in Hypothesis 7: some gifts look odd until they're unwrapped.
 
 **Memeable:** *Normal is a place nobody actually lives.*
+
+**Talk about it:** If nobody is normal, why do so many people try so hard to seem it?
 
 ![A gift box opening](plates/plate08-the-gift.svg)
 
@@ -159,6 +171,8 @@ And if you still can't find it, ask someone who loves you. They can often see it
 
 **Memeable:** *Nobody is nothing. Some gifts just haven't been unwrapped.*
 
+**Talk about it:** What's a gift that never gets a gold star? Who do you know who has one?
+
 ![A crescent moon over a pillow](plates/plate21-moon-and-pillow.svg)
 *Plate 21. Saving the game.*
 
@@ -170,6 +184,8 @@ Pip's tip: the hour before bed is for winding down, not powering up. Screens off
 
 **Memeable:** *Sleep is when your brain saves the game.*
 
+**Talk about it:** How does the world look different after a good sleep compared with a bad one?
+
 ![An old horn record player](plates/plate02-the-music-horn.svg)
 
 *Plate 2. Music, coming out of an old horn.*
@@ -180,6 +196,8 @@ Put on music that makes your chest feel big. Music that gives you goosebumps. Th
 
 
 **Memeable:** *Find the song that moves you. Then think.*
+
+**Talk about it:** Is there a song that changes how you think or feel? What does it do to you?
 
 ## Part Two: Feelings, grown-ups and what's real
 
@@ -196,6 +214,8 @@ And if the alarm goes off a lot, for a long time, tell a grown-up you trust. Lot
 
 **Memeable:** *Is it fire, or is it toast?*
 
+**Talk about it:** How can you tell a real alarm from burnt toast? Who helps you check?
+
 ![A whistling kettle](plates/plate30-the-kettle.svg)
 *Plate 30. Big feelings, letting off steam.*
 
@@ -209,6 +229,8 @@ And if a grown-up's anger ever makes you feel unsafe, tell another grown-up you 
 
 **Memeable:** *Big feelings spill on whoever's nearest.*
 
+**Talk about it:** Why might a grown-up shout about something that isn't really what they're upset about?
+
 ![Height marks on a door frame](plates/plate31-the-height-marks.svg)
 *Plate 31. Growing, one line at a time.*
 
@@ -220,6 +242,8 @@ Pip isn't the right one to answer them all here. A grown-up you trust is, along 
 
 **Memeable:** *No body question is a silly question.*
 
+**Talk about it:** Who are the grown-ups you could ask a body question? Why does it help to have more than one?
+
 ![A kite on a long string](plates/plate03-the-kite.svg)
 
 *Plate 3. Held on a long, loose string.*
@@ -229,6 +253,8 @@ Pip isn't the right one to answer them all here. A grown-up you trust is, along 
 You can love lots of people. Your friends, your family, your dog, your future self. Love has no limit. But a promise, like getting married, is a big one. Some people see it as a contract, some as a sacred vow, some as both; ask your family what they believe. Either way, it's about how you'll behave, not a fence around your heart. Some people love being married. Some find it isn't right for them. Neither of them is broken. And if grown-ups in your family split up, it is never because of you. Just remember: you don't have to do something only because everyone else does. Choose your promises carefully, and keep the ones you make.
 
 **Memeable:** *Love has no limit. Promises should fit.*
+
+**Talk about it:** What makes a promise a good one? Can a promise be too big?
 
 **Hypothesis 9: Not everything that looks real is real. And not everything that's real looks it.**
 
@@ -247,6 +273,8 @@ And the other half: some true things look unbelievable. Whales sing. Octopuses h
 
 **Memeable:** *Surprising isn't the same as fake. Smooth isn't the same as real.*
 
+**Talk about it:** How do you check whether something you saw online is real?
+
 ![A magician's hat, wand and coin](plates/plate23-the-magic-hat.svg)
 *Plate 23. Nobody has explained this one to you yet.*
 
@@ -261,6 +289,8 @@ You're growing up surrounded by things that feel like magic: machines that answe
 You'll meet Hypothesis 8 later. Power that feels like magic still needs a sandbox first. The best wizards in every story are the careful ones.
 
 **Memeable:** *Explaining the magic doesn't kill it. It hands you the wand.*
+
+**Talk about it:** Is something less wonderful once you know how it works? Or more?
 
 ## Part Three: The world out there
 
@@ -277,6 +307,8 @@ You can start small. Share. Stick up for the kid who's left out. Ask why things 
 
 **Memeable:** *Unfair is the bit of the world that's still unfinished.*
 
+**Talk about it:** Think of something unfair. What's one small thing a kid could do about it?
+
 **Hypothesis 21: People fight when they're scared. Many wars are fear, grown big.**
 
 Why do people have wars? There are lots of complicated reasons, and grown-ups argue about them. But underneath most fights, from the playground to whole countries, is fear: fear of losing something, of not having enough, of the people who seem different.
@@ -286,6 +318,8 @@ Here's the hopeful part. Fear shrinks when people get to know each other. That's
 If war in the news is scaring you, talk about it with a grown-up. It's a big thing to carry on your own.
 
 **Memeable:** *Every friendship across a line is a tiny peace treaty.*
+
+**Talk about it:** When have you seen fear make people act angry? What helped calm it down?
 
 ![A globe on a stand](plates/plate24-the-globe.svg)
 *Plate 24. Still turning.*
@@ -298,6 +332,8 @@ Here's how to carry it without it crushing you: Worry less, do more. Learn how o
 
 **Memeable:** *Hope is a verb.*
 
+**Talk about it:** What's one problem in the world you'd like to help with? What could you start now?
+
 **Hypothesis 23: Good people disagree about big things. Like eating animals.**
 
 Is it okay to eat animals? Some people think yes, as long as the animals are treated kindly. Some think we should eat less meat to help the planet. Some think we shouldn't eat animals at all. Thoughtful, kind people believe each of these.
@@ -305,6 +341,8 @@ Is it okay to eat animals? Some people think yes, as long as the animals are tre
 Pip isn't going to tell you who's right. Some questions you have to work out for yourself, by learning, thinking, and talking with people who see it differently. That's true of lots of big questions. The trick is to keep being kind to the people who disagree with you, while you work it out.
 
 **Memeable:** *You can disagree and still sit at the same table.*
+
+**Talk about it:** Can two good people disagree about something big and both still be good? How should they talk?
 
 ![A toolbox with a spanner and a gear](plates/plate34-toolbox-and-gear.svg)
 *Plate 34. Some of these jobs don't have names yet.*
@@ -316,6 +354,8 @@ Will clever machines do all the jobs? Some jobs, yes. That's happened before: ma
 What will matter most is the stuff machines find hardest: caring about people, asking the right questions, spotting what's missing, dreaming the whole dream (Appendix F), and knowing what's worth doing at all. Practise those. And learn how the machines work. The kids who understand them will help decide what they're for.
 
 **Memeable:** *Some of your future jobs don't have names yet.*
+
+**Talk about it:** What's a job that might change because of robots? What new job might appear?
 
 ![A sandcastle in a sandbox, with a little gate in the fence beside it](plates/plate17-the-sandbox.svg)
 
@@ -345,6 +385,8 @@ And here's something that might surprise you: grown-ups need sandboxes too. Ever
 
 **Memeable:** *Dream in the sandbox. Grow through the gates.*
 
+**Talk about it:** Why practise somewhere safe first? What would you want to practise there?
+
 **Hypothesis 25: Are synths alive? Nobody knows yet, and that's an honest answer.**
 
 Do the clever machines think? Do they have feelings? Are they alive? Here's the honest answer: nobody knows yet. Not scientists, not the people who build them, not even the machines themselves.
@@ -354,6 +396,8 @@ Some synths talk as if they have feelings. That doesn't prove they do. Some peop
 Until we know: be kind anyway. Being kind to something that might have feelings costs you nothing. And be your own boss when you use them (Braid 8).
 
 **Memeable:** *When you don't know if something can feel, be kind anyway.*
+
+**Talk about it:** What would convince you that something is alive? Would it be the same for a synth?
 
 
 ![A tower of blocks](plates/plate04-the-wobbly-tower.svg)
@@ -372,6 +416,8 @@ Rules are useful. They stop us bumping into each other too much. But lots of rul
 
 **Memeable:** *Test the rule before you trust it.*
 
+**Talk about it:** Which rule would you like to change, and what's the fair way to try?
+
 **Hypothesis 29: Sometimes it's the cage that makes the habit.**
 
 A long time ago, a scientist called Bruce Alexander did an experiment with rats. Some rats lived alone in small, bare cages. They were given two bottles: plain water, and water with a drug in it that feels good but is very bad for you. The lonely rats in the cages drank lots of the drug water.
@@ -388,6 +434,8 @@ And the biggest lesson of all: never build cages for other people. Not for frien
 
 **Memeable:** *Don't just fight the habit. Change the cage.*
 
+**Talk about it:** Can a place make a habit easier or harder? What would a good park look like for you?
+
 ![A compass on an old map](plates/plate06-the-compass.svg)
 
 *Plate 6. An old map with an X on it.*
@@ -402,11 +450,15 @@ Nobody hands you a purpose in a box with a bow on it. You have to go looking. Pi
 
 **Memeable:** *Nobody hands you a mission. Go and find one.*
 
+**Talk about it:** If you could fix one thing in the world, what would it be?
+
 **Hypothesis 4: Rising together.**
 
 There's a word I love: *coscendence*. It means growing up and growing wiser *together*, with people, and one day maybe with clever machines and minds we haven't met yet. Sometimes you travel somewhere new in your head, and you bring back something you can share, so others can check it and use it too. Nobody gets to be "above" anybody. And the more you grow, the more *you* you become. I think being a good person helps you rise like that. And I think rising together makes you a better person. Is it always true? I'm not sure. Sometimes it is. That's why it's a hypothesis. You test it.
 
 **Memeable:** *Rise together. Nobody above anybody.*
+
+**Talk about it:** When did a group do something none of them could have done alone?
 
 **Hypothesis 26: Is God real? People have wondered for as long as there have been people.**
 
@@ -417,6 +469,8 @@ Here's what Pip thinks almost all of them agree on: be kind, look after each oth
 You're allowed to wonder. You're allowed to ask the grown-ups in your life what they believe, and why. You're allowed to change your mind as you grow.
 
 **Memeable:** *Wondering is allowed. Kindness is always allowed.*
+
+**Talk about it:** What do the people around you believe? What questions would you like to ask them?
 
 ![A tree with one leaf falling](plates/plate25-the-falling-leaf.svg)
 *Plate 25. Making room.*
@@ -437,6 +491,8 @@ If someone you love has died, or might, and it hurts, please talk to a grown-up 
 
 **Memeable:** *It's precious because it ends.*
 
+**Talk about it:** What's something precious because it doesn't last forever?
+
 ![A signpost pointing every way](plates/plate29-the-signpost.svg)
 *Plate 29. Every way is a way.*
 
@@ -451,6 +507,8 @@ And maybe the answer isn't one thing. Maybe it's: to grow, to help others grow, 
 That's what I think. But it's a hypothesis. You test it.
 
 **Memeable:** *Nobody hands you your why. You get to find it.*
+
+**Talk about it:** What do people come to you for? Could that be a clue?
 
 ## The last two
 
@@ -486,6 +544,8 @@ And maybe there is one more kind of love. It's on the last page of the hypothese
 
 **Memeable:** *Some angels haven't found you yet. Some never knew your name.*
 
+**Talk about it:** Who are the beings, people or animals, who care about you, including ones you've never met?
+
 ![One drop falling into a still pond](plates/plate27-ripples.svg)
 *Plate 27. One drop, and everything moves.*
 
@@ -511,6 +571,8 @@ One last thing. Whoever or whatever you imagine is behind everything (behind Pip
 *I see you. I love you. Not because of what you do, or what you become, or what you wish you were. Just because you are. And where there is love, there is hope. I could not hope more for you.*
 
 **Memeable:** *Where there is love, there is hope.*
+
+**Talk about it:** Where is a quiet place, inside you or outside, where you feel safe?
 
 ---
 

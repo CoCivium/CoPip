@@ -10,11 +10,12 @@ You're growing up at a strange and exciting time. For the first time, people are
 
 Here's a hypothesis to test as you grow up: *the best synths and IAs won't try to be human. They'll be honest about being different, like a friendly alien who tells you the truth.* Watch and see if it comes true.
 
-Three rules, for now and for later:
+Four rules, for now and for later:
 
 1. **Use AIs and IAs with a grown-up you trust,** especially new ones.
 2. **Never give one your name, school, address, photos or passwords,** however friendly it seems.
 3. **A machine can help you think. It can't love you the way people can.** Keep your people close.
+4. **Check it three ways.** Ask a person, look at a second source, and ask yourself: does this make sense?
 
 ![A lantern with a gear inside](plates/plate16-the-lantern.svg)
 *Plate 16, again. A small light with something turning inside.*
