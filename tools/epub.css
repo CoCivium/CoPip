@@ -1,0 +1,10 @@
+﻿body { font-family: Georgia, "Times New Roman", serif; font-size: 1.08em; line-height: 1.7; margin: 0 5%; }
+p { margin: 0 0 1em 0; }
+h1 { font-size: 1.7em; text-align: center; margin: 2em 0 1.2em; page-break-before: always; }
+h2 { font-size: 1.35em; margin: 2em 0 0.8em; }
+h3 { font-size: 1.2em; margin: 2.2em 0 0.8em; padding-top: 0.6em; border-top: 2px solid #d9c7a0; }
+img { display: block; max-width: 100%; margin: 1.2em auto 0.3em; }
+.caption { text-align: center; font-style: italic; font-size: 0.92em; color: #5a4a3a; margin: 0 0 1.4em; }
+.memeable { margin: 1.2em 0; padding: 0.7em 1em; background: #f3ead6; border-left: 5px solid #8a6d3b; border-radius: 4px; }
+.talk { margin: 0.6em 0 1.6em; padding: 0.6em 1em; border: 1.5px dashed #8a6d3b; border-radius: 6px; }
+.memeable p, .talk p { margin: 0; }

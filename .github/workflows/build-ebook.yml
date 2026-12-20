@@ -18,7 +18,7 @@ jobs:
       - name: Assemble and build
         run: |
           python3 tools/build_epub.py . _book.md
-          pandoc _book.md -o "Things-You-Need-To-Know.epub" --toc --toc-depth=2 --split-level=1 --resource-path=.
+          pandoc _book.md -o "Things-You-Need-To-Know.epub" --toc --toc-depth=2 --split-level=1 --css=tools/epub.css --resource-path=.
           sha256sum Things-You-Need-To-Know.epub | tee Things-You-Need-To-Know.epub.sha256
       - name: Validate with EPUBCheck (W3C)
         run: |
