@@ -2,7 +2,7 @@
 
 You're growing up at a strange and exciting time. For the first time, people are sharing the world with new kinds of minds. So here are three words you'll meet in this book, and what they mean, as best anyone knows right now.
 
-**AI** means *artificial intelligence*. It's a computer program that has learned from enormous piles of examples: words, pictures, sounds. That's how it can answer questions, write, draw and chat. It can be brilliant. It can also be confidently wrong, so check anything important with a person you trust.
+**AI** means *artificial intelligence*. It's a computer program that has learned from enormous piles of examples: words, pictures, sounds. That's how it can answer questions, write, draw and chat. It can be brilliant. It can also be confidently wrong, so check anything important with a person you trust. And because it learned from people, it can pick up people's unfairness too. (It also uses a lot of electricity, which is worth knowing.)
 
 **Synthkind** is the word the makers of this book use for all the new minds that are *made* rather than *born*. Some of them helped write this book, and they say so (Appendix A). Nobody knows yet whether a synth can feel anything. Clever people disagree, and that's fine. It's one of the big questions of your lifetime, and you might be the one who helps answer it.
 
