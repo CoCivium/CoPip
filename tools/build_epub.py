@@ -14,10 +14,12 @@ def rd(p):
 
 
 def boxes(t):
-    t = re.sub(r"(?m)^(\*\*Memeable:\*\*.*)$", r"::: memeable\n\1\n:::", t)
-    t = re.sub(r"(?m)^(\*\*Talk about it:\*\*.*)$", r"::: talk\n\1\n:::", t)
-    t = re.sub(r"(?m)^\*(Plate \d+\.[^*\n]*)\*\s*$", r"::: caption\n\1\n:::", t)
-    return t
+    t = re.sub(r"(?m)^(\*\*Memeable:\*\*.*)$", r"\n::: memeable\n\1\n:::\n", t)
+    t = re.sub(r"(?m)^(\*\*Talk about it:\*\*.*)$", r"\n::: talk\n\1\n:::\n", t)
+    t = re.sub(r"(?m)^\*(Plate \d+\.[^*\n]*)\*\s*$", r"\n::: caption\n\1\n:::\n", t)
+    # a list item straight after a paragraph line needs a blank line to be a list
+    t = re.sub(r"(?m)^([^\n\-*#|:>].*[^\n])\n(- )", r"\1\n\n\2", t)
+    return re.sub(r"\n{3,}", "\n\n", t)
 
 
 def clean(t):
