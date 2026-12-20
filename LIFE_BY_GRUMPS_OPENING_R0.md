@@ -116,19 +116,19 @@ So learn your times tables, sure. But pay attention to the people. They're the r
 
 *Plate 7. It grew anyway.*
 
-**Hypothesis 6: Bullies are teachers who don't know it yet.**
+**Hypothesis 6: Mean words say more about the speaker than about you.**
 
-There will always be bullies. I'm sorry about that. But a bully doesn't get to decide how you feel about yourself. And even a bully can end up teaching you something.
+There will always be bullies. I'm sorry about that. But a bully doesn't get to decide how you feel about yourself. And even a bad time with a bully can teach you something good about yourself: how strong you are, and who your real friends are.
 
-Here's the secret: bullies haven't learned how to be kind yet. That's *their* problem, not yours, and they've got a lot of learning to do. Often life teaches them, slowly, through what happens to them because of how they behave. You can try to help them learn, if you choose. But mostly, just learn from them.
+Here's the secret: bullies haven't learned how to be kind yet. That's *their* problem, not yours, and they've got a lot of learning to do. Often life teaches them, slowly, through what happens to them because of how they behave. You can try to help them learn, if you choose and if it's safe. But mostly, look after yourself first.
 
-Not how to be a bully. Never that. First rule: don't be the bully. What you learn instead is this: words can really hurt, and that's not your fault. But you get to decide whether a bully's words are *true* about you. Mostly, they aren't. And every mean thing they do leaves a trail that shows exactly who they are.
+First rule: don't be the bully. Ever. Being mean never teaches anyone anything good. What you learn instead is this: words can really hurt, and that's not your fault. But you get to decide whether a bully's words are *true* about you. Mostly, they aren't. And every mean thing they do leaves a trail that shows exactly who they are.
 
 If someone hurts your body, or keeps scaring you, or you feel stuck, that's different. Tell a grown-up you trust, straight away. And don't stop at one. Tell another, and another: a teacher, an aunt, a coach, a doctor, a friend's mom or dad, until someone helps. If the grown-up who should be keeping you safe is the one hurting you, that is never your fault, and it's exactly the time to tell someone else. That isn't tattling. That's being brave and smart at the same time.
 
 And here's the best part. One day, years from now, you might bump into an old bully and find they've grown into somebody totally different. Or you might find they look small and wobbly, much smaller than they ever seemed, because you grew so much bigger by choosing a better path. Either way, you won't need to be afraid of them ever again. You can just give them a kind, slightly sad little smile, tilt your head, and walk on, taller.
 
-**Memeable:** *Bullies are teachers who don't know it yet.*
+**Memeable:** *Mean words say more about the speaker than about you.*
 
 **Talk about it:** Why do you think some people try to make others feel small? What could help stop it?
 
@@ -230,7 +230,7 @@ That doesn't make it okay to be shouted at. But it can help to know it's often n
 
 And if a grown-up's anger ever makes you feel unsafe, tell another grown-up you trust. Then another, if you need to.
 
-**Memeable:** *Big feelings spill on whoever's nearest.*
+**Memeable:** *Big feelings spill on whoever's nearest. That's not your fault.*
 
 **Talk about it:** Why might a grown-up shout about something that isn't really what they're upset about?
 
@@ -429,7 +429,7 @@ Rules are useful. They stop us bumping into each other too much. But lots of rul
 
 *Plate 19. The cage, and the park.*
 
-**Memeable:** *Test the rule before you trust it.*
+**Memeable:** *Test a rule by asking why, not by breaking it.*
 
 **Talk about it:** Which rule would you like to change, and what's the fair way to try?
 

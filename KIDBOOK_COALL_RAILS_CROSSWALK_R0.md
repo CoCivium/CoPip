@@ -23,7 +23,7 @@ Rails:
 | H2 | Love is big; promises should fit | `CONTRACT_NE_LOVE`, `NORM_NE_OBLIGATION`, `FREEDOM_NE_UNKINDNESS` | consent and contracts between plural intelligences |
 | H3 | Every rule has a back door | `RULE_NE_UNIVERSAL`, `QUESTIONING_NE_DISCARDING`, `REBUILD_NE_DEMOLISH` | assumption-stack audits; norms for AIs/IAs |
 | H4 | Rising together (coscendence) | `BETTER_PERSON_NE_ALWAYS_COSCENDENT` (Rick: sometimes, not always) | coscendence across humans, AIs, IAs |
-| H6 | Bullies are teachers who don't know it yet | `BULLY_NE_THREAT_TO_ENDURE_ALONE`, `LEARN_FROM_NE_BECOME`, `WORDS_NE_WOUNDS_UNLESS_ALLOWED` | power, coercion and resilience between intelligences |
+| H6 | Mean words say more about the speaker than about you | `BULLY_NE_THREAT_TO_ENDURE_ALONE`, `LEARN_FROM_NE_BECOME`, `WORDS_NE_WOUNDS_UNLESS_ALLOWED` | power, coercion and resilience between intelligences |
 | H5 | Find your mission | `PURPOSE_GIVEN_NE_PURPOSE_FOUND`, `DISCIPLINE_NE_PUNISHMENT` | purpose for non-human minds |
 
 ## FU+ rels (Ficus Unbound) and the launch triple
