@@ -4,7 +4,7 @@ subtitle: "Les grandes idées de Pip pour les jeunes curieux qui grandissent ave
 author: "A. Zoic"
 lang: fr-CA
 rights: "Édition gratuite. Pour la licence, voir github.com/CoCivium/CoPip."
-cover-image: cover/cover.jpg
+cover-image: cover/cover-fr.jpg
 ---
 
 # Qui a fait ce livre

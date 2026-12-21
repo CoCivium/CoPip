@@ -4,7 +4,7 @@ subtitle: "Las grandes ideas de Pip para niñas y niños curiosos que crecen con
 author: "A. Zoic"
 lang: es-419
 rights: "Edición gratuita. Consulta la licencia en github.com/CoCivium/CoPip."
-cover-image: cover/cover.jpg
+cover-image: cover/cover-es.jpg
 ---
 
 # Quién hizo este libro
