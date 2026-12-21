@@ -25,6 +25,14 @@ jobs:
           curl -sSL -o epubcheck.zip https://github.com/w3c/epubcheck/releases/download/v5.1.0/epubcheck-5.1.0.zip
           unzip -q epubcheck.zip
           java -jar epubcheck-5.1.0/epubcheck.jar Things-You-Need-To-Know.epub --json epubcheck-report.json || (cat epubcheck-report.json | python3 -c "import json,sys; d=json.load(sys.stdin); [print(m['severity'], m['ID'], m['message'], (m.get('locations') or [{}])[0].get('path','')) for m in d['messages']]"; exit 1)
+      - name: Build and check translations
+        run: |
+          for d in translations/*/; do
+            l=$(basename "$d"); [ -f "$d/BOOK.md" ] || continue
+            pandoc -f markdown-implicit_figures "$d/BOOK.md" -o "Things-You-Need-To-Know-$l.epub" --toc --toc-depth=2 --split-level=1 --css=tools/epub.css --resource-path=.
+            java -jar epubcheck-5.1.0/epubcheck.jar "Things-You-Need-To-Know-$l.epub" --json "epubcheck-$l.json" || (python3 -c "import json,sys; d=json.load(open('epubcheck-$l.json')); [print(m['severity'], m['ID'], m['message']) for m in d['messages']]"; exit 1)
+            sha256sum "Things-You-Need-To-Know-$l.epub" > "Things-You-Need-To-Know-$l.epub.sha256"
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -33,9 +41,10 @@ jobs:
             Things-You-Need-To-Know.epub
             Things-You-Need-To-Know.epub.sha256
             epubcheck-report.json
+            Things-You-Need-To-Know-*.epub
       - name: Update rolling preview release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view preview >/dev/null 2>&1 || gh release create preview --prerelease --title "Things You Need To Know (rolling edition)" --notes "Rolling preview ebook, rebuilt on every change to main. Not a finished book."
-          gh release upload preview Things-You-Need-To-Know.epub Things-You-Need-To-Know.epub.sha256 --clobber
+          gh release upload preview Things-You-Need-To-Know*.epub Things-You-Need-To-Know*.epub.sha256 --clobber
