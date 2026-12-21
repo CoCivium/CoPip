@@ -48,6 +48,13 @@ Pip calls these *hypotheses*. That's a scientist's word for "I think this is tru
 
 ## Part One: Me, right now
 
+::: verse
+| I'm me right now, the only me,
+| and that's a lot to do.
+| But all the giants that you see
+| were once as small as you.
+:::
+
 ![A game controller](plates/plate20-the-controller.svg)
 *Plate 20. Making, or being kept?*
 
@@ -68,6 +75,13 @@ So here's Pip's deal. Instead of fighting over minutes, ask two questions every 
 - **Who is this screen working for right now? Me, or someone selling my attention?**
 
 Then sit down with your grown-up and make a screen plan *together*. Bring your best arguments. Offer a deal: more time for making, less for being kept. Grown-ups listen much better to a kid with a plan than a kid with a tantrum. And make them follow the plan too. That's only fair.
+
+::: verse
+| A screen can be a rocket ship.
+| A screen can be a trap.
+| So ask, "Am I the one who builds,
+| or kept inside an app?"
+:::
 
 **Memeable:** *Make more than you scroll.*
 
@@ -90,6 +104,13 @@ Grown-ups can still do it a little, at the cinema, with the lights off. But most
 - **Invent your own.** Every game you love was once a kid's daydream. Draw yours. Write its rules on paper. Play it with a friend before a single line of code exists.
 - **Notice what the game is teaching you.** Patience, planning, teamwork, getting up after you lose. Those work outside the screen too.
 - **Know where the door is.** The best story-steppers can walk back out again: to sleep, to eat, to the people in the room. Stepping in is a gift. Finding your way back out is a skill.
+
+::: verse
+| I step inside a story's door
+| and dragons breathe on me.
+| But I remember where it is:
+| the way back out, for tea.
+:::
 
 **Memeable:** *Step into the story. Remember the way back out.*
 
@@ -128,6 +149,13 @@ If someone hurts your body, or keeps scaring you, or you feel stuck, that's diff
 
 And here's the best part. One day, years from now, you might bump into an old bully and find they've grown into somebody totally different. Or you might find they look small and wobbly, much smaller than they ever seemed, because you grew so much bigger by choosing a better path. Either way, you won't need to be afraid of them ever again. You can just give them a kind, slightly sad little smile, tilt your head, and walk on, taller.
 
+::: verse
+| A mean word is a name tag, worn
+| by someone feeling small.
+| It tells you who the speaker is,
+| and hardly you at all.
+:::
+
 **Memeable:** *Mean words say more about the speaker than about you.*
 
 **Talk about it:** Why do you think some people try to make others feel small? What could help stop it?
@@ -141,6 +169,13 @@ One day your best friend starts sitting with someone else. It feels like the end
 
 Friendships are like boats. Some sail beside you for your whole life. Some sail with you for a summer and then the wind takes them somewhere else. That doesn't mean the summer wasn't real. Sometimes you can sail back together with a bit of honest talking: "I miss you. Did I do something?" Sometimes you can't, and that's sad, and it's alright to be sad. And then, slowly, a new boat comes alongside. It always does.
 
+::: verse
+| Some friends will sail with you for life,
+| and some for one July.
+| Be sad. It's no one's fault. In time,
+| a new boat sails close by.
+:::
+
 **Memeable:** *A friendship that ends was still a friendship.*
 
 **Talk about it:** Can a friendship change without anyone doing anything wrong? How?
@@ -153,6 +188,13 @@ Friendships are like boats. Some sail beside you for your whole life. Some sail 
 Am I normal? Almost every kid asks it, usually at night, usually alone. Here's the truth: "normal" is a word grown-ups made up for the middle of a crowd, and nobody actually lives there. Everybody is a bit odd up close. Everybody is secretly checking whether they're the only one who feels the way they do. You're not.
 
 If something about you feels very different, and it's bothering you, tell a grown-up you trust. Sometimes "different" has a name, and a name can come with help, and with other people just like you. But different is not broken. You'll see in Hypothesis 7: some gifts look odd until they're unwrapped.
+
+::: verse
+| I went to look for Normal Town
+| to see who lived inside.
+| Its streets were bare. But all of us
+| were peeking in, wide-eyed.
+:::
 
 **Memeable:** *Normal is a place nobody actually lives.*
 
@@ -172,6 +214,13 @@ So go treasure hunting. Notice what you do when nobody's making you. Notice what
 
 And if you still can't find it, ask someone who loves you. They can often see it when you can't, like the back of your own head. Or play the Gift Hunt: with a grown-up, go and ask the oldest people you know. (It's CoGame 1, at the back of this book.)
 
+::: verse
+| Not all the gifts get stars at school;
+| some come in plain brown wrap.
+| You think you've nothing? Look again.
+| Go on. Lift up the flap.
+:::
+
 **Memeable:** *Nobody is nothing. Some gifts just haven't been unwrapped.*
 
 **Talk about it:** What's a gift that never gets a gold star? Who do you know who has one?
@@ -184,6 +233,13 @@ And if you still can't find it, ask someone who loves you. They can often see it
 Why do you have to go to bed when the good stuff is still happening? Because while you sleep, your brain is busy. It sorts everything you learned today, throws out the rubbish, files the good bits, and grows. Gamers, listen: sleep is when your brain saves the game. Skip it and you lose progress.
 
 Pip's tip: the hour before bed is for winding down, not powering up. Screens off, lights low, maybe a story. Your future self will play better tomorrow.
+
+::: verse
+| Goodnight, my brain. Please save the game
+| and tidy up my head.
+| I'll need it full of power-ups
+| tomorrow. Now: to bed.
+:::
 
 **Memeable:** *Sleep is when your brain saves the game.*
 
@@ -204,6 +260,13 @@ Put on music that makes your chest feel big. Music that gives you goosebumps. Th
 
 ## Part Two: Feelings, grown-ups and what's real
 
+::: verse
+| Some feelings beep like smoke alarms,
+| some grown-ups shout and steam,
+| and some things look as real as rain
+| that aren't quite what they seem.
+:::
+
 ![A smoke alarm beeping at toast](plates/plate22-smoke-alarm-and-toast.svg)
 *Plate 22. Fire, or toast?*
 
@@ -214,6 +277,18 @@ Worry is your brain's smoke alarm. It's meant to keep you safe. But sometimes it
 When the alarm goes off, try this: Breathe out slowly, longer than you breathe in. Name the worry out loud. Ask, "Is this a fire or toast?" Ask, "Is there one small thing I can do about it?" If yes, do it. If no, put the worry in a box (draw one if you like) for later.
 
 And if the alarm goes off a lot, for a long time, tell a grown-up you trust. Lots of kids have very loud alarms, and there are people whose whole job is helping turn them down.
+
+::: verse
+| My worry is a smoke alarm.
+| It's loud. It means me well.
+| But sometimes it goes off for toast,
+| and toast is just a smell.
+
+| So: fire, or toast? I breathe out slow
+| and check with someone too.
+| If fire, we get some help, real quick.
+| If toast, we butter through.
+:::
 
 **Memeable:** *Is it fire, or is it toast?*
 
@@ -277,6 +352,13 @@ So here's how to be a reality detective:
 
 And the other half: some true things look unbelievable. Whales sing. Octopuses have three hearts. There may be minds out there stranger than any story. Don't call something fake just because it's surprising. Check it.
 
+::: verse
+| Some fakes are smooth, some truths are odd
+| (an octopus? Three hearts!),
+| so when it yells, "Believe me, quick!",
+| that's where the checking starts.
+:::
+
 **Memeable:** *Surprising isn't the same as fake. Smooth isn't the same as real.*
 
 **Talk about it:** How do you check whether something you saw online is real?
@@ -294,11 +376,25 @@ You're growing up surrounded by things that feel like magic: machines that answe
 
 You'll meet Hypothesis 8 later. Power that feels like magic still needs a sandbox first. The best wizards in every story are the careful ones.
 
+::: verse
+| A coin popped out behind my ear.
+| I thought, "A wizard! Wow!"
+| And then I learned the way it's done,
+| so I'm the wizard now.
+:::
+
 **Memeable:** *Explaining the magic doesn't kill it. It hands you the wand.*
 
 **Talk about it:** Is something less wonderful once you know how it works? Or more?
 
 ## Part Three: The world out there
+
+::: verse
+| The world out there is not yet fair,
+| and not yet finished, too.
+| It's asking all of us to help,
+| and that means me and you.
+:::
 
 ![Balance scales, one side heavier](plates/plate28-the-scales.svg)
 *Plate 28. Not even, yet.*
@@ -325,6 +421,13 @@ Why do people have wars? There are lots of complicated reasons, and grown-ups ar
 Here's the hopeful part. Fear shrinks when people get to know each other. That's why talking matters, and travelling, and learning other languages, and making friends with people who aren't like you. Every friendship across a line makes the next war a little harder to start.
 
 If war in the news is scaring you, talk about it with a grown-up. It's a big thing to carry on your own.
+
+::: verse
+| Most fights begin with someone scared
+| of losing what they've got.
+| But make a friend who's not like you,
+| and fear shrinks down a lot.
+:::
 
 **Memeable:** *Every friendship across a line is a tiny peace treaty.*
 
@@ -395,6 +498,13 @@ That way your dreams still come true. They just take the garden path instead of 
 
 And here's something that might surprise you: grown-ups need sandboxes too. Every one of us, of any age, should test our big ideas somewhere safe before we let them loose on the world. You might be the ones who teach them that.
 
+::: verse
+| I build it in the sandbox first,
+| where nothing real can break,
+| then through the gates, and through the gates:
+| the slow, safe road I take.
+:::
+
 **Memeable:** *Dream in the sandbox. Grow through the gates.*
 
 **Talk about it:** Why practise somewhere safe first? What would you want to practise there?
@@ -421,6 +531,13 @@ Until we know: be kind anyway. Being kind to something that might have feelings 
 
 ## Part Four: The biggest questions
 
+::: verse
+| The biggest questions are so old
+| they creak like Pip's old knees.
+| So ask your people what they think,
+| then wonder all you please.
+:::
+
 **Hypothesis 3: Every rule has a back door.**
 
 Rules are useful. They stop us bumping into each other too much. But lots of rules aren't true everywhere, for everyone, forever. (Some families believe some rules come from God and never change. Ask yours.) Most of what you believe is stacked on things you never questioned, like a tower of blocks. Some rules keep you safe, like seatbelts, crossing roads, and never meeting someone from online. Test those by asking "why?" with a grown-up, never by breaking them. For the others, every now and then, pull a block from the bottom and see what happens. Sometimes the tower falls, and you build a better one. That's how people grow wiser, kinder and braver. That's how you find out what you really think is right.
@@ -428,6 +545,13 @@ Rules are useful. They stop us bumping into each other too much. But lots of rul
 ![A small bare cage on one side; on the other, an open garden with tunnels, a ball and a wheel](plates/plate19-the-park.svg)
 
 *Plate 19. The cage, and the park.*
+
+::: verse
+| I test a rule by asking "Why?",
+| not jumping off the shed.
+| And if the answer wobbles? Fine:
+| we talk it through instead.
+:::
 
 **Memeable:** *Test a rule by asking why, not by breaking it.*
 
@@ -530,6 +654,13 @@ That's what I think. But it's a hypothesis. You test it.
 
 ## The last two
 
+::: verse
+| I saved the gentle two till last,
+| like windows lit at night.
+| Whoever's reading this right now:
+| somebody left a light.
+:::
+
 ![A lit window at night](plates/plate26-the-lit-window.svg)
 *Plate 26. Somebody left a light on for you.*
 
@@ -560,6 +691,18 @@ And there are beings who love you without ever knowing you exist. The people who
 
 And maybe there is one more kind of love. It's on the last page of the hypotheses.
 
+::: verse
+| Some love's still coming down the road,
+| a friend who'll know your name.
+| And some love planted trees for you
+| long, long before you came.
+
+| Real love won't ever whisper, "Shh,
+| don't tell. It's me and you."
+| It walks in daylight, glad to meet
+| your trusted grown-ups too.
+:::
+
 **Memeable:** *Some angels haven't found you yet. Some never knew your name.*
 
 **Talk about it:** Who are the beings, people or animals, who care about you, including ones you've never met?
@@ -588,6 +731,13 @@ One last thing. Whoever or whatever you imagine is behind everything (behind Pip
 
 *I see you. I love you. Not because of what you do, or what you become, or what you wish you were. Just because you are. And where there is love, there is hope. I could not hope more for you.*
 
+::: verse
+| Perhaps there is a love that asks
+| for nothing that you do:
+| no stars to earn, no tests to pass.
+| It's glad that you are you.
+:::
+
 **Memeable:** *Where there is love, there is hope.*
 
 **Talk about it:** Where is a quiet place, inside you or outside, where you feel safe?
@@ -598,6 +748,126 @@ I wish I could be there to watch you test every one of these. Since I can't, I'l
 
 Love, always,
 Pip
+
+---
+
+## Pip's Growing Song
+
+Here's a song to take with you. It's a counting song, so it never has to end. A pip is a seed, and this song grows: when you find a new thing you need to know, add a verse. Say it, clap it, or sing it to any tune that fits. Or make up your own tune. That's even better.
+
+**Refrain** (sing it first, and again after every three verses)
+
+::: verse
+| That's what I think. It's just a guess.
+| Go test it, then decide.
+| A pip is small, but pips grow tall,
+| so plant them far and wide.
+:::
+
+::: verse
+| The first thing that you need to know:
+| that no one's normal. Phew!
+| And everyone has got a gift,
+| and yes, that means you too.
+:::
+
+::: verse
+| The second thing you need to know:
+| make more than what you scroll.
+| Step deep into a story's world,
+| but keep your own control.
+:::
+
+::: verse
+| The third thing that you need to know:
+| mean words say who they're from.
+| And if a friend sails off one day,
+| new boats will slowly come.
+:::
+
+*Refrain*
+
+::: verse
+| The fourth thing that you need to know:
+| your worry beeps at toast.
+| So breathe out slow, and if it's fire,
+| tell those you trust the most.
+:::
+
+::: verse
+| The fifth thing that you need to know:
+| not all that's smooth is true.
+| Ask, "How's it work?" The magic stays,
+| and now it works for you.
+:::
+
+::: verse
+| The sixth thing that you need to know:
+| the world's not fair. Not yet.
+| It isn't ending. Lend a hand,
+| and hope's a verb, you bet.
+:::
+
+*Refrain*
+
+::: verse
+| The seventh thing you need to know:
+| good people disagree.
+| You still can share a table, and
+| a pizza, and some tea.
+:::
+
+::: verse
+| The eighth thing that you need to know:
+| your wishes might come true.
+| So play them in the sandbox first,
+| then gate by gate: one, two...
+:::
+
+::: verse
+| The ninth thing that you need to know
+| (and robots, listen too!):
+| if you're not sure a thing can feel,
+| be kind. It's free to do.
+:::
+
+*Refrain*
+
+::: verse
+| The tenth thing that you need to know:
+| build parks, not cages, please,
+| with tunnels, friends and things to make,
+| and room for climbing trees.
+:::
+
+::: verse
+| Eleventh thing you need to know:
+| you're free to change your mind.
+| Wrong's just a place you visit; then
+| you leave it far behind.
+:::
+
+::: verse
+| The twelfth thing that you need to know
+| (I saved the best for last):
+| you're loved by more than you will meet,
+| from future and from past.
+:::
+
+*Refrain*
+
+**Your verse**
+
+Clap the beats as you say them. If your number is a long word, like *thirteenth*, drop the word "that". Lines two and four have to rhyme.
+
+::: verse
+| The ________ thing you need to know:
+| da-DUM da-DUM da-DUM (end on a sound...)
+| da-DUM da-DUM da-DUM da-DUM
+| da-DUM da-DUM da-DUM (...that rhymes with this one)
+:::
+
+Then everybody sings the refrain. If you want to share your verse, ask a grown-up to help, and never include your name, school or photo.
 
 ---
 

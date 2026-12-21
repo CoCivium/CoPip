@@ -8,3 +8,6 @@ img { display: block; max-width: 100%; margin: 1.2em auto 0.3em; }
 .memeable { margin: 1.2em 0; padding: 0.7em 1em; background: #f3ead6; border-left: 5px solid #8a6d3b; border-radius: 4px; }
 .talk { margin: 0.6em 0 1.6em; padding: 0.6em 1em; border: 1.5px dashed #8a6d3b; border-radius: 6px; }
 .memeable p, .talk p { margin: 0; }
+.verse { font-style: italic; margin: 1.3em 0 1.3em 12%; line-height: 1.55; }
+.verse p, .verse .line-block { margin: 0 0 0.9em 0; }
+.verse p:last-child, .verse .line-block:last-child { margin-bottom: 0; }

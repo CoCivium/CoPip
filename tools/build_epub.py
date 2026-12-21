@@ -49,6 +49,10 @@ op = op.rstrip().rstrip("-").rstrip()
 fw = op.index("I wish I could be there")
 farewell = op[fw:].strip()
 op = op[:fw].rstrip().rstrip("-").rstrip()
+song = ""
+if "## Pip's Growing Song" in farewell:  # the song gets its own chapter, just before Goodbye
+    farewell, song = farewell.split("## Pip's Growing Song", 1)
+    farewell = farewell.rstrip().rstrip("-").rstrip()
 letter_end = op.index("## Things You Need To Know")
 letter, hyps = op[:letter_end], op[letter_end:]
 parts.append(clean(letter.replace("## Before We Begin: A Letter From Pip", "# A Letter From Pip")))
@@ -71,6 +75,8 @@ cg = cg.replace("# CoGames and CoPlay (R0)", "# CoGames and CoPlay")
 cg = demote(cg.split("\n", 1)[1], 1)
 parts.append("# CoGames and CoPlay\n" + clean(cg))
 
+if song:
+    parts.append("# Pip's Growing Song\n\n" + clean(song))
 parts.append("# Goodbye for now\n\n" + clean(farewell))
 for f, title in [("A_HOW_THIS_BOOK_WAS_MADE.md", None), ("B_MEMEABLES_INDEX.md", None),
                  ("C_WHO_IS_PIP.md", None), ("D_FOR_GROWN_UPS.md", None),
