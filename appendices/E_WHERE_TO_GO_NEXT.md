@@ -24,3 +24,7 @@ Try this with FU and a grown-up: pick any memeable from Appendix B, ask FU to ar
 
 ## Tell us what you think
 This book is published early on purpose, so the world can make it better. See [FEEDBACK.md](../FEEDBACK.md).
+
+## For grown-ups: reviews and talks
+
+If this book helped a child you know, an honest review helps other families find it. The book's steward, rick Ballard, gives free talks for schools and parent groups. Write to the address shown as a picture on the credits page.
