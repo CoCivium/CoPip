@@ -6,8 +6,8 @@ Status: R0 synthesis. Evolves the term; does not replace canonical CoCivium/CoSt
 - CoCivium `docs/Books/AGI_For_Beginners/README.md`, Lesson 4 "CoScendence without a superiority ladder" (PROPOSED research vocabulary).
 - CoCivium `docs/Architecture/COQA_QUESTION_COMMONS_R0.md` (CoTeach / CoScendence Path; rail `COSCENDENCE_NE_HIERARCHICAL_SUPERIORITY`).
 - CoScendence Charter v0.1 (private steward inbox, CoScendence260804 v0.2; aim, participant sovereignty, nonclaims, safety floor).
-- "Coscendence and rickurves: a theory draft" (private steward draft, 2026-12-12; the coscendence curve, five phases).
-- CoCivium `plans/MasterPlan.md` (coscendence.org concept hub); `docs/CoTheoryAll/costrawbe-r0/cotheoryall.json` (SOWCC RELATES_TO CoScendence+); RickPublic seed article 01 "Lif" (higher CoScendence).
+- "Coscendence curves: a theory draft" (private steward draft, 2026-12-12; the coscendence curve, five phases).
+- CoCivium `plans/MasterPlan.md` (coscendence.org concept hub); `docs/CoTheoryAll/costrawbe-r0/cotheoryall.json` (SOWCC RELATES_TO CoScendence+); a CoCivium public seed article, "Lif" (higher CoScendence).
 - Not reachable: CoSteward `docs/session_backchannel/coscendence/CoFroto_CoBusyCat_CoScendent_CoTele_CMA_R0.md` (private / not cloned locally).
 
 ## Four facets found in the corpus
@@ -23,7 +23,7 @@ CoScendence is rising *with* rather than *above*: growth in understanding and ca
 Coscendence means growing up and growing wiser *together*. Sometimes you travel somewhere new in your head, and you bring back something you can share so others can check it and use it too. Nobody gets to be "above" anybody. And the more you grow, the more *you* you become.
 
 ## Relationals
-- **CoTerms / co-lex:** CoScendence+, CoScendent, CoScendence Path (CoTeach), rickurves, CoBreath (reset), CoTime+, Golden Braid, Lif, SOWCC, CoAura, CoMythos, GodSide.
+- **CoTerms / co-lex:** CoScendence+, CoScendent, CoScendence Path (CoTeach), coscendence curves, CoBreath (reset), CoTime+, Golden Braid, Lif, SOWCC, CoAura, CoMythos, GodSide.
 - **FU+ rels (Ficus Unbound):** FU is the shared environment where kids (with guidance) and adults can practise coscendence: `FU_RELATES_TO_COSCENDENCE`, `FU_KIDMODE_NE_UNSUPERVISED`.
 - **Adjacencies:** FU (Ficus Unbound); transcendence (but shared, not solitary); co-evolution; scaffolding / zone of proximal development; communion; translation.
 - **Orthogonals:** intelligence level, credentials, speed, rank, wealth; productivity (`HIGH_UTILIZATION_NE_HIGH_VALUE`).
@@ -34,7 +34,7 @@ Coscendence means growing up and growing wiser *together*. Sometimes you travel 
 - `COSCENDENCE_NE_HIERARCHICAL_SUPERIORITY` (existing)
 - `RISING_WITH_NE_RISING_ABOVE`
 - `GROWTH_NE_MAXIMISATION`
-- `BETTER_PERSON_NE_ALWAYS_COSCENDENT` (Rick, KB-H4: sometimes, not always)
+- `BETTER_PERSON_NE_ALWAYS_COSCENDENT` (the author, KB-H4: sometimes, not always)
 - `CAPABILITY_GAIN_NE_GAIN_IF_IT_HARMS_SLEEP_HEALTH_RELATIONSHIPS` (charter safety floor)
 - `PROPOSE_NE_SUBSTITUTE` (parent, teacher, AI may propose; none silently substitutes its aim for the child's)
 - `CURVE_HAS_NO_FINAL_STATE`
@@ -47,7 +47,7 @@ Coscendence means growing up and growing wiser *together*. Sometimes you travel 
   "facets": ["frame_crossing", "voluntary_capability_growth", "coscendence_curve", "lif_to_life"],
   "registers": {"adult": "R0 evolved definition", "kid": "Pip gloss"},
   "relations": [
-    {"type": "RELATES_TO", "to": "rickurves"},
+    {"type": "RELATES_TO", "to": "coscendence_curves"},
     {"type": "RELATES_TO", "to": "SOWCC"},
     {"type": "ADJACENT", "to": "transcendence"},
     {"type": "ORTHOGONAL", "to": "rank"},
@@ -63,4 +63,4 @@ Coscendence means growing up and growing wiser *together*. Sometimes you travel 
 ## Kid-book safety note
 The adult theory draft discusses despair and suicide risk in the chasm phase. Keep that out of KIDBOOK. Kid version of the chasm: "Sometimes you'll feel different or alone. That feeling passes. Find your people, rest, and tell a grown-up you trust."
 
-Successor: confirm against CoSteward bundle when reachable; Rick to approve kid gloss.
+Successor: confirm against CoSteward bundle when reachable; the author to approve kid gloss.

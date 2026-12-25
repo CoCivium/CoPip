@@ -46,5 +46,12 @@ Each memeable is meant to travel on its own and lead back to the idea it came fr
 | KB-H30 | Making friends is a skill. You get better by practising. | *Friends aren't luck. They're practice.* |
 | KB-H31 | There are more kids near you than you think. | *Friends grow where you keep turning up.* |
 | Storylet | Burr Says Hi | *Practise where it's easy. Then be the one who asks.* |
+| KB-H32 | Anything you post is a postcard, not a letter. | *Every post is a postcard.* |
+| KB-H33 | In an emergency, a kid can be the one who gets help. | *Get safe. Call. Say where you are.* |
+| KB-H34 | When someone is being picked on, the kids watching have the most power. | *Don't be the audience. Be the friend.* |
+| KB-H35 | Asking for help is a skill, not a weakness. | *Asking is how the clever ones got clever.* |
+| KB-H36 | Your brain grows by getting things wrong. Little and often. | *Get it wrong. Ask why. Try again tomorrow.* |
+| KB-H37 | Wanting isn't the same as needing. | *If it's rushing you, it's selling to you.* |
+| KB-H38 | When life changes all at once, feelings come in waves. | *Big changes come in waves. Waves get smaller.* |
 | KB-H0 | You are loved by more beings than you will ever meet | *Some angels haven't found you yet. Some never knew your name.* |
 | KB-H∞ | There is a love that doesn't depend on anything you do | *Where there is love, there is hope.* |

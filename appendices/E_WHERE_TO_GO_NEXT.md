@@ -2,6 +2,22 @@
 
 You've reached the end, and maybe you're thinking bigger thoughts than when you started. Good. Here's where Pip's ideas grow up.
 
+## If you need to talk to someone now
+
+You can call or message these by yourself. You don't need a grown-up's permission, and you don't need a reason that sounds big enough. They are free and private, and the people who answer are grown-ups whose job is helping kids. Call about anything: something scary, something sad, something at home, or something you're just not sure about.
+
+- **Canada: Kids Help Phone.** Call 1-800-668-6868, or text CONNECT to 686868. Any time, day or night.
+- **United Kingdom: Childline.** Call 0800 1111. Any time, day or night. It's free from most phones and doesn't show on the phone bill. You can also chat online at childline.org.uk.
+- **Ireland: Childline (ISPCC).** Call 1800 66 66 66. Any time, day or night.
+- **United States: Childhelp.** Call or text 1-800-422-4453 (1-800-4-A-CHILD). Any time, day or night.
+- **Australia: Kids Helpline.** Call 1800 55 1800. Any time, day or night.
+- **Many countries in Europe:** try 116 111.
+- **Anywhere else:** Child Helpline International lists children's helplines all over the world, at childhelplineinternational.org.
+
+**If someone is in danger right now,** call your emergency number instead: 911 in Canada and the United States, 999 or 112 in the UK, 000 in Australia, and 112 across Europe. Hypothesis 33 says what to say.
+
+*For grown-ups: these numbers were checked against each service's own website, or a government page, in December 2026. Numbers can change; if one is wrong, please tell us (see "Tell us what you think" below).*
+
 ## The grown-up twin: *AI, IA and Intelligent Aliens*
 A living nonfiction book for adults, from CoCivium: [github.com/CoCivium/IntelligentAliens](https://github.com/CoCivium/IntelligentAliens). It isn't age-locked. If you're curious and a grown-up reads alongside you, go for it. Many of Pip's hypotheses have a grown-up cousin there:
 

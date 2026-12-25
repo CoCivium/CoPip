@@ -1,6 +1,6 @@
 """CoPip plates: original retro pen-and-ink illustrations as SVG.
 
-Hand-drawn feel: jittered strokes, double ink pass, cross-hatching clipped
+Pen-and-ink feel, drawn by code: jittered strokes, double ink pass, cross-hatching clipped
 to shapes, sepia ink on cream paper. Deterministic (seeded per plate).
 Standard library only. Usage: python make_plates.py OUTDIR
 """
@@ -641,7 +641,8 @@ def main(out):
     from more_plates import NEW
     from more_plates2 import NEW2
     from more_plates3 import NEW3
-    allp = PLATES + NEW + NEW2 + NEW3
+    from more_plates4 import NEW4
+    allp = PLATES + NEW + NEW2 + NEW3 + NEW4
     for i, (slug, title, fn) in enumerate(allp, 1):
         p = Pen(20261219 + i)
         fn(p)

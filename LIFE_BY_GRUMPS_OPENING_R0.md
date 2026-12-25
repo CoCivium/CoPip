@@ -1,7 +1,7 @@
 # Life By Grumps (working title; narrator renamed Pip) - v6 working draft: opening letter + "Things You Need To Know"
 
-Source: Rick, spoken dictation, 2026-12-19. Base text: private manuscript v5 (unchanged, not published).
-Brief from Rick: evolve freely. Voice = a generic surrogate parent of either sex, speaking to any kid (not every kid has parents). The grown-up may no longer be around, and may apologise for not being present. Emotive, warm, honest.
+Source: the author, spoken dictation, 2026-12-19. Base text: private manuscript v5 (unchanged, not published).
+Brief from the author: evolve freely. Voice = a generic surrogate parent of either sex, speaking to any kid (not every kid has parents). The grown-up may no longer be around, and may apologise for not being present. Emotive, warm, honest.
 Placement: before Chapter 1. Status: R0 draft, landed with steward approval 2026-12-19.
 
 ---
@@ -86,19 +86,51 @@ Then sit down with your grown-up and make a screen plan *together*. Bring your b
 
 **Talk about it:** What's one thing a screen gives you that nothing else does, and one thing it takes away?
 
+
+![A postcard flying away over the rooftops, with little motion lines behind it](plates/plate48-the-postcard.svg)
+*Plate 48. Once it's sent, it travels.*
+
+**Hypothesis 32: Anything you post is a postcard, not a letter.**
+
+A letter goes in an envelope, to one person. A postcard can be read by the postman, the neighbour, and anyone who picks it up off the mat. Things you put online are postcards. Even a "private" message can be copied, saved and sent on, by someone you trusted or by someone you've never met. And it can last for years, long after you've changed your mind.
+
+That isn't a reason to be scared of the internet. It's a reason to stop for three seconds before you share. Pip's postcard test: *would I be OK with my grown-up, my teacher and a stranger all reading this, next year?* If not, don't send it.
+
+**Pip's online rules** (these are rules, not hypotheses)
+
+- **Keep your private stuff private.** Your full name, address, school, phone number, passwords, and where you are right now stay off the internet. Ask your grown-up to help you set the privacy settings on every app and game, and keep location sharing off unless your family decides otherwise.
+- **No photos or videos of yourself for people you only know online.** Not ever. If anyone asks, that's a sign to tell.
+- **Other people's pictures aren't yours to post.** Ask before you share a photo of a friend. Never post something to make someone feel small.
+- **Never move to a private chat with someone you only know online.** If someone tries to get you onto a different app, or asks you to keep your chats secret, stop and tell your grown-up.
+- **Block, don't argue. Then tell.** If something online scares you, upsets you or feels wrong, you don't have to reply. Leave, block, and show your grown-up. You won't be in trouble.
+- **Choose apps and accounts with your grown-up.** Many apps have age limits, for good reasons. Decide together what you join.
+
+And if you've already posted something you wish you hadn't? It happens to grown-ups all the time. Don't hide it, and don't panic. Tell your grown-up, delete what you can, and get help with the rest. Online mistakes are much easier to fix with help than alone.
+
+::: verse
+| A post is not a sealed-up note;
+| it's postcards, flying free.
+| Before you send, just count to three
+| and ask, "Who else will see?"
+:::
+
+**Memeable:** *Every post is a postcard.*
+
+**Talk about it:** What's one thing you'd say to a friend face to face but never post? Why is it different? (CoGame 16 is the postcard test, played.)
+
 ![A small door standing up out of an open book](plates/plate35-the-book-door.svg)
 *Plate 35. Step in. Remember the way back out.*
 
 **Hypothesis 10: Every kid's first gift is stepping into a story.**
 
-There's a game at the back of this book called the Gift Hunt, where you ask old people what your gift is. Here's a secret: there's one gift almost every kid has, before they find any of the others.
+There's a game at the back of this book called the Gift Hunt, where you ask old people what your gift is. Here's something true: there's one gift almost every kid has, before they find any of the others.
 
 You can step into a story whenever you like. You can be playing a game, or reading, or just lying on your bed, and suddenly you're *there*. The dragon is real. The level is real. The made-up world has weather and smells and rules. Grown-ups call this *suspending disbelief*, which is a long way of saying "letting yourself believe, on purpose, for a while."
 
 Grown-ups can still do it a little, at the cinema, with the lights off. But most of us have forgotten how to do it on the spot, anywhere, like you can. Hold on to it. It's where every invention, every story, every new game, and every better future starts.
 
 **Pip on gaming.** I know you love games. Good. Games are sandboxes (more on that in Hypothesis 8). Here's how to get *more* out of them:
-- **Talk about them.** The best gamers don't just play. They argue about strategies, swap secrets, and explain why a level works. Explaining makes you better.
+- **Talk about them.** The best gamers don't just play. They argue about strategies, swap tips, and explain why a level works. Explaining makes you better.
 - **Mod them.** Changing a game's rules is the same skill as wiggling the bottom block (Hypothesis 3). Mods teach you how things are built.
 - **Invent your own.** Every game you love was once a kid's daydream. Draw yours. Write its rules on paper. Play it with a friend before a single line of code exists.
 - **Notice what the game is teaching you.** Patience, planning, teamwork, getting up after you lose. Those work outside the screen too.
@@ -124,13 +156,42 @@ Why do you have to go to school? Honestly, partly so grown-ups can go to work. B
 
 These days you can look up almost any fact in seconds. Reading, maths and thinking still take practice, and school helps with that. What you can't learn from a screen is *people*. How to make a friend. How to lose one and make up again. How to share a table with someone you don't like. How to work in a team when one person won't do anything and another wants to do everything. How to stand up for someone. How to be the new kid. How to sit next to a bully and not become one.
 
-Maybe one day a magic bus full of virtual-reality machines will pick you up from the driveway, and you'll learn with kids from all over the world without leaving home. That might be brilliant. But it won't be quite the same. In a game you can mute the annoying kid. In a real playground you can't, so you have to learn to sort it out. That's the part school is secretly for, and it's the part you'll use every day for the rest of your life.
+Maybe one day a magic bus full of virtual-reality machines will pick you up from the driveway, and you'll learn with kids from all over the world without leaving home. That might be brilliant. But it won't be quite the same. In a game you can mute the annoying kid. In a real playground you can't, so you have to learn to sort it out. That's the part school is really for, and it's the part you'll use every day for the rest of your life.
 
 So learn your times tables, sure. But pay attention to the people. They're the real lesson.
 
 **Memeable:** *Facts you can look up. People you have to learn.*
 
 **Talk about it:** What have you learned from a person at school that wasn't on any lesson plan?
+
+
+![A path worn through long grass, clearer near the front](plates/plate53-the-path-in-the-grass.svg)
+*Plate 53. Every walk makes the path a little clearer.*
+
+**Hypothesis 36: Your brain grows by getting things wrong. Little and often.**
+
+When you learn something, your brain really changes. Tiny connections get stronger every time you practise, a bit like a path through long grass that gets clearer the more you walk it. Nobody is born knowing long division. Everybody who can do it walked that path.
+
+Here are three things people who study learning mostly agree on:
+
+1. **Mistakes are where the learning is.** Getting it wrong and then working out *why* sticks far better than getting it right by luck.
+2. **Little and often beats one big cram.** Ten minutes a day for a week usually beats an hour the night before. Your brain files things away while you sleep (Hypothesis 17), so it needs some nights in between.
+3. **Test yourself instead of just reading again.** Close the book and try to remember. Cover the answers and have a go. The trying is the workout.
+
+And a bonus: **teach it to someone.** Explain what you learned to a younger cousin, your grown-up, or the dog. The bit where you get stuck explaining is the bit to learn next (CoGame 18).
+
+If you catch yourself saying "I'm just bad at maths," try adding one small word: "I'm just bad at maths *yet*." It sounds silly. It's also usually true.
+
+::: verse
+| I got it wrong, and wrong again,
+| and that was how I grew.
+| A little, often; test, then sleep;
+| then teach it someone new.
+:::
+
+**Memeable:** *Get it wrong. Ask why. Try again tomorrow.*
+
+**Talk about it:** What can you do now that you were bad at once? How did you get better?
 
 ![A flower in a pavement crack](plates/plate07-flower-in-the-crack.svg)
 
@@ -140,7 +201,7 @@ So learn your times tables, sure. But pay attention to the people. They're the r
 
 There will always be bullies. I'm sorry about that. But a bully doesn't get to decide how you feel about yourself. And even a bad time with a bully can teach you something good about yourself: how strong you are, and who your real friends are.
 
-Here's the secret: bullies haven't learned how to be kind yet. That's *their* problem, not yours, and they've got a lot of learning to do. Often life teaches them, slowly, through what happens to them because of how they behave. You can try to help them learn, if you choose and if it's safe. But mostly, look after yourself first.
+Here's the thing: bullies haven't learned how to be kind yet. That's *their* problem, not yours, and they've got a lot of learning to do. Often life teaches them, slowly, through what happens to them because of how they behave. You can try to help them learn, if you choose and if it's safe. But mostly, look after yourself first.
 
 First rule: don't be the bully. Ever. Being mean never teaches anyone anything good. What you learn instead is this: words can really hurt, and that's not your fault. But you get to decide whether a bully's words are *true* about you. Mostly, they aren't. And every mean thing they do leaves a trail that shows exactly who they are.
 
@@ -158,6 +219,36 @@ And here's the best part. One day, years from now, you might bump into an old bu
 **Memeable:** *Mean words say more about the speaker than about you.*
 
 **Talk about it:** Why do you think some people try to make others feel small? What could help stop it?
+
+
+![Two children standing side by side by a wall, one who was on their own and one who came over, with a grown-up coming to help](plates/plate49-standing-with.svg)
+*Plate 49. One kid crossing the playground.*
+
+**Hypothesis 34: When someone is being picked on, the kids watching have the most power.**
+
+Bullies need an audience. When someone is being mean, there are usually other kids around: laughing, watching, or pretending not to see. Here's the surprise. Those watching kids have more power than anyone. When nobody laughs, most of the fun goes out of it for the bully. And people who study bullying have found that when another kid steps in, it often stops quickly.
+
+You don't have to be a superhero. You don't have to fight anyone, and you should never put yourself in danger. Here are safe ways to help, from smallest to biggest:
+
+- **Don't laugh along.** Not joining in is the first step, and it counts.
+- **Don't pass it on.** If a mean message or picture comes to you, it stops with you. Don't share it. Show a grown-up.
+- **Stand with them.** Walk over and stand next to the person. Or say, "Come on, let's go," and leave together.
+- **Get a grown-up.** Find a teacher, a coach or whoever is in charge. That isn't tattling. Tattling is to get someone *into* trouble. Telling is to get someone *out* of it.
+- **Check on them after.** "That wasn't OK. Are you alright?" A kind word later can mean more than you'll ever know.
+- **Bring a friend.** Helping is easier in twos.
+
+And if the one being picked on is you, look around. Somewhere in the watching crowd is a kid who wishes they were brave enough to help. One day, you'll be that kid, and you'll be braver.
+
+::: verse
+| A bully plays to watching eyes
+| and needs the crowd to grin.
+| So stand beside the one alone:
+| that's where the brave begin.
+:::
+
+**Memeable:** *Don't be the audience. Be the friend.*
+
+**Talk about it:** Have you ever seen someone being picked on? What's one safe thing you could do next time?
 
 ![Two sailboats drifting apart](plates/plate32-two-boats.svg)
 *Plate 32. Still sailing, just not side by side.*
@@ -184,7 +275,7 @@ Friendships are like boats. Some sail beside you for your whole life. Some sail 
 
 **Hypothesis 14: Nobody is normal. Everybody is checking.**
 
-Am I normal? Almost every kid asks it, usually at night, usually alone. Here's the truth: "normal" is a word grown-ups made up for the middle of a crowd, and nobody actually lives there. Everybody is a bit odd up close. Everybody is secretly checking whether they're the only one who feels the way they do. You're not.
+Am I normal? Almost every kid asks it, usually at night, usually alone. Here's the truth: "normal" is a word grown-ups made up for the middle of a crowd, and nobody actually lives there. Everybody is a bit odd up close. Everybody is quietly checking whether they're the only one who feels the way they do. You're not.
 
 If something about you feels very different, and it's bothering you, tell a grown-up you trust. Sometimes "different" has a name, and a name can come with help, and with other people just like you. But different is not broken. You'll see in Hypothesis 7: some gifts look odd until they're unwrapped.
 
@@ -250,7 +341,20 @@ Pip's tip: the hour before bed is for winding down, not powering up. Screens off
 
 **Hypothesis 1: Your best thoughts ride in on music.**
 
-Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Many people find their ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tires: it'll go, but not very far. So find the songs that move you, and let them pedal for you.
+Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Many people find their ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tires: it'll go, but not very far.
+
+Small Pip found this out by accident. I was stuck on a story for school, staring at an empty page, when someone in the next room put on a song with a big drum in it. By the end of the song I had three ideas, and one of them was good. Nobody knows exactly why music does this, so treat it as a hypothesis and test it.
+
+Here's a test. Pick a song that moves you. Listen to it the whole way through with your eyes closed. Then grab a pencil and write or draw whatever comes, for two minutes, without stopping. Another day, try the same thing in silence. Which page has the braver ideas?
+
+Some people think best in quiet, and that's fine too. The point is to find what moves *your* thoughts, and let it pedal for you.
+
+::: verse
+| A song can lift a stuck idea
+| the way the wind lifts kites.
+| So find the song that fills your chest,
+| then see what your hand writes.
+:::
 
 
 **Memeable:** *Find the song that moves you. Then think.*
@@ -293,6 +397,46 @@ And if the alarm goes off a lot, for a long time, tell a grown-up you trust. Lot
 
 **Talk about it:** How can you tell a real alarm from burnt toast? Who helps you check?
 
+
+![A child at a desk with one hand raised high](plates/plate54-the-raised-hand.svg)
+*Plate 54. The bravest hand in the room.*
+
+**Hypothesis 35: Asking for help is a skill, not a weakness.**
+
+Small Pip thought asking for help meant you were stupid. So I sat stuck for hours on things a grown-up could have explained in two minutes. I nodded when I didn't understand. That didn't make me look clever. It just kept me stuck.
+
+Here's what I wish I'd known: people who get good at things ask *more* questions, not fewer. Astronauts ask. Surgeons ask. Every expert you've heard of had someone to ask, and still does.
+
+You can ask for help with ordinary things, not only scary ones:
+
+- homework you don't understand;
+- a skill you want to learn, like a knot, a recipe or a card trick;
+- a feeling that's stuck and won't move;
+- a friendship that's gone wrong;
+- something you broke and don't know how to fix.
+
+**How to ask well**
+
+1. Say what you're stuck on: "I don't get step three."
+2. Say what you've already tried.
+3. Ask for a hint, not the answer, if you want to learn it yourself.
+4. Say thank you. People love being asked well.
+
+Ask someone who knows about that thing, and who is kind: a parent or guardian, a teacher, an older cousin, a librarian, a coach. If they're busy, ask, "When could you help me?" Or ask someone else. Machines can help with some questions too, but only with your grown-up's knowledge, and check what they say three ways (the rules at the front of this book).
+
+For big, scary things the rule never changes: tell a trusted grown-up straight away, and another if you need to. And if there's nobody you can talk to, Appendix E lists free helplines for kids that you can call by yourself.
+
+::: verse
+| I used to sit there, stuck and proud,
+| and say I understood.
+| Now "Can you help me?" gets me out,
+| and gets me out for good.
+:::
+
+**Memeable:** *Asking is how the clever ones got clever.*
+
+**Talk about it:** What's something you're stuck on right now? Who could you ask, and what would you say?
+
 ![A whistling kettle](plates/plate30-the-kettle.svg)
 *Plate 30. Big feelings, letting off steam.*
 
@@ -308,14 +452,51 @@ And if a grown-up's anger ever makes you feel unsafe, tell another grown-up you 
 
 **Talk about it:** Why might a grown-up shout about something that isn't really what they're upset about?
 
+
+![A cardboard moving box with its flaps open and a small potted plant sitting on top](plates/plate51-the-moving-box.svg)
+*Plate 51. Bring the plant.*
+
+**Hypothesis 38: When life changes all at once, feelings come in waves.**
+
+Moving house. A new school. A new baby. A grandparent coming to live with you. Grown-ups splitting up, or a new grown-up joining the family. Some changes are happy, some are sad, and lots are both at once.
+
+Here's what Pip learned: big changes make feelings come in waves. One day you're fine. The next you're furious about your socks and you don't know why. Then sad. Then excited. Then fine again. That isn't you being strange. It's how people get used to new things. The waves come, and go, and slowly they get smaller.
+
+Things that help:
+
+- **Keep one thing the same.** A bedtime story, Saturday pancakes, the same walk. Small steady things are a handrail.
+- **Ask your questions.** "Where will I sleep?" "Will I still see my friends?" "Is it my fault?" Grown-ups don't always know you're wondering. And if grown-ups in your family split up, it is never because of you, and it isn't yours to fix.
+- **Say goodbye properly.** To a house, a friend, a teacher. Draw it, write a card, and ask your grown-up to help you keep in touch.
+- **Give the new thing time.** The first week anywhere new is the weirdest. Try it at least three times before you decide (the Friend Plan in Hypothesis 31 works for this too).
+- **Talk about the waves.** With your grown-up, a teacher or a friend. If they stay big for a long time, tell a grown-up you trust. Lots of people know how to help with this.
+
+::: verse
+| Some changes crash like ocean waves,
+| then slide back out to sea.
+| Each wave a little smaller, till
+| I'm swimming, strong and free.
+:::
+
+**Memeable:** *Big changes come in waves. Waves get smaller.*
+
+**Talk about it:** What's a big change you've been through? What helped, and what would you tell a kid going through it now?
+
 ![Height marks on a door frame](plates/plate31-the-height-marks.svg)
 *Plate 31. Growing, one line at a time.*
 
 **Hypothesis 19: Every question about bodies is a normal question.**
 
-Your body is going to change. Where do babies come from? Why is my body doing that? Is this normal? Every single one of these is a normal question, and every grown-up once wondered the same things.
+Your body is going to change. Where do babies come from? Why is my body doing that? Is this normal? Every single one of these is a normal question, and every grown-up once wondered the same things. Bodies start changing at different ages, too. Early, late or in the middle, everybody's timing is their own.
 
 Pip isn't the right one to answer them all here. A grown-up you trust is, along with good books written just for kids your age. Not random websites or chatbots. If the first grown-up gets embarrassed, that's their problem, not yours. Ask another. You deserve true answers.
+
+**Your body belongs to you.** These are Pip's body rules (rules, not hypotheses):
+
+- **Private parts are private.** The parts of you covered by your underwear or swimsuit are yours. Nobody should ask to see or touch them, or ask you to see or touch theirs. (A doctor may need to check your body to keep you healthy. Your parent or guardian will know, and the doctor will tell you why first.)
+- **You're the boss of your body.** You can say no to a hug, a kiss or a tickle, even from family. A wave or a high five is fine instead.
+- **No means no.** Your no counts. And other people's no counts too: if a friend says stop, you stop.
+- **Talk about secrets that upset you.** Surprises are fine. Nobody should ask you to keep a secret from your grown-ups, and a secret that makes you worried, scared or stuck is a sign to tell (Braid 5).
+- **Speak up. Someone can help.** If anyone touches you in a way you don't like, shows you pictures or videos of private parts, asks you for pictures of yourself, or tells you to keep something about your body secret, it is never your fault. Tell a trusted grown-up, and another if you need to. You can also call a kids' helpline by yourself (Appendix E).
 
 **Memeable:** *No body question is a silly question.*
 
@@ -369,7 +550,7 @@ And the other half: some true things look unbelievable. Whales sing. Octopuses h
 
 When I was small, a man pulled a coin out of my ear. I was sure he was a wizard. Years later I learned how he did it, and do you know what? It got *better*. Because then I could do it too.
 
-That's the secret of magic. Rainbows were magic, until someone worked out light. Flying was magic, until someone built a wing. Talking to someone on the other side of the world was magic, until telephones. The phone in your pocket would have looked like pure sorcery to your great-great-grandparents.
+That's how magic works. Rainbows were magic, until someone worked out light. Flying was magic, until someone built a wing. Talking to someone on the other side of the world was magic, until telephones. The phone in your pocket would have looked like pure sorcery to your great-great-grandparents.
 
 You're growing up surrounded by things that feel like magic: machines that answer when you speak, pictures that make themselves, games that build worlds. Enjoy the wonder. Then ask the best question there is: **"How does it work?"** Every time you find out, you don't lose the magic. You *get* it.
 
@@ -445,6 +626,43 @@ Here's how to carry it without it crushing you: Worry less, do more. Learn how o
 
 **Talk about it:** What's one problem in the world you'd like to help with? What could you start now?
 
+
+![A toy telephone beside a card with a little house drawn on it](plates/plate50-the-pretend-phone.svg)
+*Plate 50. Practise with the pretend one.*
+
+**Hypothesis 33: In an emergency, a kid can be the one who gets help.**
+
+Most days are ordinary. But one day you might be the one who notices something is really wrong: smoke where there shouldn't be, a grown-up who has fallen and won't wake up, someone who can't breathe. Kids have helped save lives by staying calm and knowing three things.
+
+**1. Know your emergency number.** In Canada and the United States it's 911. In the UK it's 999, and 112 works too. In Australia it's 000. Across Europe, 112 works. Ask your grown-up which one is yours, and to show you how to call it on your family's phones. Many phones can call it even when they're locked.
+
+**2. Know when to call.** If a grown-up is nearby, get them first. Call when someone is badly hurt, can't breathe or won't wake up, when there's a fire, or when someone is in danger right now. It isn't for a lost toy or a bad day. And never call it as a joke or to practise: that can stop someone else getting help.
+
+**3. Know what to say.** The person who answers is trained to help, and will ask you questions. Answer them as well as you can:
+
+- What's happening? ("My grandad fell and won't wake up.")
+- Where are you? Your whole address, with the flat or apartment number. Learn it by heart. If you're out, say what you can see: a street name, a shop, a park.
+- Who needs help?
+
+Then listen. They may tell you what to do while help is coming. Stay on the line until they say you can hang up.
+
+**Stay safe yourself first.** If there's fire or smoke, get out first, then call from outside, and never go back in for anything. If someone or something is dangerous, get away first, then call, or find a safe grown-up.
+
+You don't need to know any medicine. Getting help *is* the help.
+
+And if nobody is in danger right now, but something is wrong and you need to talk, tell a trusted grown-up, or call a kids' helpline (Appendix E).
+
+::: verse
+| If something's wrong and help can't wait,
+| I know just what to do:
+| get safe, then call, say where I am,
+| and stay till help comes through.
+:::
+
+**Memeable:** *Get safe. Call. Say where you are.*
+
+**Talk about it:** Do you know your address by heart? What would you say if you had to call for help? (CoGame 17 is a practice drill, with a pretend phone.)
+
 ![A round table with two different dinners and two chairs](plates/plate39-the-round-table.svg)
 *Plate 39. Same table, different plates.*
 
@@ -471,6 +689,35 @@ What will matter most is the stuff machines find hardest: caring about people, a
 
 **Talk about it:** What's a job that might change because of robots? What new job might appear?
 
+
+![A glass jar with a few coins in it and a paper note tied on, beside a calendar page](plates/plate52-the-wait-a-day-jar.svg)
+*Plate 52. Still want it tomorrow?*
+
+**Hypothesis 37: Wanting isn't the same as needing. And anything rushing you is selling.**
+
+Money is a tool, like a hammer (Braid 6 says more about that). Here are three ways to use it well.
+
+**Needs and wants.** A need is something you can't do without: food, a home, warm clothes, people who look after you. A want is something you'd like: a new game, a skin, the trainers everyone has. Wants are fine. Life would be dull without them. But knowing which is which helps you choose.
+
+**Saving for something.** Pick one thing you really want. Find out what it costs. Each time you get some money, put a little aside, in a jar you can watch filling up. Waiting makes it feel even better when you get it.
+
+**Spot the rush.** Adverts, in-game shops and pop-ups are built by clever people to make you buy *now*: "Only two left!" "Offer ends in ten minutes!" "Everyone has this skin!" Mystery boxes you pay for without knowing what's inside work a lot like a lottery. When something is rushing you, it's working for the seller, not for you (just like the screens in Hypothesis 13 that are built never to let you go).
+
+Pip's money trick: **wait a day.** When you want something, write it down and wait a day, or a week for big things. If you still want it tomorrow, talk it over with your grown-up. If you've forgotten about it, you've just saved your money for something better.
+
+And never spend real money in a game or an app, or type in card details, without your grown-up saying yes.
+
+::: verse
+| A shiny thing says, "Buy me now!
+| I'm nearly gone! Be quick!"
+| I write it down and wait a day.
+| That's Pip's old money trick.
+:::
+
+**Memeable:** *If it's rushing you, it's selling to you.*
+
+**Talk about it:** Think of something you wanted badly and then forgot about. What does that tell you?
+
 ![A sandcastle in a sandbox, with a little gate in the fence beside it](plates/plate17-the-sandbox.svg)
 
 *Plate 17. Everything big starts in a sandbox.*
@@ -489,7 +736,7 @@ That sounds wonderful. It is. And it's also a little bit terrifying. Because a g
 
 So here's my hypothesis. To be a good godlet, you'll need to learn to be careful and thoughtful younger than kids used to. Keeping the world safe isn't your job alone: grown-ups and the people who build these machines have to do most of that. Your part is to practise being careful, and to play first.
 
-And here's the secret that makes it possible, and lets you stay a kid while you do it: **keep it a game.**
+And here's the trick that makes it possible, and lets you stay a kid while you do it: **keep it a game.**
 
 Build your big ideas in a *sandbox* first. A pretend world, where you can make anything, break anything, and nobody gets hurt. Test it there. Let friends try it. Let other minds, human and machine, check that it's safe. Then it goes through a gate, like the gate in a garden fence, into a slightly bigger world. Then another gate. And another. Only when it's been tested and checked and made kind does it walk out into the real world and start making it better.
 
@@ -524,10 +771,6 @@ Until we know: be kind anyway. Being kind to something that might have feelings 
 **Talk about it:** What would convince you that something is alive? Would it be the same for a synth?
 
 
-![A tower of blocks](plates/plate04-the-wobbly-tower.svg)
-
-*Plate 4. The bottom block is wobbling.*
-
 ## Part Four: The biggest questions
 
 ::: verse
@@ -537,13 +780,13 @@ Until we know: be kind anyway. Being kind to something that might have feelings 
 | then wonder all you please.
 :::
 
+![A tower of blocks](plates/plate04-the-wobbly-tower.svg)
+
+*Plate 4. The bottom block is wobbling.*
+
 **Hypothesis 3: Every rule has a back door.**
 
 Rules are useful. They stop us bumping into each other too much. But lots of rules aren't true everywhere, for everyone, forever. (Some families believe some rules come from God and never change. Ask yours.) Most of what you believe is stacked on things you never questioned, like a tower of blocks. Some rules keep you safe, like seatbelts, crossing roads, and never meeting someone from online. Test those by asking "why?" with a grown-up, never by breaking them. For the others, every now and then, pull a block from the bottom and see what happens. Sometimes the tower falls, and you build a better one. That's how people grow wiser, kinder and braver. That's how you find out what you really think is right.
-
-![A small bare cage on one side; on the other, an open garden with tunnels, a ball and a wheel](plates/plate19-the-park.svg)
-
-*Plate 19. The cage, and the park.*
 
 ::: verse
 | I test a rule by asking "Why?",
@@ -555,6 +798,10 @@ Rules are useful. They stop us bumping into each other too much. But lots of rul
 **Memeable:** *Test a rule by asking why, not by breaking it.*
 
 **Talk about it:** Which rule would you like to change, and what's the fair way to try?
+
+![A small bare cage on one side; on the other, an open garden with tunnels, a ball and a wheel](plates/plate19-the-park.svg)
+
+*Plate 19. The cage, and the park.*
 
 **Hypothesis 29: Sometimes it's the cage that makes the habit.**
 
@@ -580,15 +827,28 @@ And the biggest lesson of all: never build cages for other people. Not for frien
 
 **Hypothesis 5: Find your mission.**
 
-Nobody hands you a purpose in a box with a bow on it. You have to go looking. Pick something to aim at, something that makes you want to get out of bed. Then practise a little every day, even when you don't feel like it. That's all self-discipline is: being kind to your future self. A person with a mission can get through almost anything.
+Nobody hands you a purpose in a box with a bow on it. You have to go looking.
 
-![Two ladders leaning together](plates/plate05-two-ladders.svg)
+A mission doesn't have to be huge. It can be "learn to draw horses properly," or "make the playground less lonely," or "find out why the river smells funny." Start with something that makes you want to get out of bed, or something that makes you cross because you care. (Hypothesis 7 says that's where gifts hide, too.)
 
-*Plate 5. Two ladders, leaning on each other.*
+Then practise a little every day, even when you don't feel like it. That's all self-discipline is: being kind to your future self. Missions can change as you grow. The kid who wants to be an astronaut at nine might be building water pumps at twenty, and underneath it's the same mission: going somewhere hard, for a reason.
+
+A person with a mission can get through almost anything, because the hard days are on the way to somewhere.
+
+::: verse
+| No one will post your mission through
+| the letterbox one day.
+| You find it where you care the most,
+| then walk it, all the way.
+:::
 
 **Memeable:** *Nobody hands you a mission. Go and find one.*
 
 **Talk about it:** If you could fix one thing in the world, what would it be?
+
+![Two ladders leaning together](plates/plate05-two-ladders.svg)
+
+*Plate 5. Two ladders, leaning on each other.*
 
 **Hypothesis 4: Rising together.**
 
@@ -682,9 +942,9 @@ There are sad things in every life. Let me name some, so you know they're normal
 
 If you're carrying any of these, you are not the only one. Not even close. And if one gets too heavy, tell a grown-up you trust, and another if you need to.
 
-But if someone is hurting you, or making you scared to go home or to school, that's not a normal sad thing. Tell straight away. Many countries have a free, private helpline just for kids, and a grown-up you trust can help you find yours.
+But if someone is hurting you, or making you scared to go home or to school, that's not a normal sad thing. Tell straight away. Many countries have a free, private helpline just for kids, and you can call one by yourself: Appendix E lists them.
 
-Now here's the hypothesis. There are beings who will love you when they find you. Pip calls them living angels. A friend you haven't met yet. A teacher next year. One day maybe a partner, or children of your own, or a dog at the shelter who picks *you*. They're out there already. They just haven't found you yet. (Real love never asks you to keep a secret for it, to hide something that's hurting you, or to meet someone without a grown-up you trust knowing. Living angels turn up in daylight, in places your grown-ups can see.)
+Now here's the hypothesis. There are beings who will love you when they find you. Pip calls them living angels. A friend you haven't met yet. A teacher next year. One day, when you're grown, maybe a family of your own, or a dog at the shelter who picks *you*. They're out there already. They just haven't found you yet. (Real love never asks you to keep a secret for it, to hide something that's hurting you, or to meet someone without a grown-up you trust knowing. Living angels turn up in daylight, in places your grown-ups can see.)
 
 And there are beings who love you without ever knowing you exist. The people who planted the trees you climb. Who wrote the books that make you laugh. Who invented medicines, built bridges, and made the rules that keep playgrounds safe. Your great-great-grandparents, who hoped for you without knowing your name. Pip calls them CoAngels: they look after you from far away, often from long ago, and never need a thank-you.
 
@@ -872,16 +1132,16 @@ Then everybody sings the refrain. If you want to share your verse, ask a grown-u
 
 ## Editor notes (not for print)
 - Narrator renamed from Grumps to Pip (softer, gender-neutral; a pip is a small seed, fitting the "never big" theme). Pip says it is not the real name. v5 chapters still say "Old Man Grumps"; rename on merge. Book title "Life By Grumps" is now a working title.
-- Rick's original H5 framing (women handed family as purpose; men wired toward outside missions) replaced with a sex-neutral version to fit the either-sex surrogate-parent brief. Original kept below.
-- "Coscendence" given a kid-level gloss (rising together); Rick to confirm the meaning.
+- The author's original H5 framing (women handed family as purpose; men wired toward outside missions) replaced with a sex-neutral version to fit the either-sex surrogate-parent brief. Original kept below.
+- "Coscendence" given a kid-level gloss (rising together); the author to confirm the meaning.
 - H2 overlaps v5 Chapter 3 (love/marriage); trim one when merging.
 
-## Raw capture (Rick's words, lightly tidied)
+## Raw capture (the author's words, lightly tidied)
 - H1: Best thoughts come when listening to music that moves you; if not moved, thinking isn't powered properly.
 - H2: Marriage is a contract, not for everyone. No limit on how many you can love, only on how you let yourself behave. Contracts get coercive when many people love many people, and undermine what you believe is right. Marriage may head for the dustbin of history, though there'll always be a place for it, plus temporary marriages and other couplings. You needn't follow society.
 - H3: Norms are there to be broken; no rule is universal. Pull at assumptions under your stack of thinking; rebuilding can change beliefs, sense of right and wrong, life direction, and make you a better person.
 - H4: Being a better person makes you more coscendent, or vice versa. Not always true; sometimes.
-- H5: Self-discipline, vision, aim, purpose, set for yourself. Rick's framing: women are often given the purpose of family; men tend to be wired toward outside missions, so need to find theirs.
+- H5: Self-discipline, vision, aim, purpose, set for yourself. The author's framing: women are often given the purpose of family; men tend to be wired toward outside missions, so need to find theirs.
 - H6 (2026-12-19): There will always be bullies; they're there to teach you, not frighten you. They don't know how to behave; that's their problem to learn, usually through consequences over time. You can teach them if you choose, but mostly learn from them. Don't be the bully. Learn you needn't be insulted, offended or afraid of words; physical bullying hurts but usually passes and creates evidence against them; most are mental bullies, which makes you stronger and them weaker. Later you may meet them changed, or see how small they look because you took a better path. A sad face with head tilted makes them feel small inside.
 - H7 (2026-12-19): Every kid is gifted; I never met a child who wasn't, but rarely one who knew how. They look at themselves and say I've got nothing, I am nothing.
 - H0 (2026-12-19): the kinds of beings you might relate to; list the despairs, griefs and sadnesses; then those who will love you when they discover you (living angels) and those who love you without ever knowing you existed (CoAngel+ rels).

@@ -1,6 +1,6 @@
 # CoPip plates
 
-Hand-drawn-style pictures for the book (drawn by code, not by hand), in the spirit of the pen-and-ink drawings in early paperbacks: wobbly ink lines, cross-hatching, sepia on cream paper. A style that's already out of fashion can't go out of fashion again.
+Pen-and-ink-style pictures for the book (drawn by code, not by hand), in the spirit of the pen-and-ink drawings in early paperbacks: wobbly ink lines, cross-hatching, sepia on cream paper. A style that's already out of fashion can't go out of fashion again.
 
 Some plates sit next to a hypothesis. Some just float, with no lesson at all. Those are there so you can look at a picture for a while and think about nothing in particular.
 
@@ -10,7 +10,7 @@ All plates are original drawings made by [make_plates.py](make_plates.py) (Pytho
 - Ink `#2b2118`, paper `#f3ead6`, wash `#d9c7a0`. Nothing else.
 - Every line wobbles a little and is drawn twice, one thick pass and one thin, like a dip pen.
 - Shade with hatching or stippling, never gradients.
-- A double, hand-drawn-style frame around every plate.
+- A double, wobbly-ink frame around every plate.
 - Simple everyday objects. No copying any existing illustrator, character or book.
 - 600 × 450, SVG, with a title for screen readers.
 
@@ -67,3 +67,10 @@ Want more pictures, nearly every page? Add a plate function, keep the style rule
 | 45 | ![A child and their own grown-up holding hands, walking home together from the park in daylight](plate45-leave-and-tell.svg) | A child and their own grown-up holding hands, walking home together from the park in daylight |
 | 46 | ![Pip's map: me, then say hi, then ask one back, then play together, then friend](plate46-pips-map-making-a-friend.svg) | Pip's map: me, then say hi, then ask one back, then play together, then friend |
 | 47 | ![Pip's map: me in the middle, joined both ways to family, neighbours, club friends and trusted grown-ups](plate47-pips-map-my-people.svg) | Pip's map: me in the middle, joined both ways to family, neighbours, club friends and trusted grown-ups |
+| 48 | ![A postcard flying away over the rooftops, with little motion lines behind it](plate48-the-postcard.svg) | A postcard flying away over the rooftops, with little motion lines behind it |
+| 49 | ![Two children standing side by side by a wall, one who was on their own and one who came over, with a grown-up coming to help](plate49-standing-with.svg) | Two children standing side by side by a wall, one who was on their own and one who came over, with a grown-up coming to help |
+| 50 | ![A toy telephone beside a card with a little house drawn on it](plate50-the-pretend-phone.svg) | A toy telephone beside a card with a little house drawn on it |
+| 51 | ![A cardboard moving box with its flaps open and a small potted plant sitting on top](plate51-the-moving-box.svg) | A cardboard moving box with its flaps open and a small potted plant sitting on top |
+| 52 | ![A glass jar with a few coins in it and a paper note tied on, beside a calendar page](plate52-the-wait-a-day-jar.svg) | A glass jar with a few coins in it and a paper note tied on, beside a calendar page |
+| 53 | ![A path worn through long grass, clearer near the front](plate53-the-path-in-the-grass.svg) | A path worn through long grass, clearer near the front |
+| 54 | ![A child at a desk with one hand raised high](plate54-the-raised-hand.svg) | A child at a desk with one hand raised high |

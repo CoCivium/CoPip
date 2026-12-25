@@ -2,7 +2,7 @@
 
 **A non-fiction book of life hypotheses for kids aged 9+, told by Pip (formerly Grumps; not the narrator's real name), a surrogate grown-up of either sex who may no longer be there, says sorry for it, and admits they were never as big or strong as kids imagine.**
 
-Status: R0 working draft. Not a finished or released book. Steward approval to land in repo given by Rick, 2026-12-19 (voice).
+Status: R0 working draft. Not a finished or released book. Steward approval to land in repo given by the author, 2026-12-19 (voice).
 
 ## The launch triple (planned, not yet released)
 

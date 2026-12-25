@@ -7,18 +7,18 @@
 - **Ebook:** rebuilt automatically on every change ([workflow](.github/workflows/build-ebook.yml)) and attached to the rolling **preview** release on GitHub. Build steps: [tools/build_epub.py](tools/build_epub.py) + pandoc.
 
 ## Before calling it 1.0
-1. **Read it with real kids.** NB first, then two or three other 9–12 year-olds with their grown-ups. Note where they get bored, laugh, argue or ask "what does that mean?"
+1. **Read it with real kids.** Two or three 9–12 year-olds, with their grown-ups. Note where they get bored, laugh, argue or ask "what does that mean?"
 2. **Grown-up read.** A teacher or someone who works with children reads Parts Three and Four, Hypothesis 2 (love and marriage), 8 (little godlets), 19 (bodies), 26 (God) and 27 (death).
 3. **Validate the ebook** with EPUBCheck: done. Every build is checked automatically (0 errors, 0 warnings as of edition 1.2).
 4. **More pictures.** Done: 41 plates as of edition 1.6, at least one for every hypothesis.
 5. **Licence the text.** The repo uses GPL-3.0, which is written for software. For a book, Creative Commons (e.g. CC BY-SA 4.0) is the usual open choice. Code can stay GPL.
 
-## Decisions only Rick can make
+## Decisions only the author can make
 | Decision | Options | Suggested default |
 |---|---|---|
 | Title | decided: *Things You Need To Know* (as told by Pip) | done |
-| Name on the cover | decided: A. Zoic; rick Ballard credited as steward | done |
-| Publisher name | InSeed · CoCivium · none | InSeed (needed for an ISBN) |
+| Name on the cover | decided: A. Zoic (pen name); CoCivium credited as steward | done |
+| Publisher name | CoCivium · none | none (pen-name book; keep it unlinked from any company) |
 | Price | decided: free everywhere | done |
 | Licence for text and pictures | CC BY-SA 4.0 · CC BY 4.0 · keep GPL | CC BY-SA 4.0 |
 
@@ -42,14 +42,14 @@
 ## Reviews
 - **Our own review panel first.** Before each edition, separate AI reviewers read the whole book for child safety, accuracy and fairness, and how it reads to an eleven-year-old (see Appendix A). Their findings are applied before release.
 - **Free review copies, yes. Paid reviews, no.** Amazon bans reviews given in exchange for payment, and paid influencer posts must be clearly labelled as ads under Canadian and US advertising rules. Paying someone to "review" risks the book being pulled. The safe path: offer free copies to teachers, librarians, parent bloggers and children's book reviewers, with no strings, and let them decide.
-- Real kids and parents are the best reviewers. Start with NB.
+- Real kids and parents are the best reviewers.
 
 ## The family of books (staggered launches)
 | Book | Audience | When |
 |---|---|---|
 | *Things You Need To Know* (this book) | kids 9+ with grown-ups | now, free edition 1 |
 | *AI, IA and Intelligent Aliens* | adults | with FU's first release; evolves alongside FU |
-| *Godspawn* by A. Zoic (novel, 160,000 words, completed 2004; narrator Azoic, an android seeking faith) | adults / young adults | when rick is happy it's ready; staging repo exists (godspawn.org) |
+| *Godspawn* by A. Zoic (novel, 160,000 words, completed 2004; narrator Azoic, an android seeking faith) | adults / young adults | when the author is happy it's ready; staging repo exists (godspawn.org) |
 | A fourth ebook | to be named | later |
 | FU (Ficus Unbound) | everyone; kids with a grown-up | its own timetable |
 

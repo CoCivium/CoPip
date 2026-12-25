@@ -1,8 +1,8 @@
 # CoPip combo hypotheses — written R0 (KB-C001 to KB-C010)
 
-**Method (Rick, 2026-12-19):** single-idea hypotheses are less interesting than combinations. Each combo braids three atoms from three different themes and ends in a paragraph where it all comes together: pow. 999 slots are generated in [COMBOS_R0.json](COMBOS_R0.json) from [ATOMS_R0.json](ATOMS_R0.json) by [generate_combos_r0.py](generate_combos_r0.py) (seed 20261219; every atom used 62 or 63 times; output sha256 prefix 6b728a397a856579). Ten are written below; 989 remain open slots for Pip, Rick, readers and future sessions.
+**Method (the author, 2026-12-19):** single-idea hypotheses are less interesting than combinations. Each combo braids three atoms from three different themes and ends in a paragraph where it all comes together: pow. 999 slots are generated in [COMBOS_R0.json](COMBOS_R0.json) from [ATOMS_R0.json](ATOMS_R0.json) by [generate_combos_r0.py](generate_combos_r0.py) (seed 20261219; every atom used 62 or 63 times; output sha256 prefix 6b728a397a856579). Ten are written below; 989 remain open slots for Pip, the author, readers and future sessions.
 
-Shape (Rick): two or more threads braided, landing on a pow, sealed with a **memeable**: a line or verse that travels on its own, makes sense without the book, and leads people back to it.
+Shape (the author): two or more threads braided, landing on a pow, sealed with a **memeable**: a line or verse that travels on its own, makes sense without the book, and leads people back to it.
 
 Rails: `MEMEABLE_NE_SLOGAN_WITHOUT_SOURCE`, `COMBO_NE_LIST`, `SLOT_NE_WRITTEN`, `POW_NE_MORAL_LECTURE`, `ATOM_SOURCE_NE_COPIED_TEXT`.
 
@@ -52,7 +52,7 @@ Nobody lives forever, not even me. That sounds sad, but it's actually a treasure
 
 Your body belongs to you. You don't have to hug anyone, keep any secret that feels wrong, or go along with something because everybody else is.
 
-**Pow:** "No" is one of the bravest words there is. Your own secrets are yours to keep. But a secret someone *makes* you keep, one that scares you or makes you feel stuck, isn't really a secret. It's a warning. And if someone doesn't listen to your no, telling grown-ups you trust, more than one if you need to, isn't tattling. It's the smartest, bravest move on the board.
+**Pow:** "No" is one of the bravest words there is. Your own private thoughts are yours to keep. But a secret someone *asks* you to keep from your grown-ups, or one that scares you or makes you feel stuck, isn't really a secret. It's a warning. And if someone doesn't listen to your no, telling grown-ups you trust, more than one if you need to, isn't tattling. It's the smartest, bravest move on the board. (Pip's body rules, all five, are in Hypothesis 19.)
 
 **Memeable:** *No is the bravest little word.*
 
@@ -78,7 +78,7 @@ Everything you believe is stacked on blocks you never checked. Rules are blocks 
 
 **KB-C008 — The Strangest New Friend** (A43 be AI's boss · A45 minds very different from ours · A47 bring back what you learn)
 
-You're growing up with clever machines, and one day there may be minds even stranger than that. Be curious, not afraid. But be the boss of your own thinking: check what machines tell you, and do some thinking with them switched off. Never tell a machine or app your full name, school or address, or send photos of yourself, without your grown-up.
+You're growing up with clever machines, and one day there may be minds even stranger than that. Be curious, not afraid. But be the boss of your own thinking: check what machines tell you, and do some thinking with them switched off. Use them with your grown-up's knowledge, and never tell one your full name, school or address, or send it photos of yourself.
 
 **Pow:** The best explorers of new minds aren't the ones who know the most. They're the ones who come back and share what they found, so everyone else can check it. That's how a stranger becomes a friend, and how all of us grow wiser together.
 

@@ -123,7 +123,7 @@ But here's the thing. The kids are out there. They're just in *places*, and you 
 
     Any one of these is a sign to leave and tell. It is never your fault, and you won't be in trouble for telling.
 - **Have several trusted grown-ups, not just one.** Choose them with your family: a parent, a teacher, an aunt, a school counsellor, a neighbour your family knows. If you ever can't talk to your family, a teacher or school counsellor is a good one to tell.
-- **If anything feels wrong, leave and tell.** You don't need a reason. You don't have to be polite. Go to your grown-up, or a grown-up in charge, and tell them. If the first grown-up doesn't help, tell another, and another, until someone does. Many countries also have a free, private helpline just for kids; a grown-up you trust can help you find yours.
+- **If anything feels wrong, leave and tell.** You don't need a reason. You don't have to be polite. Go to your grown-up, or a grown-up in charge, and tell them. If the first grown-up doesn't help, tell another, and another, until someone does. Many countries also have a free, private helpline just for kids, and you can call one by yourself: Appendix E lists them.
 - **AIs and IAs only with your grown-up's knowledge.** That's true for friend practice too.
 
 ![A child and their own grown-up holding hands, walking home together from the park in daylight](plates/plate45-leave-and-tell.svg)

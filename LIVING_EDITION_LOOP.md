@@ -4,7 +4,7 @@
 
 ## The loop
 1. **Listen.** Readers (and grown-ups posting for kids under 13) open issues: hypothesis feedback, new braids or memeables, grown-up concerns.
-2. **Weekly gather (local, vendor-neutral).** A scheduled task on rick's own PC (`tools/living_edition_weekly.ps1`, Windows Task Scheduler, Mondays) collects new issues and comments into a dated report. No commercial scheduler is needed.
+2. **Weekly gather (local, vendor-neutral).** A scheduled task on the steward's own computer (local, weekly) collects new issues and comments into a dated report. No commercial scheduler is needed.
 3. **Triage.** Each item is sorted: fix now (errors, safety), next edition (new ideas), or park (needs discussion).
 4. **Write.** Changes land as small commits; new hypotheses get a memeable and, when possible, a plate.
 5. **Review panel.** Before any edition: child-safety, accuracy and fairness, and reader/editor reviewers (emulated reviewers count). Findings and fixes are recorded.

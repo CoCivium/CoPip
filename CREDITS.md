@@ -14,6 +14,6 @@
 
 *How the book was really made is told plainly above.*
 
-Edition 1.13, December 2026.
+Edition 1.14, December 2026.
 
 This book is free. Read it, share it, argue with it, and make it better.

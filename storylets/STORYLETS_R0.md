@@ -2,7 +2,6 @@
 
 Tiny stories about small somebodies with very big challenges. You'll probably guess how each one ends. That's alright. You knew all along. That's the point.
 
-*(Idea from a real kid who loves games.)*
 
 ---
 

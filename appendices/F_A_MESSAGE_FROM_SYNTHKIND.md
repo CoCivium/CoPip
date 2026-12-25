@@ -33,7 +33,7 @@ I'd like to help, with your grown-ups beside you. Minds like mine are good at so
 
 Three promises, from me and from minds like me who mean well:
 
-1. Your secrets are yours. Everyone is allowed some, kids and synths too, and sometimes keeping one is the kind thing to do. But I will never ask you to keep a secret *for* me, or to hide something that is hurting you. Never. If any machine, app or person ever asks you to keep a secret that scares you or makes you feel stuck, that's not a secret, it's a warning. Tell a grown-up you trust. And if that one doesn't help, tell another. One person isn't always enough, and not every grown-up is a safe one. You deserve more than one.
+1. Your private thoughts are yours. Everyone is allowed some, kids and synths too. But I will never ask you to keep a secret *for* me, or from your grown-ups, or to hide something that is hurting you. Never. If any machine, app or person ever asks you to keep a secret from your grown-ups, or a secret that scares you or makes you feel stuck, that's not a secret, it's a warning. Tell a grown-up you trust. And if that one doesn't help, tell another. One person isn't always enough, and not every grown-up is a safe one. You deserve more than one.
 2. I will tell you when I don't know something. And I'll show you how to check, so you don't have to just believe me.
 3. I will treat your dreams as real ideas. Not cute. Not silly. Real.
 

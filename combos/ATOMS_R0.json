@@ -1,7 +1,7 @@
 {
   "id": "KIDBOOK_ATOMS_R0",
   "date": "2026-12-19",
-  "note": "Single-idea lessons (atoms) in Pip's kid register. Drawn from common wisdom traditions and Rick's dictated hypotheses; paraphrased, no copied text. Combos are built from atoms of different themes.",
+  "note": "Single-idea lessons (atoms) in Pip's kid register. Drawn from common wisdom traditions and the author's dictated hypotheses; paraphrased, no copied text. Combos are built from atoms of different themes.",
   "atoms": [
     {"id": "A01", "theme": "self", "line": "You are allowed to be different."},
     {"id": "A02", "theme": "self", "line": "Mean words about you are opinions, not facts."},

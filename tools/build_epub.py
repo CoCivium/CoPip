@@ -69,6 +69,9 @@ last_two = hyps.index("\n## The last two")
 hyps = hyps[:last_two].rstrip() + "\n\n" + fr_title + "\n\n" + fr_body + "\n\n" + hyps[last_two:].lstrip("\n")
 hyps = re.sub(r"(?m)^\*\*(Hypothesis (?:\d+|∞): .+?)\*\*\s*$", r"### \1", hyps)
 assert hyps.index("## " + fr_title[3:]) < hyps.index("## The last two") < hyps.index("Hypothesis 0:") < hyps.index("Hypothesis ∞:")
+# Edition 1.14: every hypothesis 0 to 38, plus infinity, appears exactly once as a heading
+_nums = re.findall(r"(?m)^### Hypothesis (\d+|∞):", hyps)
+assert sorted(_nums, key=lambda n: 99 if n == "∞" else int(n)) == [str(i) for i in range(39)] + ["∞"], _nums
 parts.append(clean(hyps))
 
 st = rd("storylets/STORYLETS_R0.md")
@@ -97,13 +100,15 @@ parts.append("# Appendix G. Your pages\n\nThis page is for your own hypotheses. 
              + "\n\n".join(f"**Hypothesis {chr(65 + i)}:** ________________________________" for i in range(5)) + "\n")
 # Appendix H: the CoTerms glossary (added with the glossary pass)
 parts.append(clean(rd("appendices/H_COTERMS.md")))
+# Appendix I (edition 1.14): the book's three CoSpeculations cards, for grown-ups (kids' cards only)
+parts.append(clean(rd("appendices/I_COSPECULATIONS.md")))
 
 meta = """---
 title: "Things You Need To Know"
 subtitle: "Pip's big ideas for curious kids growing up with AI, IA and Synthkind"
 author: "A. Zoic"
 lang: en-CA
-rights: "Free edition 1.13. See github.com/CoCivium/CoPip for licence."
+rights: "Free edition 1.14. See github.com/CoCivium/CoPip for licence."
 cover-image: cover/cover.jpg
 ---
 

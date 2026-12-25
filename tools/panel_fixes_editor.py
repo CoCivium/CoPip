@@ -57,7 +57,7 @@ t = t[:a] + "\n".join(fixed) + t[z:]
 
 # storylets / cogames privacy, draft leftovers, quotes
 rep("storylets/STORYLETS_R0.md", "*(Idea from a real eleven-year-old, via his dad: \"Put in little stories. Kids like a little character with a huge challenge, big eyes and a sad face, and at the end a big smile.\")*", "*(Idea from a real kid who loves games.)*")
-rep("cogames/COGAMES_R0.md", "*Rick's original.*\n", "")
+rep("cogames/COGAMES_R0.md", "*the author's original.*\n", "")
 rep("cogames/COGAMES_R0.md", "(e.g. *kids should go to bed at 8*, *homework helps you learn*)", "(like *kids should go to bed at 8*, or *homework helps you learn*)")
 rep("cogames/COGAMES_R0.md", "![A sandcastle in a sandbox, with a little gate in the fence beside it](../plates/plate17-the-sandbox.svg)\n*Plate 17. Everything big starts in a sandbox.*\n\n", "")
 rep("combos/COMBOS_WRITTEN_R0.md", "When I was small, I thought being wrong was the worst thing in the world. So I never admitted it. I'd dig in, argue louder, and stay wrong for years, just to avoid one embarrassing minute. Meanwhile, the kids who said 'oops, I was wrong' got better at everything, faster.",

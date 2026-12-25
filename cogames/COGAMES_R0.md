@@ -113,6 +113,31 @@ A Pip's map is a picture that shows how things connect: circles with words in th
 
 Use first names or just "my cousin", "the coach". Pip's maps stay at home, not online.
 
+## CoGame 16: The Postcard Test (tests KB-H32; play with a grown-up)
+1. With your grown-up, write ten *pretend* posts on scraps of paper. Make them up: "Look at my new bike!", "I'm home alone tonight", "My friend fell over, LOL" with a made-up photo, "Here's my school's sports day", "I drew a dragon".
+2. Sort them into three piles: **fine for anyone**, **only for people I know in real life**, and **not at all**.
+3. For each one in the last two piles, say *why*. What could a stranger learn from it? How might it make someone else feel?
+4. Now open the privacy settings of one app or game you use, together. Who can see your posts? Who can message you? Is your location off? Change what you both agree on.
+5. Next time you post something real, do the postcard test in your head first: *would I be OK with my grown-up, my teacher and a stranger all reading this, next year?*
+
+The pretend posts stay pretend. Recycle them afterwards.
+
+## CoGame 17: The Emergency Drill (tests KB-H33; play with a grown-up)
+You need a pretend phone: a toy, a block, or a banana. **Never the real one, and never the real number.**
+
+1. **Know it by heart.** Say your full address and your emergency number out loud. Then your grown-up's phone number. Practise until you can do it fast.
+2. **Is it an emergency?** Your grown-up reads out cards, and you shout "call!" or "not a call!": *smoke coming from the kitchen*; *your ball went over the fence*; *grandma fell and won't wake up*; *your brother took your pencil*; *someone is choking and can't breathe or talk*; *you can't find your shoes*.
+3. **The drill.** Your grown-up pretends to be the person who answers. They ask: "What's happening? Where are you? Who needs help?" You answer, stay on the pretend line, and listen to what they tell you to do.
+4. **The fire plan.** Walk through your home together and find two ways out of each room, and pick a meeting place outside. Agree the rule: get out first, call from outside, never go back in.
+5. Swap roles. Then do the drill again in six months, or when you move house.
+
+## CoGame 18: Teach It Back (tests KB-H36)
+1. Learn one small thing today: a fact about octopuses, how to fold a paper boat, three words in another language, a maths trick.
+2. **Tomorrow**, without looking it up, teach it to someone in three minutes: your grown-up, a younger cousin, a grandparent, the dog.
+3. Your learner asks you one question. Can you answer it?
+4. Write down the part you couldn't explain. That's your next thing to learn. Look it up and teach it again the day after.
+5. After a week, see how much you can still teach without notes. Little and often, remember.
+
 ---
 
 **Invent your own.** Every CoGame needs: a hypothesis it tests, a way to play, and a way to find out. Send new ones in through [FEEDBACK.md](../FEEDBACK.md).
