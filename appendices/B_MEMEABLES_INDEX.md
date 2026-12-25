@@ -1,4 +1,4 @@
-# Appendix B: Memeables index
+# Appendix B. Memeables index
 
 Each memeable is meant to travel on its own and lead back to the idea it came from. Share freely; please keep the ID so people can find the story behind it.
 

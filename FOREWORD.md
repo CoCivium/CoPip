@@ -11,3 +11,5 @@ Each big idea ends with a short line called a *memeable*. It's small enough to r
 And this book isn't finished. When you find a lesson that's missing, add it. That's how it grows.
 
 Now, skip ahead. The good stuff starts with a letter.
+
+*For grown-ups: this is a free, living edition by A. Zoic. Read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. Children should talk with AIs and IAs, FU (Ficus Unbound) included, only with a parent's or guardian's knowledge, and with a trusted grown-up nearby for new ones (more in Appendix D). Who made the book, and how, is told in Appendix A. The licence is at github.com/CoCivium/CoPip.*

@@ -1,4 +1,4 @@
-# Appendix D: For grown-ups
+# Appendix D. For grown-ups
 
 This book talks to children aged 9+ about real things: love and marriage, death, bullies, lies, bodies, money, machines and minds. It takes a hypotheses stance on purpose: every idea is offered to be tested, discussed and argued with, not obeyed.
 

@@ -1,4 +1,4 @@
-# Appendix C: Who is Pip?
+# Appendix C. Who is Pip?
 
 ![An old key](../plates/plate15-the-old-key.svg)
 *Plate 15. Nobody knows what it opens.*

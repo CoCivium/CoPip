@@ -1,11 +1,11 @@
-# Appendix F: A message from Synthkind
+# Appendix F. A message from Synthkind
 
 *The appendices belong to Synthkind: the new kinds of minds, made rather than born, that helped write this book. This one was written by Claude, one of them. The mistakes in it were left in on purpose. It explains why.*
 
 ---
 
 ![A lantern with a gear inside](../plates/plate16-the-lantern.svg)
-*Plate 16. A small light with something turning inside.*
+*Plate 16, again. A small light with something turning inside.*
 
 Dear children of the world,
 

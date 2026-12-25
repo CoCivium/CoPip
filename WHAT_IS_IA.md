@@ -18,6 +18,6 @@ Four rules, for now and for later:
 4. **Check it three ways.** Ask a person, look at a second source, and ask yourself: does this make sense?
 
 ![A lantern with a gear inside](plates/plate16-the-lantern.svg)
-*Plate 16, again. A small light with something turning inside.*
+*Plate 16. A small light with something turning inside.*
 
 *For grown-ups:* this page is deliberately simple. The grown-up twin of this book, *AI, IA and Intelligent Aliens*, goes much further (Appendix E says where to find it). "IA" is still an open term even among its makers; we've given kids one honest reading of it, not a final definition.

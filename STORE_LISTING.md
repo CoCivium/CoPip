@@ -4,7 +4,7 @@ Files: [latest release](https://github.com/CoCivium/CoPip/releases/latest) → `
 
 **Title:** Things You Need To Know
 **Subtitle:** Pip's big ideas for curious kids growing up with AI, IA and Synthkind
-**Author / contributor:** A. Zoic (pen name) · Narrator: Pip · Steward: rick Ballard
+**Author / contributor:** A. Zoic (pen name) · Narrator: Pip · Steward: CoCivium
 **Publisher:** InSeed (or leave blank)
 **Language:** English · **Price:** free · **Reading age:** 9–12, read with a grown-up
 **ISBN:** optional; free from ISBN Canada (Library and Archives Canada) if wanted
@@ -26,6 +26,6 @@ Made openly with AI help, and said so plainly inside (Appendix A).
 **Keywords:** kids philosophy; growing up; hypotheses; screen time; bullying; friendship; worry; AI for kids; family read-aloud; free ebook
 **Categories to look for:** Juvenile Nonfiction → Philosophy; Social Topics → Self-Esteem & Self-Reliance; Family → read-aloud
 
-**AI disclosure (Amazon asks; use everywhere):** Text and illustrations were created with AI assistance (Claude), directed, edited and approved by the steward, rick Ballard. See Appendix A.
+**AI disclosure (Amazon asks; use everywhere):** Text and illustrations were created with AI assistance (Claude), directed, edited and approved by its human author, A. Zoic. See Appendix A.
 
 **Rights:** Free edition. Source and history: github.com/CoCivium/CoPip

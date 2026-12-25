@@ -1,9 +1,9 @@
-# Appendix E: Where to go next
+# Appendix E. Where to go next
 
 You've reached the end, and maybe you're thinking bigger thoughts than when you started. Good. Here's where Pip's ideas grow up.
 
 ## The grown-up twin: *AI, IA and Intelligent Aliens*
-A living nonfiction book for adults, by Rick Ballard with AI-assisted editorial help: [github.com/CoCivium/IntelligentAliens](https://github.com/CoCivium/IntelligentAliens). It isn't age-locked. If you're curious and a grown-up reads alongside you, go for it. Many of Pip's hypotheses have a grown-up cousin there:
+A living nonfiction book for adults, from CoCivium: [github.com/CoCivium/IntelligentAliens](https://github.com/CoCivium/IntelligentAliens). It isn't age-locked. If you're curious and a grown-up reads alongside you, go for it. Many of Pip's hypotheses have a grown-up cousin there:
 
 | Pip | Grown-up cousin (related chapters) |
 |---|---|
@@ -27,4 +27,4 @@ This book is published early on purpose, so the world can make it better. See [F
 
 ## For grown-ups: reviews and talks
 
-If this book helped a child you know, an honest review helps other families find it. The book's steward, rick Ballard, gives free talks for schools and parent groups. Write to the address shown as a picture on the credits page.
+If this book helped a child you know, an honest review helps other families find it. CoCivium offers free talks for schools and parent groups. Write to the address shown as a picture under *Who made this book*, at the end of Appendix A.

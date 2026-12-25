@@ -11,9 +11,9 @@ cover-image: cover/cover-es.jpg
 
 **Lo cuenta Pip.** Nadie sabe quién es Pip en realidad. Lee *¿Quién es Pip?* al final del libro.
 
-**Lo escribió A. Zoic.** *Azoico* es una palabra antigua que usan los geólogos para las capas de roca de antes de que existiera la vida. A. Zoic es también el seudónimo que rick Ballard usó por primera vez en su novela *Godspawn*, cuyo narrador, Azoic, es un androide que cuenta historias y busca una fe propia. Le queda bien a este libro: buena parte la escribió una mente fabricada, que se esfuerza mucho por entender lo que les importa a las mentes vivas.
+**Lo escribió A. Zoic.** *Azoico* es una palabra antigua que usan los geólogos para las capas de roca de antes de que existiera la vida. A. Zoic es también el seudónimo detrás de la novela *Godspawn*, cuyo narrador, Azoic, es un androide que cuenta historias y busca una fe propia. Le queda bien a este libro: buena parte la escribió una mente fabricada, que se esfuerza mucho por entender lo que les importa a las mentes vivas.
 
-**Lo cuida rick Ballard**, cocustodio (el menor de todos) de CoCivium y consultor sin fines de lucro.
+**Lo cuida CoCivium.**
 
 - CoCivium: [cocivium.org](https://cocivium.org) · [github.com/CoCivium](https://github.com/CoCivium)
 - Este libro: [github.com/CoCivium/CoPip](https://github.com/CoCivium/CoPip)
@@ -1177,10 +1177,10 @@ Las páginas anteriores las cuenta Pip, y Pip es un misterio a propósito. Es un
 
 Pero un libro que les pide a los niños que lo pongan todo a prueba debería ser honesto sobre sí mismo. Así que así es como se hizo.
 
-- **Las ideas y el corazón del libro** vienen de rick Ballard, un padre que empezó este libro hace años para su propio hijo y para cualquier niño que pudiera necesitar el consejo honesto de un adulto. rick dictó en voz alta las primeras hipótesis, decidió la voz, propuso los juegos, los minicuentos y el estilo de las ilustraciones, y aprobó lo que entraba.
-- **Gran parte de la escritura** la hizo Claude, trabajando a partir de las palabras de rick: dando forma a sus ideas con la voz de Pip, escribiendo muchas de las hipótesis, minicuentos, trenzas y frases para recordar, dibujando las ilustraciones con código y cuidando los apéndices.
+- **Las ideas y el corazón del libro** vienen de A. Zoic, que empezó este libro hace años para cualquier niño que pudiera necesitar el consejo honesto de un adulto. A. Zoic dictó en voz alta las primeras hipótesis, decidió la voz, propuso los juegos, los minicuentos y el estilo de las ilustraciones, y aprobó lo que entraba.
+- **Gran parte de la escritura** la hizo Claude, trabajando a partir de las palabras de A. Zoic: dando forma a esas ideas con la voz de Pip, escribiendo muchas de las hipótesis, minicuentos, trenzas y frases para recordar, dibujando las ilustraciones con código y cuidando los apéndices.
 - **El libro lo revisó** un pequeño panel de revisores de IA independientes, cada uno leyendo para cuidar la seguridad infantil, la exactitud y la justicia, y cómo lo lee alguien de once años, antes de que saliera esta edición.
-- **A. Zoic**, el nombre de la portada, es un seudónimo para esa colaboración. rick lo usó por primera vez en su novela *Godspawn*, cuyo narrador, Azoic, es un androide que busca una fe. También está abierto a cada lector que mejore el libro más adelante.
+- **A. Zoic**, el nombre de la portada, es un seudónimo para esa colaboración. Se usó por primera vez en la novela *Godspawn*, cuyo narrador, Azoic, es un androide que busca una fe. También está abierto a cada lector que mejore el libro más adelante.
 - **La comunidad CoCivium** aloja el libro de forma abierta, donde cualquiera puede ver su historia y proponer cambios.
 - **Esta edición en español** la tradujo Claude (una IA), y todavía no la ha revisado una persona hispanohablante. Las correcciones son bienvenidas.
 
@@ -1284,7 +1284,7 @@ Cada hipótesis termina con una pregunta **Hablemos** para familias, clubes y sa
 Llegaste al final, y quizá ahora tienes pensamientos más grandes que cuando empezaste. Qué bueno. Aquí es donde las ideas de Pip se hacen grandes.
 
 ## El gemelo adulto: *AI, IA and Intelligent Aliens*
-Un libro de no ficción vivo, para adultos y en inglés, de Rick Ballard con ayuda editorial de IA: [github.com/CoCivium/IntelligentAliens](https://github.com/CoCivium/IntelligentAliens). (El título quiere decir algo así como "IA, agentes inteligentes y alienígenas inteligentes".) No tiene límite de edad. Si tienes curiosidad y un adulto lo lee contigo, adelante. Muchas de las hipótesis de Pip tienen ahí un primo adulto:
+Un libro de no ficción vivo, para adultos y en inglés, de CoCivium: [github.com/CoCivium/IntelligentAliens](https://github.com/CoCivium/IntelligentAliens). (El título quiere decir algo así como "IA, agentes inteligentes y alienígenas inteligentes".) No tiene límite de edad. Si tienes curiosidad y un adulto lo lee contigo, adelante. Muchas de las hipótesis de Pip tienen ahí un primo adulto:
 
 | Pip | Primo adulto (capítulos relacionados, en inglés) |
 |---|---|

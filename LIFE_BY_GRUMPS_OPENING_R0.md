@@ -44,7 +44,6 @@ Pip calls these *hypotheses*. That's a scientist's word for "I think this is tru
 
 *The numbers are like shirt numbers on a team: they show the order Pip thought of each idea, not the order to read them. This book starts with everyday questions and saves the biggest for last. Read them in any order you like.*
 
-*Hypotheses are numbered in the order they were first written, so their numbers never change. The book puts them in the order kids tend to ask them: everyday questions first, the biggest ones last.*
 
 ## Part One: Me, right now
 

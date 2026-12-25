@@ -39,7 +39,6 @@ def demote(t, levels=1):
 
 
 parts = []
-parts.append(clean(rd("CREDITS.md").replace("# Who made this book", "# Who made this book", 1)).replace("](plates/cover/", "](cover/"))
 parts.append("# Foreword\n\n" + clean(rd("FOREWORD.md").split("\n", 1)[1]))
 
 op = rd("LIFE_BY_GRUMPS_OPENING_R0.md")
@@ -78,11 +77,13 @@ parts.append("# CoGames and CoPlay\n" + clean(cg))
 if song:
     parts.append("# Pip's Growing Song\n\n" + clean(song))
 parts.append("# Goodbye for now\n\n" + clean(farewell))
-for f, title in [("A_HOW_THIS_BOOK_WAS_MADE.md", None), ("B_MEMEABLES_INDEX.md", None),
+# Appendix A ends with the credits page (moved from the front in the R1 restructure)
+parts.append(clean(rd("appendices/A_HOW_THIS_BOOK_WAS_MADE.md")) + "\n" + clean(rd("CREDITS.md")).replace("](plates/cover/", "](cover/"))
+for f, title in [("B_MEMEABLES_INDEX.md", None),
                  ("C_WHO_IS_PIP.md", None), ("D_FOR_GROWN_UPS.md", None),
                  ("E_WHERE_TO_GO_NEXT.md", None), ("F_A_MESSAGE_FROM_SYNTHKIND.md", None)]:
     parts.append(clean(rd("appendices/" + f)))
-parts.append("# Appendix G: Your pages\n\nThis page is for your own hypotheses. Write them, test them, and pass them on.\n\n"
+parts.append("# Appendix G. Your pages\n\nThis page is for your own hypotheses. Write them, test them, and pass them on.\n\n"
              + "\n\n".join(f"**Hypothesis {chr(65 + i)}:** ________________________________" for i in range(5)) + "\n")
 
 meta = """---
