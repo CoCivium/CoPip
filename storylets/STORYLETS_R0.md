@@ -94,4 +94,29 @@ The next morning, the Magic Bus was fixed. Tilly put on her headset. Then she to
 
 ---
 
+## Burr Says Hi
+Burr was a small hedgehog with enormous eyes and a very big problem. Whenever another young creature came near, Burr curled up into a prickly ball.
+
+"She's not friendly," said the young rabbits at the Meadow Games, and hopped away.
+
+Burr *was* friendly. She was just scared. So her grandmother, who was old and slow and very wise, said, "Then we'll practise. Start where it's easy."
+
+So Burr practised. On their morning walks, she said "hi" to the old tortoise by the pond, her grandmother's oldest friend, and he said "hi" back, very slowly. She asked the ducklings what their favourite puddle was, and listened to all seven answers. She played tag with her baby cousins and let them win, and once, by accident, lost for real, and said "good game" anyway.
+
+On the day of the next Meadow Games, Burr walked right up to the rabbits, with her grandmother watching from the bank. "Can I play?"
+
+"No," said the biggest rabbit. "We've got enough."
+
+Burr's prickles twitched. She wanted to curl up. Instead she said, "OK," and walked on, the way she'd practised.
+
+The squirrels said yes. Burr was terrible at tree-tag, and laughed about it, and they let her be the counter. It was the best afternoon of her life.
+
+On the way home with her grandmother, she spotted something under a log: a small, tight, prickly ball, with two enormous eyes peeking out.
+
+Burr knew exactly what to do. She sat down, not too close, and said, "Hi. Do you want to play?"
+
+**Memeable:** *Practise where it's easy. Then be the one who asks.* (tests KB-H30)
+
+---
+
 **Write your own storylet.** A small somebody. A huge challenge. Big eyes. A sad face at the start, a big smile at the end, and a twist that the reader saw coming before the character did. Send it in through [FEEDBACK.md](../FEEDBACK.md).

@@ -1,6 +1,6 @@
 # CoPip plates
 
-Hand-drawn style pictures for the book, in the spirit of the pen-and-ink drawings in early paperbacks: wobbly ink lines, cross-hatching, sepia on cream paper. A style that's already out of fashion can't go out of fashion again.
+Hand-drawn-style pictures for the book (drawn by code, not by hand), in the spirit of the pen-and-ink drawings in early paperbacks: wobbly ink lines, cross-hatching, sepia on cream paper. A style that's already out of fashion can't go out of fashion again.
 
 Some plates sit next to a hypothesis. Some just float, with no lesson at all. Those are there so you can look at a picture for a while and think about nothing in particular.
 
@@ -10,7 +10,7 @@ All plates are original drawings made by [make_plates.py](make_plates.py) (Pytho
 - Ink `#2b2118`, paper `#f3ead6`, wash `#d9c7a0`. Nothing else.
 - Every line wobbles a little and is drawn twice, one thick pass and one thin, like a dip pen.
 - Shade with hatching or stippling, never gradients.
-- A double hand-drawn frame around every plate.
+- A double, hand-drawn-style frame around every plate.
 - Simple everyday objects. No copying any existing illustrator, character or book.
 - 600 × 450, SVG, with a title for screen readers.
 
@@ -61,3 +61,9 @@ Want more pictures, nearly every page? Add a plate function, keep the style rule
 | 39 | ![A round table with two different dinners and two chairs](plate39-the-round-table.svg) | A round table with two different dinners and two chairs |
 | 40 | ![A small robot kneeling by a sprout, a question mark above](plate40-sprout-and-bot.svg) | A small robot kneeling by a sprout, a question mark above |
 | 41 | ![A small figure on a hill looking up at many stars](plate41-under-the-stars.svg) | A small figure on a hill looking up at many stars |
+| 42 | ![A child on a park bench beside their grown-up, and another child arriving with a ball, a question mark between them](plate42-can-i-play.svg) | A child on a park bench beside their grown-up, and another child arriving with a ball, a question mark between them |
+| 43 | ![Three children at a library club table with a chess board and books, the club's grown-up standing nearby, shelves behind](plate43-the-club-table.svg) | Three children at a library club table with a chess board and books, the club's grown-up standing nearby, shelves behind |
+| 44 | ![A child and a grown-up making a plan together on a map of the neighbourhood](plate44-the-map-plan.svg) | A child and a grown-up making a plan together on a map of the neighbourhood |
+| 45 | ![A child and their own grown-up holding hands, walking home together from the park in daylight](plate45-leave-and-tell.svg) | A child and their own grown-up holding hands, walking home together from the park in daylight |
+| 46 | ![Pip's map: me, then say hi, then ask one back, then play together, then friend](plate46-pips-map-making-a-friend.svg) | Pip's map: me, then say hi, then ask one back, then play together, then friend |
+| 47 | ![Pip's map: me in the middle, joined both ways to family, neighbours, club friends and trusted grown-ups](plate47-pips-map-my-people.svg) | Pip's map: me in the middle, joined both ways to family, neighbours, club friends and trusted grown-ups |

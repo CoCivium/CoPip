@@ -10,6 +10,7 @@ The special words in this book, said simply. Each one has a plain twin: everyday
 - **CoScendence (coscendence)**, *rising together*: growing up and growing wiser together, with people, and one day maybe with clever machines and minds we haven't met yet. Nobody above anybody.
 - **FU (Ficus Unbound)**, *a helper program you can run at home*: a helper anyone can run on their own computer. You can read how it works, correct it and take it with you. Use it only with a parent or trusted grown-up beside you.
 - **IA**, *Intelligent Alien*: a new kind of mind that isn't shaped like ours. Some people also read IA as "intelligent agent": a helper that can do things, not just talk.
+- **Pip's maps (relagrams for kids)**, *a picture that shows how things connect*: circles with words in them, joined by arrows. You can draw one of your friends, your people, or how an idea grows (CoGame 15). Grown-ups at CoCivium call the big versions *relagrams*.
 - **Synth**, *a made mind*: a mind that is made rather than born, like an AI.
 - **Synthkind**, *all the made minds together*: all the new minds that are made rather than born.
 

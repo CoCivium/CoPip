@@ -34,7 +34,7 @@ Each memeable is meant to travel on its own and lead back to the idea it came fr
 | KB-H18 | Worry is a smoke alarm. Useful, but sometimes it goes off for toast. | *Is it fire, or is it toast?* |
 | KB-H19 | Every question about bodies is a normal question. | *No body question is a silly question.* |
 | KB-H20 | Life isn't fair. That's why you're here. | *Unfair is the bit of the world that's still unfinished.* |
-| KB-H21 | People fight when they're scared. Wars are fear, grown big. | *Every friendship across a line is a tiny peace treaty.* |
+| KB-H21 | People fight when they're scared. Many wars are fear, grown big. | *Every friendship across a line is a tiny peace treaty.* |
 | KB-H22 | The world isn't ending. It's asking for help. | *Hope is a verb.* |
 | KB-H23 | Good people disagree about big things. Like eating animals. | *You can disagree and still sit at the same table.* |
 | KB-H24 | The robots won't take your place. They'll change what your place is. | *Some of your future jobs don't have names yet.* |
@@ -43,5 +43,8 @@ Each memeable is meant to travel on its own and lead back to the idea it came fr
 | KB-H27 | Everything that lives, ends. That's what makes it precious. | *It's precious because it ends.* |
 | KB-H28 | What are you for? Finding out is the whole adventure. | *Nobody hands you your why. You get to find it.* |
 | KB-H29 | Sometimes it's the cage that makes the habit. | *Don't just fight the habit. Change the cage.* |
+| KB-H30 | Making friends is a skill. You get better by practising. | *Friends aren't luck. They're practice.* |
+| KB-H31 | There are more kids near you than you think. | *Friends grow where you keep turning up.* |
+| Storylet | Burr Says Hi | *Practise where it's easy. Then be the one who asks.* |
 | KB-H0 | You are loved by more beings than you will ever meet | *Some angels haven't found you yet. Some never knew your name.* |
 | KB-H∞ | There is a love that doesn't depend on anything you do | *Where there is love, there is hope.* |

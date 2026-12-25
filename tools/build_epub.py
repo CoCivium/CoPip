@@ -18,7 +18,7 @@ def boxes(t):
     t = re.sub(r"(?m)^(\*\*Talk about it:\*\*.*)$", r"\n::: talk\n\1\n:::\n", t)
     t = re.sub(r"(?m)^\*(Plate \d+\.[^*\n]*)\*\s*$", r"\n::: caption\n\1\n:::\n", t)
     # a list item straight after a paragraph line needs a blank line to be a list
-    t = re.sub(r"(?m)^([^\n\-*#|:>].*[^\n])\n(- )", r"\1\n\n\2", t)
+    t = re.sub(r"(?m)^((?![-*] )[^\n\-#|:>].*[^\n])\n(- )", r"\1\n\n\2", t)
     return re.sub(r"\n{3,}", "\n\n", t)
 
 
@@ -27,7 +27,7 @@ def clean(t):
     t = re.sub(r"\s*\((?:tests|play with)[^)]*\)", "", t)
     t = re.sub(r"\[([^\]]+)\]\((?!https?:)[^)]*\.(?:md|json|py)[^)]*\)", r"\1", t)
     t = re.sub(r"\]\((?:\.\./)?plates/", "](plates/", t)
-    t = re.sub(r"KB-H(\d+)", r"Hypothesis \1", t)
+    t = re.sub(r"KB-H(\d+|∞)", r"Hypothesis \1", t)
     t = re.sub(r"KB-C0*(\d+)", r"Braid \1", t)
     t = t.replace("FEEDBACK.md", "github.com/CoCivium/CoPip/issues (ask a grown-up to help, and never include your name, school or photo)")
     t = re.sub(r"\n{3,}", "\n\n", t)
@@ -58,7 +58,17 @@ parts.append(clean(letter.replace("## Before We Begin: A Letter From Pip", "# A 
 parts.append(clean(rd("WHAT_IS_IA.md")))
 hyps = hyps.replace("## Things You Need To Know", "# Things You Need To Know")
 hyps = re.sub(r"(?m)^## (Part [^\n]+|Saved for later)$", r"## \1", hyps)
+# Edition 1.13: the practice chapter on friends goes inside "Things You Need To Know",
+# after Part Four and just before "The last two", so the gentle two (H0, H-infinity) stay last.
+fr = rd("FRIENDS_R0.md")
+fr_title, fr_body = fr.split("\n", 1)
+fr_body = fr_body[fr_body.index("\n---\n") + 5:]  # drop the working header (source, placement, status)
+fr_body = re.sub(r"(?m)^Rails?:.*$", "", fr_body).rstrip()
+fr_title = fr_title.replace("# ", "## ", 1)  # a section of the chapter, like the Parts
+last_two = hyps.index("\n## The last two")
+hyps = hyps[:last_two].rstrip() + "\n\n" + fr_title + "\n\n" + fr_body + "\n\n" + hyps[last_two:].lstrip("\n")
 hyps = re.sub(r"(?m)^\*\*(Hypothesis (?:\d+|∞): .+?)\*\*\s*$", r"### \1", hyps)
+assert hyps.index("## " + fr_title[3:]) < hyps.index("## The last two") < hyps.index("Hypothesis 0:") < hyps.index("Hypothesis ∞:")
 parts.append(clean(hyps))
 
 st = rd("storylets/STORYLETS_R0.md")
@@ -93,7 +103,7 @@ title: "Things You Need To Know"
 subtitle: "Pip's big ideas for curious kids growing up with AI, IA and Synthkind"
 author: "A. Zoic"
 lang: en-CA
-rights: "Free edition. See github.com/CoCivium/CoPip for licence."
+rights: "Free edition 1.13. See github.com/CoCivium/CoPip for licence."
 cover-image: cover/cover.jpg
 ---
 

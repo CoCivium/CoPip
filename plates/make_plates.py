@@ -618,7 +618,7 @@ PLATES = [
     ("plate03-the-kite", "A kite flying on a long, loose string", p_kite),
     ("plate04-the-wobbly-tower", "A tower of blocks with a wobbling bottom block", p_blocks),
     ("plate05-two-ladders", "Two ladders leaning on each other, reaching a cloud", p_ladders),
-    ("plate06-the-compass", "A compass on an old hand-drawn map", p_compass),
+    ("plate06-the-compass", "A compass on an old map", p_compass),
     ("plate07-flower-in-the-crack", "A flower growing through a crack in the pavement", p_flower),
     ("plate08-the-gift", "A gift box with its lid lifting and ribbon loose", p_gift),
     ("plate09-the-armchair", "An armchair beside a table with a teacup and a glass of juice", p_armchair),
@@ -640,7 +640,8 @@ def main(out):
     out.mkdir(parents=True, exist_ok=True)
     from more_plates import NEW
     from more_plates2 import NEW2
-    allp = PLATES + NEW + NEW2
+    from more_plates3 import NEW3
+    allp = PLATES + NEW + NEW2 + NEW3
     for i, (slug, title, fn) in enumerate(allp, 1):
         p = Pen(20261219 + i)
         fn(p)

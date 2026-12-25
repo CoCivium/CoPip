@@ -81,8 +81,40 @@ Swap roles next time: you pick the ten things and test the grown-up. Grown-ups g
 4. Vote. Write the deals on paper and stick them on the fridge.
 5. After a week, check: did the deals work? Change them if not. Rules that can be changed fairly are rules people actually keep.
 
+## CoGame 13: The Practice Ladder (tests KB-H30)
+Draw a ladder with eight rungs. Write one practice piece on each rung, easiest at the bottom: **say hi, ask one back, notice a face, share, lose well, say sorry, hear "no" calmly, "can I play?"** (Put them in your own order. Your easy might be someone else's hard.)
+
+1. **Cross-train first.** Try each rung with someone safe and easy: your family, a pet, a grandparent or older relative, a younger cousin.
+2. **Then the real thing.** With your grown-up nearby, at a club, park or library, try one rung with a new kid.
+3. **Colour in a rung every time you *try* it,** not only when it goes well. A "no" you handled calmly counts double.
+4. At the end of two weeks, look at your ladder with your grown-up. Which rung felt different the fifth time?
+
+You can rehearse with an AI too, if your grown-up knows and agrees. But only a real kid can colour in a rung.
+
+## CoGame 14: The Neighbourhood Map (tests KB-H31; play with a grown-up)
+1. With your grown-up, draw a map of where you live: your home in the middle, and the streets, parks, library, school and shops around it.
+2. Together, hunt for places where kids gather: look at library and community-centre noticeboards and websites, ask at school, ask neighbours your family knows. Mark each one with a star.
+3. Next to each star, write what happens there and when.
+4. Pick **one** star. Fill in your Friend Plan (Hypothesis 31): what, where, when, which grown-up is coming with me or taking me, and how I get there and back.
+5. Go three times. Then put a smiley, a straight face or a frown on the star, and pick the next one if you like.
+
+The map is never for sharing online. It shows where you live. Keep it at home.
+
+![Pip's map: me in the middle, joined both ways to family, neighbours, club friends and trusted grown-ups](../plates/plate47-pips-map-my-people.svg)
+*Plate 47. Pip's map: my people.*
+
+## CoGame 15: Draw Your Own Pip's Map (tests KB-H30, KB-H31)
+A Pip's map is a picture that shows how things connect: circles with words in them, and arrows between them. (Grown-ups at CoCivium call these *relagrams*.)
+
+1. **My people.** Put "me" in a big circle in the middle. Around it, draw circles for the people in your life: family, neighbours, club friends, school friends, trusted grown-ups. Draw arrows both ways: friendship goes in two directions.
+2. **Look for gaps.** Is one circle very full and another empty? Is there only one trusted grown-up? Talk with your family about who else could be on it; three is a good number. Which circle would you like to grow?
+3. **How a friend begins.** On a new page, draw the steps of how you made one real friend, with arrows: "same class" → "lent a pencil" → "laughed at the same thing" → "friend!" Every friendship has its own map.
+4. Show your maps to your grown-up and talk about them. Change them whenever your life changes.
+
+Use first names or just "my cousin", "the coach". Pip's maps stay at home, not online.
+
 ---
 
 **Invent your own.** Every CoGame needs: a hypothesis it tests, a way to play, and a way to find out. Send new ones in through [FEEDBACK.md](../FEEDBACK.md).
 
-Rails: `COGAME_TESTS_HYPOTHESIS`, `COPLAY_NE_COMPETITION`, `VISIT_WITH_GROWNUP_NE_ALONE`, `NO_LOSERS_ONLY_FINDINGS`.
+Rails: `MAP_STAYS_HOME_NE_ONLINE`, `COGAME_TESTS_HYPOTHESIS`, `COPLAY_NE_COMPETITION`, `VISIT_WITH_GROWNUP_NE_ALONE`, `NO_LOSERS_ONLY_FINDINGS`.
