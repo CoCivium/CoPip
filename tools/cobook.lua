@@ -115,10 +115,53 @@ function LineBlock(lb)
 end
 function CodeBlock(cb) return pandoc.Div({cb}, pandoc.Attr("", {"substrate"})) end
 
+
+-- R2 (25 Dec 2026): phone-safe tables and pictures.
+-- (a) Tables become stacked cards: each row is a small boxed block, first cell bold,
+--     other cells on their own lines prefixed by their column header. Phone readers
+--     (e.g. ReadEra) squeeze multi-column tables into unreadable slivers.
+-- (b) Pictures: if a PNG twin exists next to an SVG, use the PNG; some readers show SVGs as empty boxes.
+local function file_exists(p) local f = io.open(p, "r"); if f then f:close(); return true end; return false end
+
+function Image(img)
+  if img.src:match("%.svg$") then
+    local png = img.src:gsub("%.svg$", ".png")
+    local probe = png:gsub("^%.%./", "")
+    if file_exists(png) or file_exists(probe) then img.src = png end
+  end
+  return img
+end
+
+local function table_to_cards(tbl)
+  local st = pandoc.utils.to_simple_table(tbl)
+  local heads = {}
+  for i, h in ipairs(st.headers) do heads[i] = pandoc.utils.stringify(h) end
+  local out = {}
+  if st.caption and #st.caption > 0 then table.insert(out, pandoc.Para(st.caption)) end
+  for _, row in ipairs(st.rows) do
+    local blocks = {}
+    for i, cell in ipairs(row) do
+      local inl = pandoc.utils.blocks_to_inlines(cell)
+      if #inl > 0 then
+        if i == 1 then
+          table.insert(blocks, pandoc.Para({pandoc.Strong(inl)}))
+        else
+          local lead = {}
+          if heads[i] and heads[i] ~= "" then lead = {pandoc.Emph({pandoc.Str(heads[i] .. ":")}), pandoc.Space()} end
+          for _, x in ipairs(inl) do table.insert(lead, x) end
+          table.insert(blocks, pandoc.Para(lead))
+        end
+      end
+    end
+    if #blocks > 0 then table.insert(out, pandoc.Div(blocks, pandoc.Attr("", {"card"}))) end
+  end
+  return out
+end
+
 function Pandoc(doc)
   local m = doc.meta["cobook-synth-lines"]
   synth_paras = (m == true) or (m ~= nil and pandoc.utils.stringify(m) == "true")
-  doc = doc:walk({ Para = function(p) return block(p, true) end, Plain = function(p) return block(p, false) end, LineBlock = LineBlock, CodeBlock = CodeBlock })
+  doc = doc:walk({ Para = function(p) return block(p, true) end, Plain = function(p) return block(p, false) end, LineBlock = LineBlock, CodeBlock = CodeBlock, Image = Image, Table = table_to_cards })
   local has_h1 = false
   for _, b in ipairs(doc.blocks) do if b.t == "Header" and b.level == 1 then has_h1 = true; break end end
   if not has_h1 then
