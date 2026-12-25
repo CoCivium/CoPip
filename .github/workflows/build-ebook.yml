@@ -18,7 +18,7 @@ jobs:
       - name: Assemble and build
         run: |
           python3 tools/build_epub.py . _book.md
-          pandoc -f markdown-implicit_figures _book.md -o "Things-You-Need-To-Know.epub" --toc --toc-depth=2 --split-level=1 --css=tools/epub.css --resource-path=.
+          pandoc -f markdown-implicit_figures _book.md -o "Things-You-Need-To-Know.epub" --toc --toc-depth=2 --split-level=1 --css=tools/epub.css --css=tools/cobook.css --lua-filter=tools/cobook.lua --resource-path=.
           sha256sum Things-You-Need-To-Know.epub | tee Things-You-Need-To-Know.epub.sha256
       - name: Validate with EPUBCheck (W3C)
         run: |
@@ -29,7 +29,7 @@ jobs:
         run: |
           for d in translations/*/; do
             l=$(basename "$d"); [ -f "$d/BOOK.md" ] || continue
-            pandoc -f markdown-implicit_figures "$d/BOOK.md" -o "Things-You-Need-To-Know-$l.epub" --toc --toc-depth=2 --split-level=1 --css=tools/epub.css --resource-path=.
+            pandoc -f markdown-implicit_figures "$d/BOOK.md" -o "Things-You-Need-To-Know-$l.epub" --toc --toc-depth=2 --split-level=1 --css=tools/epub.css --css=tools/cobook.css --lua-filter=tools/cobook.lua --resource-path=.
             java -jar epubcheck-5.1.0/epubcheck.jar "Things-You-Need-To-Know-$l.epub" --json "epubcheck-$l.json" || (python3 -c "import json,sys; d=json.load(open('epubcheck-$l.json')); [print(m['severity'], m['ID'], m['message']) for m in d['messages']]"; exit 1)
             sha256sum "Things-You-Need-To-Know-$l.epub" > "Things-You-Need-To-Know-$l.epub.sha256"
           done
