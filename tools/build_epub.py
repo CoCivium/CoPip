@@ -85,6 +85,8 @@ for f, title in [("B_MEMEABLES_INDEX.md", None),
     parts.append(clean(rd("appendices/" + f)))
 parts.append("# Appendix G. Your pages\n\nThis page is for your own hypotheses. Write them, test them, and pass them on.\n\n"
              + "\n\n".join(f"**Hypothesis {chr(65 + i)}:** ________________________________" for i in range(5)) + "\n")
+# Appendix H: the CoTerms glossary (added with the glossary pass)
+parts.append(clean(rd("appendices/H_COTERMS.md")))
 
 meta = """---
 title: "Things You Need To Know"
