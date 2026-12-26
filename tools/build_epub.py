@@ -38,7 +38,42 @@ def demote(t, levels=1):
     return re.sub(r"(?m)^(#+) ", lambda m: "#" * (len(m.group(1)) + levels) + " ", t)
 
 
-parts = []
+# Edition 1.15 (design rule 24): one page of reading paths right after the contents page,
+# and a "skip if" line at the top of each deep section.
+PATHS = """# Reading paths
+
+You don't have to read this book in order, or all at once. Pick a path.
+
+**15 minutes.** Read *A Letter From Pip*. Then read the four rules on the page *Before We Start*. Then one idea: Hypothesis 18, about worry and burnt toast. Finish with the storylet *Moss and the Hill*. That's the whole book in small: every giant was once your size; use AIs only when your grown-up knows; worry is an alarm you can check; asking for help is brave; and slow and steady leaves a road for others.
+
+**An evening.** The 15-minute path, then Part One (*Me, right now*), Part Five (*Getting ready*), *Friends: The Practice Chapter* and the last two hypotheses. Before bed, play one CoGame with your grown-up: not a screen one.
+
+**All of it.** Front to back, or hop about. The hypotheses, the storylets, the braids, the games and the song. The appendices at the back are mostly for grown-ups, but Appendix E is for you: it lists helplines you can call by yourself.
+
+*For grown-ups: the 15-minute path carries the book's safety floor (the four AI rules, and "tell a trusted grown-up"). Appendix D is written for you.*
+"""
+SKIP = {
+    "# Things You Need To Know": "*Skip if you only have a few minutes. Read one idea from Part One, or jump to a storylet, and come back another day.*",
+    "# Storylets": "*Skip if you'd rather think than read stories. But they're short, and most kids read them twice.*",
+    "# Braided Hypotheses": "*Skip if you haven't read the hypotheses yet. Braids make more sense after them.*",
+    "# CoGames and CoPlay": "*Skip if there's no grown-up around right now. Most games need one, so save them for later.*",
+    "# Pip's Growing Song": "*Skip if you're not in a singing mood. Come back when you are.*",
+    "# Appendix A. How this book was made": "*Skip if you want Pip to stay a mystery. This page says plainly how the book was really made.*",
+    "# Appendix B. Memeables index": "*Skip if you just want the stories. This is a list of every memeable, for finding one again.*",
+    "# Appendix D. For grown-ups": "*Skip if you're a kid. This one is for the grown-ups who read with you.*",
+    "# Appendix H. CoTerms in this book": "*Skip if you already know the special words. This is where to look one up.*",
+    "# Appendix I. CoSpeculations (for grown-ups)": "*Skip if you're a kid. This page is for grown-ups who track the book's guesses.*",
+}
+
+
+def skip_lines(t):
+    for h, line in SKIP.items():
+        assert t.count("\n" + h + "\n") == 1, h
+        t = t.replace("\n" + h + "\n", "\n" + h + "\n\n" + line + "\n", 1)
+    return t
+
+
+parts = [PATHS]
 parts.append("# Foreword\n\n" + clean(rd("FOREWORD.md").split("\n", 1)[1]))
 
 op = rd("LIFE_BY_GRUMPS_OPENING_R0.md")
@@ -68,10 +103,13 @@ fr_title = fr_title.replace("# ", "## ", 1)  # a section of the chapter, like th
 last_two = hyps.index("\n## The last two")
 hyps = hyps[:last_two].rstrip() + "\n\n" + fr_title + "\n\n" + fr_body + "\n\n" + hyps[last_two:].lstrip("\n")
 hyps = re.sub(r"(?m)^\*\*(Hypothesis (?:\d+|∞): .+?)\*\*\s*$", r"### \1", hyps)
+hyps = re.sub(r"(?m)^\*\*(Forkways: .+?)\*\*\s*$", r"### \1", hyps)  # edition 1.15: the Forkways page closes Part Five
 assert hyps.index("## " + fr_title[3:]) < hyps.index("## The last two") < hyps.index("Hypothesis 0:") < hyps.index("Hypothesis ∞:")
-# Edition 1.14: every hypothesis 0 to 38, plus infinity, appears exactly once as a heading
+# Edition 1.15: every hypothesis 0 to 42, plus infinity, appears exactly once as a heading,
+# and Part Five (39 to 42 and Forkways) sits after Part Four and before the friends chapter
 _nums = re.findall(r"(?m)^### Hypothesis (\d+|∞):", hyps)
-assert sorted(_nums, key=lambda n: 99 if n == "∞" else int(n)) == [str(i) for i in range(39)] + ["∞"], _nums
+assert sorted(_nums, key=lambda n: 99 if n == "∞" else int(n)) == [str(i) for i in range(43)] + ["∞"], _nums
+assert hyps.index("## Part Four") < hyps.index("## Part Five") < hyps.index("### Forkways") < hyps.index("## " + fr_title[3:])
 parts.append(clean(hyps))
 
 st = rd("storylets/STORYLETS_R0.md")
@@ -102,16 +140,18 @@ parts.append("# Appendix G. Your pages\n\nThis page is for your own hypotheses. 
 parts.append(clean(rd("appendices/H_COTERMS.md")))
 # Appendix I (edition 1.14): the book's three CoSpeculations cards, for grown-ups (kids' cards only)
 parts.append(clean(rd("appendices/I_COSPECULATIONS.md")))
+# Appendix J (edition 1.15, design rule 23): living sources, with live and archived links
+parts.append(clean(rd("appendices/J_LIVING_SOURCES.md")))
 
 meta = """---
 title: "Things You Need To Know"
 subtitle: "Pip's big ideas for curious kids growing up with AI, IA and Synthkind"
 author: "A. Zoic"
 lang: en-CA
-rights: "Free edition 1.14. See github.com/CoCivium/CoPip for licence."
+rights: "Free edition 1.15. See github.com/CoCivium/CoPip for licence."
 cover-image: cover/cover.jpg
 ---
 
 """
-out.write_text(meta + boxes("\n\n".join(parts)), encoding="utf-8")
+out.write_text(meta + skip_lines(boxes("\n\n".join(parts))), encoding="utf-8")
 print(out, len(out.read_text()), "chars")

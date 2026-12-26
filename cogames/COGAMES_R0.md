@@ -34,11 +34,17 @@ Old people know things. Really old people know *lots* of things, and most of the
 ## CoGame 2: Opinion or Fact? (tests KB-C001)
 Write down three mean or worrying things someone has said about you (or that you say to yourself). For each one, play detective: is it a **fact** anyone could check, or an **opinion**? Most turn out to be opinions. Cross those out with a big satisfying line.
 
+**Find out:** Did any of them turn out to be a fact? If one did, is it something you could change, or something that doesn't really matter? (If someone keeps saying mean things to you, that's bullying: tell a grown-up you trust, as Hypothesis 6 says.)
+
 ## CoGame 3: The Bottom Block (tests KB-H3, KB-C007)
 Pick one thing "everybody knows" (like *kids should go to bed at 8*, or *homework helps you learn*). Ask "how do you know?" five times in a row, each time about the last answer. Did you reach a solid block, or a wobbly one? Talk about it with a grown-up.
 
+**Find out:** Which "everybody knows" had the most solid bottom block? (Rules that keep you safe stay in place while you ask about them.)
+
 ## CoGame 4: The Stolen Hour Challenge (tests KB-C004)
 For one week, find one spare hour, from screen time, not sleep (with a grown-up's OK). Use the hour for one small thing you choose. At the end of the week, show someone what you made.
+
+**Find out:** Did seven small hours add up to more than you expected?
 
 ## CoGame 5: The Weather Report (tests KB-C002)
 Three times a day, give your feelings a weather forecast: sunny, cloudy, stormy, foggy. After a week, look back. Did every storm pass? What song changed the weather fastest?
@@ -46,14 +52,22 @@ Three times a day, give your feelings a weather forecast: sunny, cloudy, stormy,
 ## CoGame 6: Argue With the Machine (tests KB-C008, with FU and a grown-up)
 Pick any memeable from Appendix B. With your grown-up running it, ask an AI (FU, or another one your grown-up approves) to argue *against* it. Then you argue back. Decide together who made the best point. Check at least one thing the machine said, so you're its boss.
 
+**Find out:** Did the machine change your mind about anything? Did you find a mistake in what it said?
+
 ## CoGame 7: The U-Turn Jar (tests KB-C010)
 Every time someone in your house says "I was wrong, I think differently now," they put a token (a button, a bean) in a jar. When the jar is full, the family gets a treat. Grown-ups count too. Especially grown-ups.
+
+**Find out:** Who filled the jar fastest? Did saying "I was wrong" get easier?
 
 ## CoGame 8: Bully Translator (tests KB-H6)
 With a friend, take turns saying a (made-up, not too mean) insult. The other person translates it into what the bully is *really* saying underneath: "I feel small," "I'm scared nobody likes me," "I want to look tough." Practise the kind, slightly sad smile.
 
+**Find out:** Did translating an insult make it sting less? (This game is for made-up insults. Real ones that keep coming get told to a grown-up.)
+
 ## CoGame 9: The Coscendence Relay (tests KB-H4)
 In a group, each person learns one small thing (a knot, a card trick, three words in another language) and teaches it to the next person. The team wins when everyone can do everything. Nobody wins alone.
+
+**Find out:** Was it harder to learn, or to teach? What got lost along the way, and how did you fix it?
 
 ## CoGame 10: Through the Gates (tests KB-H8; play with a grown-up)
 Think of one big change you'd love to make to your home, school or town. Then walk it through the gates:
@@ -137,6 +151,28 @@ You need a pretend phone: a toy, a block, or a banana. **Never the real one, and
 3. Your learner asks you one question. Can you answer it?
 4. Write down the part you couldn't explain. That's your next thing to learn. Look it up and teach it again the day after.
 5. After a week, see how much you can still teach without notes. Little and often, remember.
+
+---
+
+## CoGame 19: Fork It (tests the Forkways page; play with a friend and a grown-up nearby)
+1. Pick a game everybody knows: tag, hide and seek, noughts and crosses, a card game.
+2. Write its rules on a card, as clearly as you can. That's the *path*.
+3. Now make a *fork*: change one rule. ("In this tag, you're safe when you're hopping.") Give your fork a name.
+4. Play the old way, then your fork. Which was more fun? Which was fairer?
+5. Write your fork's rules on a new card, with one line saying where it came from and what you changed. Give the card to a friend and ask them to fork it again.
+
+**Find out:** After three forks, is the game still the same game? Which change made the biggest difference?
+
+## CoGame 20: Who's Listening? (tests Hypothesis 40; play with a grown-up)
+1. With your grown-up, walk round your home and make a list of everything that can see, hear or know where it is: phones, tablets, game consoles, speakers, smart TVs, toys, doorbells, watches.
+2. For each one, ask together: *what can it see or hear? When? Who gets to know?*
+3. Pick one app or gadget you use. Open its settings together. Can it use the camera, the microphone, your location, your photos? Does it need to?
+4. Switch off anything you both agree it doesn't need.
+5. Make a little sign for the fridge: *Looked after, yes. Looked at, not so much.*
+
+**Find out:** Which thing surprised you most? Which one did your grown-up not know about?
+
+The list stays at home, not online.
 
 ---
 

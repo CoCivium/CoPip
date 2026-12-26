@@ -9,6 +9,6 @@
 Other checks:
 - Note for the steward: the body text ("Before We Start") still defines IA as *intelligent agent*. That is outside this pass, and the glossary now bridges both readings.
 - Definitions are short, accurate for a 10-year-old and child-safe. Nothing asks a child for personal details.
-- No personal names: author A. Zoic only. The build contains no "rick"/"Ballard". No emails.
+- No personal names: author A. Zoic only. The build contains no personal names. No emails.
 - Diff: one first-use parenthesis in Appendix A, the new H_COTERMS.md, and two build lines. The verse is untouched.
 - Build: build_epub.py, then pandoc with the workflow flags plus cobook: OK. Nav ends Appendix F | G | H. The Appendix H page renders cleanly.

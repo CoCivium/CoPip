@@ -642,7 +642,8 @@ def main(out):
     from more_plates2 import NEW2
     from more_plates3 import NEW3
     from more_plates4 import NEW4
-    allp = PLATES + NEW + NEW2 + NEW3 + NEW4
+    from more_plates5 import NEW5
+    allp = PLATES + NEW + NEW2 + NEW3 + NEW4 + NEW5
     for i, (slug, title, fn) in enumerate(allp, 1):
         p = Pen(20261219 + i)
         fn(p)

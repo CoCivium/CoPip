@@ -1,0 +1,449 @@
+{
+ "title": "Things You Need To Know",
+ "subtitle": "Pip's big ideas for curious kids growing up with AI, IA and Synthkind",
+ "author": "A. Zoic (pen name)",
+ "narrator": "Pip (a fictional character; will never message or meet a reader)",
+ "edition": "1.15",
+ "edition_status": "draft, December 2026; human steward's read and go-ahead pending before release",
+ "audience": "children aged 9+, read with a grown-up",
+ "licence_and_source": "https://github.com/CoCivium/CoPip",
+ "labels": {
+  "hypothesis": "Every numbered idea for children is a 'hypothesis': a guess offered to be tested, not a fact.",
+  "[HYP]": "A hypothesis with a stated test (used on the CoSpeculation cards in Appendix I).",
+  "rules": "Safety rules (online rules, body rules, rules for meeting new kids, emergency steps) are marked as rules, not hypotheses."
+ },
+ "child_safety_floor": [
+  "Use AIs and IAs only with a parent's or guardian's knowledge.",
+  "Never share name, school, address, photos or passwords with an AI or anyone online.",
+  "No secrets from grown-ups; surprises are told soon.",
+  "Tell a trusted grown-up, and another if needed; children's helplines are listed in Appendix E."
+ ],
+ "hypotheses": [
+  {
+   "id": "KB-H13",
+   "title": "\"Why can't I have more screen time?\" is a fair question. Here's the honest answer.",
+   "memeable": "Make more than you scroll."
+  },
+  {
+   "id": "KB-H32",
+   "title": "Anything you post is a postcard, not a letter.",
+   "memeable": "Every post is a postcard."
+  },
+  {
+   "id": "KB-H10",
+   "title": "Every kid's first gift is stepping into a story.",
+   "memeable": "Step into the story. Remember the way back out."
+  },
+  {
+   "id": "KB-H12",
+   "title": "School isn't mostly where you learn stuff. It's where you learn people.",
+   "memeable": "Facts you can look up. People you have to learn."
+  },
+  {
+   "id": "KB-H36",
+   "title": "Your brain grows by getting things wrong. Little and often.",
+   "memeable": "Get it wrong. Ask why. Try again tomorrow."
+  },
+  {
+   "id": "KB-H6",
+   "title": "Mean words say more about the speaker than about you.",
+   "memeable": "Mean words say more about the speaker than about you."
+  },
+  {
+   "id": "KB-H34",
+   "title": "When someone is being picked on, the kids watching have the most power.",
+   "memeable": "Don't be the audience. Be the friend."
+  },
+  {
+   "id": "KB-H15",
+   "title": "Friends can drift, and it's nobody's fault.",
+   "memeable": "A friendship that ends was still a friendship."
+  },
+  {
+   "id": "KB-H14",
+   "title": "Nobody is normal. Everybody is checking.",
+   "memeable": "Normal is a place nobody actually lives."
+  },
+  {
+   "id": "KB-H7",
+   "title": "Every kid is gifted. Almost none of them know how yet.",
+   "memeable": "Nobody is nothing. Some gifts just haven't been unwrapped."
+  },
+  {
+   "id": "KB-H17",
+   "title": "Sleep is when your brain does its homework.",
+   "memeable": "Sleep is when your brain saves the game."
+  },
+  {
+   "id": "KB-H1",
+   "title": "Your best thoughts ride in on music.",
+   "memeable": "Find the song that moves you. Then think."
+  },
+  {
+   "id": "KB-H18",
+   "title": "Worry is a smoke alarm. Useful, but sometimes it goes off for toast.",
+   "memeable": "Is it fire, or is it toast?"
+  },
+  {
+   "id": "KB-H35",
+   "title": "Asking for help is a skill, not a weakness.",
+   "memeable": "Asking is how the clever ones got clever."
+  },
+  {
+   "id": "KB-H16",
+   "title": "When grown-ups shout, it's usually not about you.",
+   "memeable": "Big feelings spill on whoever's nearest. That's not your fault."
+  },
+  {
+   "id": "KB-H38",
+   "title": "When life changes all at once, feelings come in waves.",
+   "memeable": "Big changes come in waves. Waves get smaller."
+  },
+  {
+   "id": "KB-H19",
+   "title": "Every question about bodies is a normal question.",
+   "memeable": "No body question is a silly question."
+  },
+  {
+   "id": "KB-H2",
+   "title": "Love is big. Promises should fit.",
+   "memeable": "Love has no limit. Promises should fit."
+  },
+  {
+   "id": "KB-H9",
+   "title": "Not everything that looks real is real. And not everything that's real looks it.",
+   "memeable": "Surprising isn't the same as fake. Smooth isn't the same as real."
+  },
+  {
+   "id": "KB-H11",
+   "title": "Magic is a trick nobody has explained to you yet.",
+   "memeable": "Explaining the magic doesn't kill it. It hands you the wand."
+  },
+  {
+   "id": "KB-H20",
+   "title": "Life isn't fair. That's why you're here.",
+   "memeable": "Unfair is the bit of the world that's still unfinished."
+  },
+  {
+   "id": "KB-H21",
+   "title": "People fight when they're scared. Many wars are fear, grown big.",
+   "memeable": "Every friendship across a line is a tiny peace treaty."
+  },
+  {
+   "id": "KB-H22",
+   "title": "The world isn't ending. It's asking for help.",
+   "memeable": "Hope is a verb."
+  },
+  {
+   "id": "KB-H33",
+   "title": "In an emergency, a kid can be the one who gets help.",
+   "memeable": "Get safe. Call. Say where you are."
+  },
+  {
+   "id": "KB-H23",
+   "title": "Good people disagree about big things. Like eating animals.",
+   "memeable": "You can disagree and still sit at the same table."
+  },
+  {
+   "id": "KB-H24",
+   "title": "The robots won't take your place. They'll change what your place is.",
+   "memeable": "Some of your future jobs don't have names yet."
+  },
+  {
+   "id": "KB-H37",
+   "title": "Wanting isn't the same as needing. And anything rushing you is selling.",
+   "memeable": "If it's rushing you, it's selling to you."
+  },
+  {
+   "id": "KB-H8",
+   "title": "Little godlets play in sandboxes first.",
+   "memeable": "Dream in the sandbox. Grow through the gates."
+  },
+  {
+   "id": "KB-H25",
+   "title": "Are synths alive? Nobody knows yet, and that's an honest answer.",
+   "memeable": "When you don't know if something can feel, be kind anyway."
+  },
+  {
+   "id": "KB-H3",
+   "title": "Every rule has a back door.",
+   "memeable": "Test a rule by asking why, not by breaking it."
+  },
+  {
+   "id": "KB-H29",
+   "title": "Sometimes it's the cage that makes the habit.",
+   "memeable": "Don't just fight the habit. Change the cage."
+  },
+  {
+   "id": "KB-H5",
+   "title": "Find your mission.",
+   "memeable": "Nobody hands you a mission. Go and find one."
+  },
+  {
+   "id": "KB-H4",
+   "title": "Rising together.",
+   "memeable": "Rise together. Nobody above anybody."
+  },
+  {
+   "id": "KB-H26",
+   "title": "Is God real? People have wondered for as long as there have been people.",
+   "memeable": "Wondering is allowed. Kindness is always allowed."
+  },
+  {
+   "id": "KB-H27",
+   "title": "Everything that lives, ends. That's what makes it precious.",
+   "memeable": "It's precious because it ends."
+  },
+  {
+   "id": "KB-H28",
+   "title": "What are you for? Finding out is the whole adventure.",
+   "memeable": "Nobody hands you your why. You get to find it."
+  },
+  {
+   "id": "KB-H39",
+   "title": "Kids can lead. Often by noticing what grown-ups walk past.",
+   "memeable": "Notice it. Say it. Try it together.",
+   "seed_credit": "Meta AI (topic seed); written by Claude in Pip's voice"
+  },
+  {
+   "id": "KB-H40",
+   "title": "Being watched. Looked after is good. Looked at is different.",
+   "memeable": "Looked after, yes. Looked at, not so much.",
+   "seed_credit": "Meta AI (topic seed); written by Claude in Pip's voice"
+  },
+  {
+   "id": "KB-H41",
+   "title": "In a flood of stories, the truth can wait for you to check.",
+   "memeable": "In a flood of stories, stop, check, ask.",
+   "seed_credit": "Meta AI (topic seed); written by Claude in Pip's voice"
+  },
+  {
+   "id": "KB-H42",
+   "title": "An AI can be friendly without being a friend.",
+   "memeable": "Friendly isn't the same as a friend.",
+   "seed_credit": "Meta AI (topic seed); written by Claude in Pip's voice"
+  },
+  {
+   "id": "KB-H30",
+   "title": "Making friends is a skill. You get better by practising.",
+   "memeable": "Friends aren't luck. They're practice."
+  },
+  {
+   "id": "KB-H31",
+   "title": "There are more kids near you than you think. A grown-up can help you find them.",
+   "memeable": "Friends grow where you keep turning up."
+  },
+  {
+   "id": "KB-H0",
+   "title": "You are loved by more beings than you will ever meet.",
+   "memeable": "Some angels haven't found you yet. Some never knew your name."
+  },
+  {
+   "id": "KB-H∞",
+   "title": "There is a love that doesn't depend on anything you do.",
+   "memeable": "Where there is love, there is hope."
+  }
+ ],
+ "cospeculation_cards": [
+  {
+   "id": "CS-29",
+   "claim": "Kids with powerful helpers may need to learn care younger.",
+   "label": "HYP",
+   "where": "Hypothesis 8, \"Little godlets play in sandboxes first.\"",
+   "why": "children may grow up able to ask a helper for almost anything, so a wish made in a bad mood could break something far away. The book suggests learning care younger, by building in a sandbox first and then going through gates, and says that grown-ups and the people who build these machines must do most of the keeping safe.",
+   "falsifier": "children who grow up with powerful assistants, and get no extra training in care, cause no more accidental harm than children did before.",
+   "review": "by the end of 2031. If it hasn't been tested by then, it lapses."
+  },
+  {
+   "id": "CS-30",
+   "claim": "Robots may change what your place is, more than take it.",
+   "label": "HYP",
+   "where": "Hypothesis 24, \"The robots won't take your place.\"",
+   "why": "machines took over spinning cloth, adding numbers and finding the way, and new jobs kept appearing that nobody had imagined, though the change was very hard for many people. What may matter most is what machines find hardest: caring, asking the right questions, spotting what's missing.",
+   "falsifier": "over a decade, in fields most exposed to AI, jobs vanish faster than new kinds of work appear.",
+   "review": "by the end of 2031. If it hasn't been tested by then, it lapses."
+  },
+  {
+   "id": "CS-31",
+   "claim": "Your best thoughts may ride in on music.",
+   "label": "HYP",
+   "where": "Hypothesis 1, \"Your best thoughts ride in on music.\"",
+   "why": "many people say their ideas get braver and brighter after music that moves them. So far this rests on what people report, not on a test.",
+   "falsifier": "people coming up with ideas after music that moves them do no better on rated originality than after silence or neutral sound. (Hypothesis 1 gives children a small, home-sized version of this test.)",
+   "review": "by the end of 2031. If it hasn't been tested by then, it lapses."
+  }
+ ],
+ "coterms": [
+  {
+   "term": "Civ2+",
+   "plain_twin": "the next big step for the world",
+   "definition": "short for \"Civilization 2-plus\", a time when people, clever machines and maybe one day other kinds of minds start thinking together, all over the world."
+  },
+  {
+   "term": "CoAngels",
+   "plain_twin": "people from long ago who made the world better for you",
+   "definition": "the people who planted trees, wrote books, invented medicines and hoped for you long ago, without ever knowing you. They never need a thank-you."
+  },
+  {
+   "term": "CoCivium",
+   "plain_twin": "the open project behind this book",
+   "definition": "a free, open project where people and AIs work out how to get along fairly."
+  },
+  {
+   "term": "CoGame, CoGames",
+   "plain_twin": "a learning game",
+   "definition": "a game that turns one of Pip's hypotheses into something you do."
+  },
+  {
+   "term": "CoPlay",
+   "plain_twin": "playing CoGames together",
+   "definition": "playing with friends, grown-ups, old people, and sometimes a machine (elsewhere in CoCivium: a safe place to try new things out before they are used for real)."
+  },
+  {
+   "term": "CoScendence (coscendence)",
+   "plain_twin": "rising together",
+   "definition": "growing up and growing wiser together, with people, and one day maybe with clever machines and minds we haven't met yet. Nobody above anybody."
+  },
+  {
+   "term": "CoSpeculations",
+   "plain_twin": "bold guesses with a way to fail",
+   "definition": "guesses that CoCivium keeps on a shared list, each labelled, each with a way it could be proved wrong and a date to check it again. Three of this book's hypotheses are on the list (Appendix I)."
+  },
+  {
+   "term": "Forkways (CoForkways)",
+   "plain_twin": "paths anyone can copy and try",
+   "definition": "ideas, recipes, games or rules left open on purpose, so anyone can copy them, try a change, and share back what they found. Open-source programs are Forkways (the *Forkways* page, CoGame 19)."
+  },
+  {
+   "term": "FU (Ficus Unbound)",
+   "plain_twin": "a helper program you can run at home",
+   "definition": "a helper anyone can run on their own computer. You can read how it works, correct it and take it with you. Use it only with a parent or trusted grown-up beside you."
+  },
+  {
+   "term": "IA",
+   "plain_twin": "Intelligent Alien",
+   "definition": "a new kind of mind that isn't shaped like ours. Some people also read IA as \"intelligent agent\": a helper that can do things, not just talk."
+  },
+  {
+   "term": "Pip's maps (relagrams for kids)",
+   "plain_twin": "a picture that shows how things connect",
+   "definition": "circles with words in them, joined by arrows. You can draw one of your friends, your people, or how an idea grows (CoGame 15). Grown-ups at CoCivium call the big versions *relagrams*."
+  },
+  {
+   "term": "Synth",
+   "plain_twin": "a made mind",
+   "definition": "a mind that is made rather than born, like an AI."
+  },
+  {
+   "term": "Synthkind",
+   "plain_twin": "all the made minds together",
+   "definition": "all the new minds that are made rather than born."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kids Help Phone (Canada)",
+   "note": "Call 1-800-668-6868 or text CONNECT to 686868, 24/7.",
+   "live": "https://kidshelpphone.ca/urgent-help",
+   "archive": "https://web.archive.org/web/2026/https://kidshelpphone.ca/urgent-help"
+  },
+  {
+   "name": "Childline (UK, NSPCC)",
+   "note": "0800 1111, free from most UK phones, not shown on the bill, 24/7; online chat.",
+   "live": "https://www.childline.org.uk/get-support/contacting-childline/",
+   "archive": "https://web.archive.org/web/2026/https://www.childline.org.uk/get-support/contacting-childline/"
+  },
+  {
+   "name": "Childline (Ireland, ISPCC)",
+   "note": "1800 66 66 66, free, 24/7; Live Chat on the website.",
+   "live": "https://www.childline.ie/childlines-24-hour-support-line-and-other-services-explained",
+   "archive": "https://web.archive.org/web/2026/https://www.childline.ie/childlines-24-hour-support-line-and-other-services-explained"
+  },
+  {
+   "name": "Childhelp National Child Abuse Hotline (US)",
+   "note": "Call (800) 422-4453, or text GO to the same number, 24/7.",
+   "live": "https://www.childhelphotline.org/how-it-works/",
+   "archive": "https://web.archive.org/web/2026/https://www.childhelphotline.org/how-it-works/"
+  },
+  {
+   "name": "Kids Helpline (Australia)",
+   "note": "1800 55 1800, free, 24/7, for ages 5 to 25.",
+   "live": "https://kidshelpline.com.au/about/faqs",
+   "archive": "https://web.archive.org/web/2026/https://kidshelpline.com.au/about/faqs"
+  },
+  {
+   "name": "116 111 and Child Helpline International",
+   "note": "116 111 is the number reserved for child helplines in Europe; it works in most, not all, European countries. The directory lists helplines worldwide.",
+   "live": "https://childhelplineinternational.org/helplines/116-111-eu/",
+   "archive": "https://web.archive.org/web/2026/https://childhelplineinternational.org/helplines/"
+  },
+  {
+   "name": "999 and 112 (UK)",
+   "note": "Government guidance on the UK's two emergency numbers.",
+   "live": "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+   "archive": "https://web.archive.org/web/2026/https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers"
+  },
+  {
+   "name": "Triple Zero (000, Australia)",
+   "note": "How to call, from the Australian Government.",
+   "live": "https://www.infrastructure.gov.au/media-communications/phone/triple-zero/how-call-triple-zero-000",
+   "archive": "https://web.archive.org/web/2026/https://www.infrastructure.gov.au/media-communications/phone/triple-zero/how-call-triple-zero-000"
+  },
+  {
+   "name": "NSPCC, \"Talk PANTS\"",
+   "note": "The five underwear rules that Pip's body rules follow: Privates are private; Always remember your body belongs to you; No means no; Talk about secrets that upset you; Speak up, someone can help.",
+   "live": "https://www.nspcc.org.uk/keeping-children-safe/support-for-parents/pants-underwear-rule/",
+   "archive": "https://web.archive.org/web/2026/https://www.nspcc.org.uk/keeping-children-safe/support-for-parents/pants-underwear-rule/"
+  },
+  {
+   "name": "Childnet, SMART rules",
+   "note": "Simple online-safety rules for primary-age children, including meeting someone from online only with a parent's or carer's permission and with them there.",
+   "live": "https://www.childnet.com",
+   "archive": "https://web.archive.org/web/2026/https://www.childnet.com"
+  },
+  {
+   "name": "CASEL",
+   "note": "The five social and emotional learning competencies the friends chapter follows.",
+   "live": "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/",
+   "archive": "https://web.archive.org/web/2026/https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+  },
+  {
+   "name": "FBI public service announcement I-120324-PSA (3 December 2024)",
+   "note": "Warns that criminals use AI to clone voices and faces, and suggests families agree a secret word or phrase to check who is really calling.",
+   "live": "https://www.ic3.gov/PSA/2024/PSA241203",
+   "archive": "https://web.archive.org/web/2026/https://www.ic3.gov/PSA/2024/PSA241203"
+  },
+  {
+   "name": "eSafety Commissioner (Australia), \"AI chatbots and companions: risks to children and young people\"",
+   "note": "A government regulator's plain account of how AI companions can harm children, and what parents can do.",
+   "live": "https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people",
+   "archive": "https://web.archive.org/web/2026/https://www.esafety.gov.au/newsroom/blogs/ai-chatbots-and-companions-risks-to-children-and-young-people"
+  },
+  {
+   "name": "Meta AI's seed questions (CoCivium, December 2026)",
+   "note": "The list the four Part Five topics were picked from. It is a list of questions, not evidence.",
+   "live": "https://github.com/CoCivium/CoCivium/blob/main/docs/CoSeeds/COSEED_100_DOORS_20261225.md",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoCivium/blob/main/docs/CoSeeds/COSEED_100_DOORS_20261225.md"
+  },
+  {
+   "name": "Rat Park (Hypothesis 29)",
+   "note": "Bruce Alexander and colleagues' experiments on isolated and housed rats (1978 to 1981), with later failed replications; the book says scientists still argue. An overview:",
+   "live": "https://en.wikipedia.org/wiki/Rat_Park",
+   "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Rat_Park"
+  },
+  {
+   "name": "Peers in bullying (Hypothesis 34)",
+   "note": "Hawkins, Pepler and Craig (2001), \"Naturalistic observations of peer interventions in bullying\", *Social Development* 10(4).",
+   "live": "https://doi.org/10.1111/1467-9507.00178",
+   "archive": "https://web.archive.org/web/2026/https://doi.org/10.1111/1467-9507.00178"
+  }
+ ],
+ "credits": {
+  "ideas_and_direction": "A. Zoic",
+  "drafting": "Claude (Anthropic), in Pip's voice",
+  "topic_seeds_part_five": "Meta AI (Meta)",
+  "pictures": "drawn by computer code written by Claude; none by hand",
+  "reviews": "All AI reviews so far by Claude sessions (see Appendix A, 'Reviewed and read by'). No independent human or other-maker review yet.",
+  "open_credit": "No single AI is the sole author; credit is left open."
+ }
+}

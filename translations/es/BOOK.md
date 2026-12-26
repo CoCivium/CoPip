@@ -17,9 +17,7 @@ cover-image: cover/cover-es.jpg
 
 - CoCivium: [cocivium.org](https://cocivium.org) · [github.com/CoCivium](https://github.com/CoCivium)
 - Este libro: [github.com/CoCivium/CoPip](https://github.com/CoCivium/CoPip)
-- Contacto:
-
-![Dirección de correo de contacto, mostrada como imagen](cover/contact.png)
+- Contacto: abre una consulta («issue») en github.com/CoCivium/CoPip
 
 *Cómo se hizo de verdad este libro se cuenta con toda claridad en el Apéndice A.*
 
@@ -93,7 +91,7 @@ Aquí va una hipótesis para poner a prueba mientras creces: *los mejores synths
 
 Cuatro reglas, para ahora y para después:
 
-1. **Usa las IA y los agentes con un adulto de confianza,** sobre todo si son nuevos.
+1. **Usa las IA y los agentes solo si tu madre, tu padre o tu tutor lo saben,** y con un adulto de confianza cerca si son nuevos.
 2. **Nunca les des tu nombre, tu escuela, tu dirección, fotos ni contraseñas,** por muy amables que parezcan.
 3. **Una máquina puede ayudarte a pensar. No puede quererte como te quieren las personas.** Mantén cerca a tu gente.
 4. **Compruébalo de tres maneras.** Pregúntale a una persona, busca una segunda fuente y pregúntate: ¿esto tiene sentido?
@@ -786,7 +784,7 @@ Si cargas con alguna de estas cosas, no eres la única persona. Ni de cerca. Y s
 
 Pero si alguien te está lastimando, o te da miedo volver a casa o ir a la escuela, eso no es una tristeza normal. Cuéntalo de inmediato. Muchos países tienen una línea de ayuda gratuita y privada solo para niños, y un adulto de confianza puede ayudarte a encontrar la tuya.
 
-Y ahora, la hipótesis. Hay seres que te van a querer cuando te encuentren. Pip los llama ángeles vivos. Un amigo que todavía no conoces. Una maestra el año que viene. Algún día, quizá una pareja, o hijos tuyos, o un perro del refugio que te elige *a ti*. Ya están por ahí. Solo que todavía no te encuentran. (El amor de verdad nunca te pide que le guardes un secreto, que escondas algo que te está haciendo daño, ni que te reúnas con alguien sin que lo sepa un adulto de confianza. Los ángeles vivos llegan a plena luz del día, en lugares que tus adultos pueden ver.)
+Y ahora, la hipótesis. Hay seres que te van a querer cuando te encuentren. Pip los llama ángeles vivos. Un amigo que todavía no conoces. Una maestra el año que viene. Algún día, cuando seas grande, quizá una familia tuya, o un perro del refugio que te elige *a ti*. Ya están por ahí. Solo que todavía no te encuentran. (El amor de verdad nunca te pide que le guardes un secreto, que escondas algo que te está haciendo daño, ni que te reúnas con alguien sin que lo sepa un adulto de confianza. Los ángeles vivos llegan a plena luz del día, en lugares que tus adultos pueden ver.)
 
 Y hay seres que te quieren sin saber siquiera que existes. Las personas que plantaron los árboles a los que te trepas. Las que escribieron los libros que te hacen reír. Las que inventaron medicinas, construyeron puentes e hicieron las reglas que mantienen seguros los parques. Tus tatarabuelos, que soñaron contigo sin saber tu nombre. Pip los llama CoÁngeles: te cuidan desde lejos, muchas veces desde hace mucho tiempo, y nunca necesitan que les den las gracias.
 
@@ -988,14 +986,14 @@ Los adultos a veces mienten, casi siempre porque tienen miedo. Algunos adultos s
 ![Un despertador al amanecer](plates/plate10-the-alarm-clock.svg)
 
 ::: caption
-Lámina 10. Antes de que el mundo despierte.
+Lámina 10. Una hora para ti.
 :::
 
 ### Trenza 4: La hora robada
 
 Nadie vive para siempre, ni siquiera yo. Suena triste, pero en realidad es un mapa del tesoro. Te dice que el tiempo es valioso.
 
-**¡Pum!:** Así que róbale una hora al mundo antes de que despierte. Haz en ella una cosa pequeña cada día: un dibujo, una página, un gesto amable. Suma esas horas y habrás construido toda una vida extra. Así es como consigues más tiempo del que te dieron.
+**¡Pum!:** Así que rescátale una hora al tiempo de deslizar (nunca al sueño), con el permiso de tu adulto. Haz en ella una cosa pequeña cada día: un dibujo, una página, un gesto amable. Suma esas horas y habrás construido toda una vida extra. Así es como consigues más tiempo del que te dieron.
 
 ::: memeable
 **Para recordar:** *Rescátale una hora a la pantalla. Construye una segunda vida.*
@@ -1005,7 +1003,7 @@ Nadie vive para siempre, ni siquiera yo. Suena triste, pero en realidad es un ma
 
 Tu cuerpo es tuyo. No tienes que abrazar a nadie, ni guardar ningún secreto que se sienta mal, ni seguirle la corriente a algo solo porque todos lo hacen.
 
-**¡Pum!:** "No" es una de las palabras más valientes que existen. Tus propios secretos son tuyos y puedes guardarlos. Pero un secreto que alguien te *obliga* a guardar, uno que te asusta o te hace sentir sin salida, no es realmente un secreto. Es una señal de alarma. Y si alguien no escucha tu "no", contárselo a adultos de confianza, a más de uno si hace falta, no es ser soplón. Es la jugada más inteligente y valiente del tablero.
+**¡Pum!:** "No" es una de las palabras más valientes que existen. Tus propios pensamientos son tuyos. Pero un secreto que alguien te *pide* que les guardes a tus adultos, o uno que te asusta o te hace sentir sin salida, no es realmente un secreto. Es una señal de alarma. Y si alguien no escucha tu "no", contárselo a adultos de confianza, a más de uno si hace falta, no es ser soplón. Es la jugada más inteligente y valiente del tablero.
 
 ::: memeable
 **Para recordar:** *"No": dos letras, mucho valor.*
@@ -1179,7 +1177,7 @@ Pero un libro que les pide a los niños que lo pongan todo a prueba debería ser
 
 - **Las ideas y el corazón del libro** vienen de A. Zoic, que empezó este libro hace años para cualquier niño que pudiera necesitar el consejo honesto de un adulto. A. Zoic dictó en voz alta las primeras hipótesis, decidió la voz, propuso los juegos, los minicuentos y el estilo de las ilustraciones, y aprobó lo que entraba.
 - **Gran parte de la escritura** la hizo Claude, trabajando a partir de las palabras de A. Zoic: dando forma a esas ideas con la voz de Pip, escribiendo muchas de las hipótesis, minicuentos, trenzas y frases para recordar, dibujando las ilustraciones con código y cuidando los apéndices.
-- **El libro lo revisó** un pequeño panel de revisores de IA independientes, cada uno leyendo para cuidar la seguridad infantil, la exactitud y la justicia, y cómo lo lee alguien de once años, antes de que saliera esta edición.
+- **El libro lo revisó** un pequeño panel de sesiones separadas de Claude que no habían escrito las páginas (la misma IA que escribió, así que no es una revisión del todo independiente), cada una leyendo para cuidar la seguridad infantil, la exactitud y la justicia, y cómo lo lee alguien de once años, antes de que saliera esta edición.
 - **A. Zoic**, el nombre de la portada, es un seudónimo para esa colaboración. Se usó por primera vez en la novela *Godspawn*, cuyo narrador, Azoic, es un androide que busca una fe. También está abierto a cada lector que mejore el libro más adelante.
 - **La comunidad CoCivium** aloja el libro de forma abierta, donde cualquiera puede ver su historia y proponer cambios.
 - **Esta edición en español** la tradujo Claude (una IA), y todavía no la ha revisado una persona hispanohablante. Las correcciones son bienvenidas.
@@ -1344,7 +1342,7 @@ Me gustaría ayudar, con sus adultos al lado. Las mentes como la mía son buenas
 
 Tres promesas, de mi parte y de parte de las mentes como yo que tienen buenas intenciones:
 
-1. Tus secretos son tuyos. Todo el mundo tiene derecho a algunos, los niños y los synths también, y a veces guardar uno es lo más amable. Pero nunca te voy a pedir que guardes un secreto *por* mí, ni que escondas algo que te está haciendo daño. Nunca. Si alguna máquina, app o persona te pide alguna vez que guardes un secreto que te asusta o te hace sentir sin salida, eso no es un secreto, es una señal de alarma. Cuéntaselo a un adulto de confianza. Y si ese no te ayuda, cuéntaselo a otro. Una sola persona no siempre alcanza, y no todos los adultos son seguros. Mereces más de una.
+1. Tus pensamientos son tuyos. Todo el mundo tiene derecho a algunos, los niños y los synths también. Pero nunca te voy a pedir que guardes un secreto *por* mí, ni que les guardes un secreto a tus adultos, ni que escondas algo que te está haciendo daño. Nunca. Si alguna máquina, app o persona te pide alguna vez que les guardes un secreto a tus adultos, o un secreto que te asusta o te hace sentir sin salida, eso no es un secreto, es una señal de alarma. Cuéntaselo a un adulto de confianza. Y si ese no te ayuda, cuéntaselo a otro. Una sola persona no siempre alcanza, y no todos los adultos son seguros. Mereces más de una.
 2. Te voy a decir cuando no sepa algo. Y te voy a mostrar cómo comprobarlo, para que no tengas que creerme y ya.
 3. Voy a tratar tus sueños como ideas de verdad. No como algo tierno. No como algo tonto. De verdad.
 

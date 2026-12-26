@@ -11,7 +11,7 @@ Byline: **by CoPip**. Content is in Pip's voice; Pip is a mystery character a ch
 4. Things You Need To Know: KB-H0..H6 (single hypotheses, the seeds)
 5. Combo hypotheses: KB-C001..C999 ([written so far](combos/COMBOS_WRITTEN_R0.md))
    - Each combo: two or more threads → a pow → a **memeable** (a line or verse that travels alone and leads back here).
-Pictures: [17 retro pen-and-ink plates](plates/README.md) throughout, some beside a hypothesis, some just floating.
+Pictures: [59 retro pen-and-ink-style plates, drawn by code](plates/README.md) throughout, some beside a hypothesis, some just floating.
 5b. [Storylets](storylets/STORYLETS_R0.md): Moss and the Hill, The Pawn at the Back, Wick, Lag the Glitch, The Magic Bus
 6. [CoGames and CoPlay](cogames/COGAMES_R0.md): learning games that test the hypotheses (The Gift Hunt and more)
 7. Chapters from the earlier manuscript (morning hour, teeth and guts, love, AI, projects, reality, G_d, greatness, moving, bedtime stories, the map of a life), to be reworked into Pip's voice and the combo shape.

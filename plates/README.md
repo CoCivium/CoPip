@@ -74,3 +74,8 @@ Want more pictures, nearly every page? Add a plate function, keep the style rule
 | 52 | ![A glass jar with a few coins in it and a paper note tied on, beside a calendar page](plate52-the-wait-a-day-jar.svg) | A glass jar with a few coins in it and a paper note tied on, beside a calendar page |
 | 53 | ![A path worn through long grass, clearer near the front](plate53-the-path-in-the-grass.svg) | A path worn through long grass, clearer near the front |
 | 54 | ![A child at a desk with one hand raised high](plate54-the-raised-hand.svg) | A child at a desk with one hand raised high |
+| 55 | ![A child holding up a drawing of a tree while their two grown-ups look on](plate55-the-drawing-held-up.svg) | A child holding up a drawing of a tree while their two grown-ups look on |
+| 56 | ![A laptop with a small paper note stuck over its camera, a curtain drawn beside it](plate56-the-covered-camera.svg) | A laptop with a small paper note stuck over its camera, a curtain drawn beside it |
+| 57 | ![A child under an umbrella while a flood of little papers rains down all around](plate57-the-umbrella.svg) | A child under an umbrella while a flood of little papers rains down all around |
+| 58 | ![Two children playing catch, a tablet lying quiet on a bench between them](plate58-catch-and-the-tablet.svg) | Two children playing catch, a tablet lying quiet on a bench between them |
+| 59 | ![A path that splits in two at a small signpost, with footprints going both ways](plate59-the-forked-path.svg) | A path that splits in two at a small signpost, with footprints going both ways |

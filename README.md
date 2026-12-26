@@ -19,7 +19,7 @@ First free edition, 2026. (Earlier working titles: *Life By Grumps*, *Life, by P
 - [CoGames and CoPlay: learning games, starting with The Gift Hunt](cogames/COGAMES_R0.md)
 - [Storylets: tiny stories, big eyes, big challenges](storylets/STORYLETS_R0.md)
 - [Questions kids actually ask: what's covered, what's next](QUESTIONS_KIDS_ASK.md)
-- [Plates: retro pen-and-ink pictures](plates/README.md)
+- [Plates: retro pen-and-ink-style pictures, drawn by code](plates/README.md)
 - [CoAll relationals (JSON)](KIDBOOK_COALL_RELATIONALS_R0.json)
 - [Rails + twin-book and FU crosswalk](KIDBOOK_COALL_RAILS_CROSSWALK_R0.md)
 - [CoScendence relational bundle](COSCENDENCE_RELATIONALS_KIDBOOK_R0.md)

@@ -10,10 +10,10 @@
 - (f) The build passes. nav: Foreword | Letter | Before We Start | Things You Need To Know | Storylets | Braided Hypotheses | CoGames | Pip's Growing Song | Goodbye | Appendices A–G. Renders of the Foreword and Pip's Growing Song show verse with no indent and no orphans.
 
 ## Steward's decision: CoPip credited to A. Zoic only (applied)
-- CREDITS.md: the pen-name sentence now reads "the pen name behind the novel *Godspawn*". "Stewarded by rick Ballard…" and the pro-bono biography are replaced by "**Stewarded by CoCivium.**"
-- Appendix A: "come from A. Zoic, who began this book years ago for any child who might need a grown-up's honest advice. A. Zoic dictated…". "rick's words: shaping his ideas" is now "A. Zoic's words: shaping those ideas". "rick first used it for his novel" is now "The name was first used for the novel *Godspawn*". This wording avoids "A. Zoic first used [A. Zoic]". No family is mentioned.
+- CREDITS.md: the pen-name sentence now reads "the pen name behind the novel *Godspawn*". The steward's personal name and biography are replaced by "**Stewarded by CoCivium.**"
+- Appendix A: "come from A. Zoic, who began this book years ago for any child who might need a grown-up's honest advice. A. Zoic dictated…". The personal-name phrasing of "shaping his ideas" is now "A. Zoic's words: shaping those ideas", and the personal-name phrasing of the pen name's first use is now "The name was first used for the novel *Godspawn*". This wording avoids "A. Zoic first used [A. Zoic]". No family is mentioned.
 - Appendix E: the adult twin is now "A living nonfiction book for adults, from CoCivium". The talks line is now "CoCivium offers free talks for schools and parent groups."
-- A grep of the source files and the built book for rick, Ballard, son and father finds no reader-facing hits. The remaining "Rick" hits are in the LIFE_BY_GRUMPS header and editor notes, which the build strips. The story's own "a friend's mom or dad" and "grandpa" are generic.
+- A grep of the source files and the built book for the steward's personal name and for family words finds no reader-facing hits. *(Names redacted in edition 1.15, so the pen name stays unlinked.)* The story's own "a friend's mom or dad" and "grandpa" are generic.
 
 ## Minor fixed
 - Appendix E said "the address shown as a picture on the credits page", but there is no longer a credits page. It now reads "under *Who made this book*, at the end of Appendix A".

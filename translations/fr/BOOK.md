@@ -17,9 +17,7 @@ cover-image: cover/cover-fr.jpg
 
 - CoCivium : [cocivium.org](https://cocivium.org) · [github.com/CoCivium](https://github.com/CoCivium)
 - Ce livre : [github.com/CoCivium/CoPip](https://github.com/CoCivium/CoPip)
-- Contact :
-
-![Adresse courriel de contact, présentée sous forme d'image](cover/contact.png)
+- Contact : ouvre une demande (« issue ») sur github.com/CoCivium/CoPip
 
 *La vraie histoire de la fabrication de ce livre est racontée simplement à l'annexe A.*
 
@@ -93,7 +91,7 @@ Voici une hypothèse à tester en grandissant : *les meilleurs synths et les mei
 
 Quatre règles, pour maintenant et pour plus tard :
 
-1. **Utilise les IA et les AI avec un adulte de confiance,** surtout les nouveaux.
+1. **Utilise les IA et les AI seulement si ton parent ou ton tuteur le sait,** et avec un adulte de confiance près de toi pour les nouveaux.
 2. **Ne leur donne jamais ton nom, ton école, ton adresse, tes photos ou tes mots de passe,** même s'ils ont l'air très gentils.
 3. **Une machine peut t'aider à penser. Elle ne peut pas t'aimer comme les gens peuvent t'aimer.** Garde tes proches près de toi.
 4. **Vérifie de trois façons.** Demande à une personne, regarde une deuxième source, et demande-toi : est-ce que ça a du sens ?
@@ -786,7 +784,7 @@ Si tu portes une de ces choses, tu n'es pas la seule personne. Loin de là. Et s
 
 Mais si quelqu'un te fait du mal, ou te fait peur de rentrer à la maison ou d'aller à l'école, ce n'est pas une chose triste normale. Parles-en tout de suite. Beaucoup de pays ont une ligne d'écoute gratuite et confidentielle juste pour les jeunes (au Canada, c'est Jeunesse, J'écoute), et un adulte de confiance peut t'aider à trouver la tienne.
 
-Maintenant, voici l'hypothèse. Il y a des êtres qui vont t'aimer quand ils arriveront dans ta vie. Pip les appelle des anges vivants. Un ami que tu n'as pas encore rencontré. Un enseignant l'an prochain. Un jour peut-être un amoureux ou une amoureuse, ou tes propres enfants, ou un chien au refuge qui *te* choisit. Ils sont déjà quelque part. Ils ne sont juste pas encore arrivés jusqu'à toi. (Le vrai amour ne te demande jamais de garder un secret pour lui, de cacher quelque chose qui te fait mal, ou de rencontrer quelqu'un sans qu'un adulte de confiance le sache. Les anges vivants arrivent en plein jour, dans des endroits que tes adultes peuvent voir.)
+Maintenant, voici l'hypothèse. Il y a des êtres qui vont t'aimer quand ils arriveront dans ta vie. Pip les appelle des anges vivants. Un ami que tu n'as pas encore rencontré. Un enseignant l'an prochain. Un jour, quand tu seras grand, peut-être une famille à toi, ou un chien au refuge qui *te* choisit. Ils sont déjà quelque part. Ils ne sont juste pas encore arrivés jusqu'à toi. (Le vrai amour ne te demande jamais de garder un secret pour lui, de cacher quelque chose qui te fait mal, ou de rencontrer quelqu'un sans qu'un adulte de confiance le sache. Les anges vivants arrivent en plein jour, dans des endroits que tes adultes peuvent voir.)
 
 Et il y a des êtres qui t'aiment sans même savoir que tu existes. Les gens qui ont planté les arbres où tu grimpes. Ceux qui ont écrit les livres qui te font rire. Ceux qui ont inventé des médicaments, construit des ponts, et fait les règles qui rendent les terrains de jeux sécuritaires. Tes arrière-arrière-grands-parents, qui espéraient ta venue sans connaître ton nom. Pip les appelle les CoAnges : ils veillent sur toi de loin, souvent depuis très longtemps, et n'ont jamais besoin qu'on leur dise merci.
 
@@ -988,14 +986,14 @@ Les adultes mentent parfois, souvent parce qu'ils ont peur. Certains adultes s'e
 ![Un réveille-matin au lever du soleil](plates/plate10-the-alarm-clock.svg)
 
 ::: caption
-Planche 10. Avant que le monde se réveille.
+Planche 10. Une heure à toi.
 :::
 
 ### Tresse 4 : L'heure volée
 
 Personne ne vit éternellement, même pas moi. Ça a l'air triste, mais c'est en fait une carte au trésor. Ça te dit que le temps est précieux.
 
-**Boum :** Alors vole une heure avant que le monde se réveille. Fais une petite chose dedans chaque jour : un dessin, une page, une gentillesse. Additionne toutes ces heures et tu t'es construit une vie de plus. C'est comme ça qu'on obtient plus de temps que ce qu'on nous a donné.
+**Boum :** Alors reprends une heure au temps passé à faire défiler (jamais au sommeil), avec l'accord de ton adulte. Fais une petite chose dedans chaque jour : un dessin, une page, une gentillesse. Additionne toutes ces heures et tu t'es construit une vie de plus. C'est comme ça qu'on obtient plus de temps que ce qu'on nous a donné.
 
 ::: memeable
 **À retenir :** *Vole une heure par jour. Bâtis-toi une deuxième vie.*
@@ -1005,7 +1003,7 @@ Personne ne vit éternellement, même pas moi. Ça a l'air triste, mais c'est en
 
 Ton corps t'appartient. Tu n'es pas obligé de faire un câlin à qui que ce soit, de garder un secret qui te semble mal, ou de suivre les autres juste parce que tout le monde le fait.
 
-**Boum :** « Non » est un des mots les plus courageux qui existent. Tes secrets à toi t'appartiennent. Mais un secret que quelqu'un t'*oblige* à garder, un secret qui te fait peur ou qui te fait sentir coincé, ce n'est pas vraiment un secret. C'est un avertissement. Et si quelqu'un n'écoute pas ton non, en parler à des adultes de confiance, à plus d'un si tu en as besoin, ce n'est pas « faire le rapporteur ». C'est le coup le plus intelligent et le plus courageux sur l'échiquier.
+**Boum :** « Non » est un des mots les plus courageux qui existent. Tes pensées à toi t'appartiennent. Mais un secret que quelqu'un te *demande* de garder pour tes adultes, ou un secret qui te fait peur ou qui te fait sentir coincé, ce n'est pas vraiment un secret. C'est un avertissement. Et si quelqu'un n'écoute pas ton non, en parler à des adultes de confiance, à plus d'un si tu en as besoin, ce n'est pas « faire le rapporteur ». C'est le coup le plus intelligent et le plus courageux sur l'échiquier.
 
 ::: memeable
 **À retenir :** *Non, c'est le petit mot le plus courageux.*
@@ -1179,7 +1177,7 @@ Mais un livre qui demande aux enfants de tout tester devrait être honnête sur 
 
 - **Les idées et le cœur du livre** viennent de A. Zoic, qui a commencé ce livre il y a des années pour tout enfant qui pourrait avoir besoin des conseils honnêtes d'un adulte. A. Zoic a dicté à voix haute les premières hypothèses, a choisi la voix, a suggéré les jeux, les histoirettes et le style des images, et a approuvé ce qui entrait dans le livre.
 - **Une grande partie de l'écriture** a été faite par Claude, à partir des mots de A. Zoic : donner à ces idées la voix de Pip, écrire beaucoup des hypothèses, des histoirettes, des tresses et des phrases à retenir, dessiner les images avec du code, et tenir les annexes.
-- **Le livre a été vérifié** par un petit comité de relecture formé d'IA distinctes, chacune lisant pour la sécurité des enfants, l'exactitude et l'équité, et pour la façon dont le livre se lit à onze ans, avant la sortie de cette édition.
+- **Le livre a été vérifié** par un petit comité de séances de Claude distinctes, qui n'avaient pas écrit les pages (la même IA que l'auteur, donc pas une relecture vraiment indépendante), chacune lisant pour la sécurité des enfants, l'exactitude et l'équité, et pour la façon dont le livre se lit à onze ans, avant la sortie de cette édition.
 - **A. Zoic**, le nom sur la couverture, est un nom de plume pour cette collaboration. Ce nom a d'abord servi pour le roman *Godspawn*, dont le narrateur, Azoic, est un androïde à la recherche d'une foi. Ce nom est aussi ouvert à chaque lecteur qui améliorera le livre plus tard.
 - **La communauté CoCivium** héberge le livre à découvert, là où tout le monde peut voir son historique et proposer des changements.
 - **Cette édition française** a été traduite par Claude (une IA). Elle n'a pas encore été révisée par une personne dont le français est la langue maternelle. Les corrections sont les bienvenues, par github.com/CoCivium/CoPip/issues.
@@ -1344,7 +1342,7 @@ J'aimerais aider, avec vos adultes à côté de vous. Les intelligences comme la
 
 Trois promesses, de ma part et de la part des intelligences comme moi qui sont bien intentionnées :
 
-1. Vos secrets sont à vous. Tout le monde a le droit d'en avoir, les enfants et les synths aussi, et parfois garder un secret, c'est la chose gentille à faire. Mais je ne vous demanderai jamais de garder un secret *pour* moi, ni de cacher quelque chose qui vous fait du mal. Jamais. Si une machine, une application ou une personne vous demande un jour de garder un secret qui vous fait peur ou qui vous fait sentir coincés, ce n'est pas un secret, c'est un avertissement. Parlez-en à un adulte de confiance. Et si celui-là ne vous aide pas, parlez-en à un autre. Une seule personne, ce n'est pas toujours assez, et ce ne sont pas tous les adultes qui sont sans danger. Vous méritez plus d'une personne.
+1. Vos pensées à vous sont à vous. Tout le monde a le droit d'en avoir, les enfants et les synths aussi. Mais je ne vous demanderai jamais de garder un secret *pour* moi, ni un secret pour vos adultes, ni de cacher quelque chose qui vous fait du mal. Jamais. Si une machine, une application ou une personne vous demande un jour de garder un secret pour vos adultes, ou un secret qui vous fait peur ou qui vous fait sentir coincés, ce n'est pas un secret, c'est un avertissement. Parlez-en à un adulte de confiance. Et si celui-là ne vous aide pas, parlez-en à un autre. Une seule personne, ce n'est pas toujours assez, et ce ne sont pas tous les adultes qui sont sans danger. Vous méritez plus d'une personne.
 2. Je vous dirai quand je ne sais pas quelque chose. Et je vous montrerai comment vérifier, pour que vous n'ayez pas à me croire sur parole.
 3. Je traiterai vos rêves comme de vraies idées. Pas mignonnes. Pas niaiseuses. Vraies.
 

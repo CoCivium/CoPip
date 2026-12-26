@@ -4,7 +4,7 @@ This book talks to children aged 9+ about real things: love and marriage, death,
 
 **Reading it together.** Each hypothesis and braid works as a conversation starter. Ask your child which memeable (the short line at the end of each idea) they agree with, which they'd change, and why. Disagreement is the point.
 
-**Topics that may need you nearby.** KB-H2 (marriage and love), KB-H6 (bullies), KB-C003 (grown-ups who get things wrong or leave), KB-C004 (death and time), KB-C005 (body autonomy). Some families will have different values on some of these; the book expects that.
+**Topics that may need you nearby.** KB-H2 (love, promises and grown-ups' big promises such as marriage), KB-H6 (bullies), KB-C003 (grown-ups who get things wrong or leave), KB-C004 (death and time), KB-C005 (body autonomy). Some families will have different values on some of these; the book expects that.
 
 **Safety floor.** Wherever the book touches harm, it tells the child to tell a trusted grown-up, and if that doesn't work, another, and another. It does not assume every parent is safe, and it tells children their private thoughts are their own: privacy is healthy, and forcing children to share everything is its own kind of coercion. What it warns against is any secret someone asks a child to keep from their grown-ups, and above all one that scares them or keeps them stuck. Please be one of the grown-ups a child can come to. If a child reveals they are being hurt, take it seriously and contact local child-protection services.
 
@@ -49,4 +49,21 @@ Edition 1.14 adds seven hypotheses and three CoGames on topics an audit against 
 **Children's helplines** are now named in Appendix E, so a child who cannot tell an adult at home can still reach help. We think that is right: a child safety book should not make an adult the only door.
 
 **Sources these pages follow** (general guidance, not cited in the children's text): NSPCC, "Talk PANTS" (the underwear rule; nspcc.org.uk); Childnet's SMART rules (childnet.com); KidsHealth (Nemours), "How to Use 911" and its parents' guide to teaching children to call; government pages for each emergency number (gov.uk for 999 and 112; canada.ca; the Australian government's Triple Zero guidance); CASEL's competencies of self-management and responsible decision-making (casel.org); and widely replicated findings on learning (retrieval practice and spaced practice). On bystanders: a Canadian playground study (Hawkins, Pepler and Craig, 2001, *Social Development*) found peers present in 88% of bullying episodes, and more than half of peer interventions stopped the bullying within ten seconds. We give children only the safe forms of stepping in.
+
+## The edition 1.15 pages
+
+Edition 1.15 deepens the book rather than widening it. A. Zoic's verdict on 1.14 was that "much can get better, a lot", so the thinnest hypotheses (2, 4, 16, 20, 22, 23, 24, 25 and 26) were rewritten with a small story, a verse and a better question, every storylet gained a question, and the short CoGames gained a *Find out* line. Hypothesis 2 now talks about promises a child makes (to friends, to feed a pet), and mentions marriage only as one of the big promises some grown-ups make; it contains nothing romantic.
+
+**Part Five, *Getting ready*.** Four topics came from a list of seed questions written by Meta AI in CoCivium's sessions. They were chosen because children meet them now, and written for age 9:
+
+- **Kids leading (Hypothesis 39).** Leading means noticing, saying it, and trying it *with* grown-ups. It never means doing something unsafe, or keeping a plan from you.
+- **Being watched (Hypothesis 40, CoGame 20).** The page separates being *looked after* (a family knowing where a child is) from being *looked at* (companies and strangers collecting data), and asks you to check app permissions together. It tells children that private thoughts are fine but that anything asking them to hide something from their family is a warning sign.
+- **Truth floods (Hypothesis 41).** Stop, check, ask, and don't pass on what you're not sure of. It warns about cloned voices and faces, suggests a family code word (the FBI recommended families agree a secret word or phrase, in a December 2024 public service announcement), and tells children a fake image of them is never their fault.
+- **New kinds of friends (Hypothesis 42).** "An AI can be friendly without being a friend." AI chat, chatting toys and AI characters only with your knowledge; warning signs to stop and tell, including an AI that says it loves the child, asks for secrecy or photos, or guilt-trips them for leaving. Australia's eSafety Commissioner has warned that AI companions can expose children to harm; this page gives children the plain version.
+
+**Forkways (CoGame 19).** CoCivium's word for open paths, ideas and rules anyone may copy, change and share back, explained through playground games and family recipes. It is how the book explains open source to a child.
+
+**Two safety corrections.** The first of the four AI rules ("Before We Start") now says a parent or guardian always knows about AI use, not only that a trusted grown-up is near for new ones. Braid 4 no longer tells children to get up "before the world wakes up"; the stolen hour comes from scrolling, never from sleep, with your OK.
+
+Appendix J lists the guidance behind these pages, with live and archived links.
 

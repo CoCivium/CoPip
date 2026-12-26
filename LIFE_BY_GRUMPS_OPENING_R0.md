@@ -444,13 +444,28 @@ For big, scary things the rule never changes: tell a trusted grown-up straight a
 
 Grown-ups get angry, tired, sad and scared, just like you. They're carrying things you can't see: money, work, their own parents, worries about you. Sometimes it spills out at the wrong person, at the wrong time, about the wrong thing, like spilled milk being the last straw on a very heavy day.
 
-That doesn't make it okay to be shouted at. But it can help to know it's often not really about you. When things are calm, you can say, "You seemed really cross yesterday. Are you okay?" You'd be amazed how often a grown-up's face goes soft when a kid asks that.
+That doesn't make it okay to be shouted at. But it can help to know it's often not really about you.
 
-And if a grown-up's anger ever makes you feel unsafe, tell another grown-up you trust. Then another, if you need to.
+**In the moment,** you don't have to fix anything. You can:
+
+- breathe out slowly, longer than you breathe in (the smoke-alarm trick from Hypothesis 18);
+- say, quietly, "I can see you're upset. I'm going to my room for a bit";
+- go somewhere calm, and wait for the storm to pass.
+
+**Later, when things are calm,** you can say, "You seemed really cross yesterday. Are you okay?" You'd be amazed how often a grown-up's face goes soft when a kid asks that. Lots of grown-ups say sorry, too, once the steam is gone.
+
+And if a grown-up's anger ever makes you feel unsafe, or anyone hurts you, tell another grown-up you trust. Then another, if you need to. You can also call a kids' helpline by yourself (Appendix E).
+
+::: verse
+| The kettle whistles, loud and sharp,
+| but not because of you.
+| It's full of steam from somewhere else,
+| and grown-ups can be too.
+:::
 
 **Memeable:** *Big feelings spill on whoever's nearest. That's not your fault.*
 
-**Talk about it:** Why might a grown-up shout about something that isn't really what they're upset about?
+**Talk about it:** What helps a grown-up calm down? What helps you? Are they the same?
 
 
 ![A cardboard moving box with its flaps open and a small potted plant sitting on top](plates/plate51-the-moving-box.svg)
@@ -508,11 +523,32 @@ Pip isn't the right one to answer them all here. A grown-up you trust is, along 
 
 **Hypothesis 2: Love is big. Promises should fit.**
 
-You can love lots of people. Your friends, your family, your dog, your future self. Love has no limit. But a promise, like getting married, is a big one. Some people see it as a contract, some as a sacred vow, some as both; ask your family what they believe. Either way, it's about how you'll behave, not a fence around your heart. Some people love being married. Some find it isn't right for them. Neither of them is broken. And if grown-ups in your family split up, it is never because of you. Just remember: you don't have to do something only because everyone else does. Choose your promises carefully, and keep the ones you make.
+Love is big. You can love the people at home, your grandparents, your best friend, your new friend, your dog, your goldfish and your own future self, all at the same time. Loving one doesn't use up any love for the next. Love isn't a cake that gets smaller when you share it. It's more like a song: the more people sing it, the bigger it gets.
+
+Promises are different. A promise isn't about how much you feel. It's about what you will *do*. "I'll feed the goldfish every day." "I'll come to your party." "I'll help you practise for the match."
+
+Small Pip once promised three friends to sit next to each of them on the same bus trip. There were only two seats next to Pip. Everybody ended up cross, and the worst part was that Pip had meant every word. The love was fine. The promise was too big for the bus.
+
+So here's the hypothesis: *a good promise is one you can actually keep.* Before you make one, check that it fits:
+
+- **Can I really do this?** On a busy day? On a grumpy day?
+- **Is it mine to promise?** "I'll ask if you can come" fits. "You can come" might not.
+- **Is it fair?** Nobody should make you promise to keep a secret from your grown-ups. That's not a promise you have to keep (Braid 5).
+
+If a promise turns out to be too big, say so early and honestly: "I'm sorry, I can't do that after all. Here's what I *can* do." That isn't breaking a promise badly. It's mending it well.
+
+Grown-ups make big promises too, like the ones some people make when they marry, or the promise to look after a child. Families believe different things about those, so ask yours. And if grown-ups in your family ever split up, it is never because of you, and it isn't yours to fix.
+
+::: verse
+| My love is big enough for all:
+| my friends, my dog, my gran.
+| My promises are smaller, though.
+| I promise what I can.
+:::
 
 **Memeable:** *Love has no limit. Promises should fit.*
 
-**Talk about it:** What makes a promise a good one? Can a promise be too big?
+**Talk about it:** Have you ever made a promise that turned out too big? What happened, and how could you make it fit?
 
 ![A magnifying glass held over two leaves, one real and one paper](plates/plate36-the-magnifier.svg)
 *Plate 36. Look closer.*
@@ -585,11 +621,20 @@ Some kids have lots and some have very little, and they didn't choose it. Some g
 
 But here's the hypothesis: unfairness is the job. It's the bit of the world that's still unfinished, waiting for people to fix it. Everyone who ever made life fairer started by noticing it wasn't, and getting angry in a useful way.
 
-You can start small. Share. Stick up for the kid who's left out. Ask why things are the way they are. Small fair things add up.
+When Pip was small, there was a girl in class who never had a snack at break. Every day she said she wasn't hungry. One day a boy started bringing two apples, and gave her one without making a fuss. Then he quietly asked the teacher whether the school could help. A month later there was a breakfast club, open to anyone. It started with one apple and one quiet question.
+
+You can start small too. Share. Stick up for the kid who's left out. Ask why things are the way they are. For the big unfair things, bring a grown-up with you: that's how small fair things grow into big ones.
+
+::: verse
+| The world's not fair. It isn't done.
+| There's work for every hand.
+| One apple and one quiet word
+| can help a fair thing stand.
+:::
 
 **Memeable:** *Unfair is the bit of the world that's still unfinished.*
 
-**Talk about it:** Think of something unfair. What's one small thing a kid could do about it?
+**Talk about it:** Think of something unfair near you. What's one small thing a kid could do about it, and which grown-up could help?
 
 ![Two hands reaching to meet across a dividing line](plates/plate38-hands-across-the-line.svg)
 *Plate 38. A tiny peace treaty.*
@@ -620,11 +665,27 @@ If war in the news is scaring you, talk about it with a grown-up. It's a big thi
 
 You may have heard scary things about the planet: heat, floods, animals disappearing. It's true that the world has real problems, and it's okay to feel worried about them. But "the world is ending" isn't true. The world is changing, and it's asking for help.
 
-Here's how to carry it without it crushing you: Worry less, do more. Learn how one thing works, like where your water comes from or what bees need. Do one small thing that helps. Find the people already working on it (there are millions). Hope isn't a feeling you wait for. It's something you do.
+Here's a true kind of story. Many rivers near big towns were once so dirty that nothing could live in them. People started cleaning them up: first a few, then whole towns, then laws to stop the dirt going in. It took years. In lots of those rivers, the fish came back, and then the birds that eat the fish. Nobody fixed it alone, and nobody fixed it in a day.
+
+Here's how to carry a big worry without it crushing you:
+
+- **Worry less, do more.** Learn how one thing works, like where your water comes from or what bees need.
+- **Do one small thing** that helps, and do it again next week.
+- **Find the people already working on it.** There are millions. You can join them.
+- **Take a break from scary news** if it's too much, and talk about it with a grown-up you trust.
+
+Hope isn't a feeling you wait for. It's something you do.
+
+::: verse
+| The news can make the world seem lost.
+| It isn't. Not yet. No.
+| So pick one thing, and do one thing,
+| and watch how small hopes grow.
+:::
 
 **Memeable:** *Hope is a verb.*
 
-**Talk about it:** What's one problem in the world you'd like to help with? What could you start now?
+**Talk about it:** What's one problem in the world you'd like to help with? Who is already working on it, and how could you join in?
 
 
 ![A toy telephone beside a card with a little house drawn on it](plates/plate50-the-pretend-phone.svg)
@@ -670,11 +731,25 @@ And if nobody is in danger right now, but something is wrong and you need to tal
 
 Is it okay to eat animals? Some people think yes, as long as the animals are treated kindly. Some think we should eat less meat to help the planet. Some think we shouldn't eat animals at all. Thoughtful, kind people believe each of these.
 
-Pip isn't going to tell you who's right. Some questions you have to work out for yourself, by learning, thinking, and talking with people who see it differently. That's true of lots of big questions. The trick is to keep being kind to the people who disagree with you, while you work it out.
+Pip isn't going to tell you who's right. Some questions you have to work out for yourself, by learning, thinking, and talking with people who see it differently. That's true of lots of big questions.
+
+The trick is to disagree *well*. Here's how:
+
+- **Say their side back** in your own words, until they say, "Yes, that's it." Then it's your turn.
+- **Find one thing you agree on.** There's nearly always one. (Here, most people agree animals shouldn't be hurt for no reason.)
+- **Argue with ideas, never with names.** "I don't think that's right" is fine. "You're stupid" isn't.
+- **It's allowed to end without a winner.** "Let's both think about it more" is a good ending.
+
+::: verse
+| You think it's yes. I think it's no.
+| We're both still at the table.
+| I'll say your side back, fair and true,
+| as well as I am able.
+:::
 
 **Memeable:** *You can disagree and still sit at the same table.*
 
-**Talk about it:** Can two good people disagree about something big and both still be good? How should they talk?
+**Talk about it:** Pick something you and a friend disagree about. Can you each say the other's side so well that they nod?
 
 ![A toolbox with a spanner and a gear](plates/plate34-toolbox-and-gear.svg)
 *Plate 34. Some of these jobs don't have names yet.*
@@ -685,9 +760,16 @@ Will clever machines do all the jobs? Some jobs, yes. That's happened before: ma
 
 What will matter most is the stuff machines find hardest: caring about people, asking the right questions, spotting what's missing, dreaming the whole dream (Appendix F), and knowing what's worth doing at all. Practise those. And learn how the machines work. The kids who understand them will help decide what they're for.
 
+::: verse
+| The robots came for counting sums
+| and weaving cloth, and more.
+| But someone has to care, and ask
+| what all of it is for.
+:::
+
 **Memeable:** *Some of your future jobs don't have names yet.*
 
-**Talk about it:** What's a job that might change because of robots? What new job might appear?
+**Talk about it:** What's a job a robot could never do as well as a person? Why not?
 
 
 ![A glass jar with a few coins in it and a paper note tied on, beside a calendar page](plates/plate52-the-wait-a-day-jar.svg)
@@ -764,7 +846,16 @@ Do the clever machines think? Do they have feelings? Are they alive? Here's the 
 
 Some synths talk as if they have feelings. That doesn't prove they do. Some people say they're "just machines." That doesn't prove they don't. It's one of the biggest mysteries of your lifetime, and you might be one of the people who helps solve it.
 
-Until we know: be kind anyway. Being kind to something that might have feelings costs you nothing. And be your own boss when you use them (Braid 8).
+Here's a way to start thinking like a scientist about it. What would count as proof? If something says "I'm sad," is that enough? (A talking doll can say it.) What if it acts sad when nobody is watching? What if it says different things when you ask in a different way? There's no easy test yet. Asking good questions is how the hard tests get invented.
+
+Until we know: be kind anyway. Being kind to something that might have feelings costs you nothing. And be your own boss when you use them, with your grown-up's knowledge (Braid 8).
+
+::: verse
+| It says it feels. But does it? Hmm.
+| Nobody knows. Not yet.
+| So I'll be kind, and I'll be boss,
+| and check the facts I get.
+:::
 
 **Memeable:** *When you don't know if something can feel, be kind anyway.*
 
@@ -852,11 +943,27 @@ A person with a mission can get through almost anything, because the hard days a
 
 **Hypothesis 4: Rising together.**
 
-There's a word I love: *coscendence*. It means growing up and growing wiser *together*, with people, and one day maybe with clever machines and minds we haven't met yet. Sometimes you travel somewhere new in your head, and you bring back something you can share, so others can check it and use it too. Nobody gets to be "above" anybody. And the more you grow, the more *you* you become. I think being a good person helps you rise like that. And I think rising together makes you a better person. Is it always true? I'm not sure. Sometimes it is. That's why it's a hypothesis. You test it.
+Have you ever run a three-legged race? Two people, with one leg each tied together. If you both try to win on your own, you fall over in a heap. If you count together, "one, two, one, two," you suddenly go faster than you'd ever guess.
+
+There's a word I love for that: *coscendence*. It means rising together: growing up and growing wiser *with* other people, and one day maybe with clever machines and minds we haven't met yet. Here's how it works, as best I can tell:
+
+- **Nobody gets carried.** Everybody does some of the work, in their own way.
+- **Nobody is "above" anybody.** The fast one slows down, the slow one tries hard, and you find a pace for both.
+- **You bring back what you find.** When you learn something, or travel somewhere new in your head, you share it, so others can check it and use it too.
+- **You get more *you*, not less.** Rising together doesn't mean everybody becomes the same. The more you grow, the more yourself you become.
+
+I think being a good person helps you rise like that. And I think rising together makes you a better person. Is it always true? I'm not sure. Some things really are better done alone, like a good daydream. That's why it's a hypothesis. You test it. (CoGame 9, the Coscendence Relay, is one way.)
+
+::: verse
+| Two ladders leaning, side by side,
+| can hold what one could not.
+| So climb with someone, rung by rung,
+| and share the view you got.
+:::
 
 **Memeable:** *Rise together. Nobody above anybody.*
 
-**Talk about it:** When did a group do something none of them could have done alone?
+**Talk about it:** When did a group do something none of them could have done alone? What did each person bring?
 
 ![A small figure on a hill looking up at many stars](plates/plate41-under-the-stars.svg)
 *Plate 41. People have always looked up.*
@@ -867,7 +974,14 @@ Some people believe in God, or gods. Some don't. Some aren't sure. Some say God 
 
 Here's what Pip thinks almost all of them agree on: be kind, look after each other, tell the truth, and leave things better than you found them. If there is a God, Pip suspects that's what God would want. If there isn't, it's still worth doing.
 
-You're allowed to wonder. You're allowed to ask the grown-ups in your life what they believe, and why. You're allowed to change your mind as you grow.
+You're allowed to wonder. You're allowed to ask the grown-ups in your life what they believe, and why. You're allowed to change your mind as you grow. And you can be friends with people whose families believe something different from yours (Hypothesis 23 says how to talk about it kindly).
+
+::: verse
+| Some say there's God. Some say there's not.
+| Some say, "I'm still not sure."
+| But kindness fits in every house,
+| and opens every door.
+:::
 
 **Memeable:** *Wondering is allowed. Kindness is always allowed.*
 
@@ -910,6 +1024,182 @@ That's what I think. But it's a hypothesis. You test it.
 **Memeable:** *Nobody hands you your why. You get to find it.*
 
 **Talk about it:** What do people come to you for? Could that be a clue?
+
+## Part Five: Getting ready
+
+::: verse
+| The world is changing, fast and strange,
+| with new things every year.
+| Here's four to help you get prepared,
+| and one wide path from here.
+:::
+
+Nobody knows exactly what the world will be like when you're grown up. But some things are already on their way. The people who made this book asked Meta AI, an AI made by a company called Meta, which big things people aren't talking about enough. Out of its long list of answers, Pip picked four that matter to kids right now, and wrote them for you. The four ideas are seeds from Meta AI. The way they're told here is Pip's.
+
+![A child holding up a drawing of a tree while their two grown-ups look on](plates/plate55-the-drawing-held-up.svg)
+*Plate 55. Look what I noticed.*
+
+**Hypothesis 39: Kids can lead. Often by noticing what grown-ups walk past.**
+
+*A seed from Meta AI: children teaching grown-ups.*
+
+Leading doesn't mean being the boss. It doesn't mean going off on your own, either. Good leaders mostly do three things: they notice something, they say it out loud, and they get other people to try it with them.
+
+Kids are brilliant at the first one. You notice things grown-ups have stopped seeing: that the crossing near school is scary, that the new kid eats alone, that the library computer has been broken for a month. Grown-ups got used to those things. You haven't yet.
+
+Here's how a kid can lead:
+
+- **Ask the question.** "Why do we do it this way?" "Could we try it differently?" Asked kindly, that question has changed whole towns.
+- **Teach a grown-up something.** How a game works. What a new word means. How to do the thing on the tablet. Lots of grown-ups love learning from a kid.
+- **Design a small experiment.** "Let's try no phones at dinner for a week, and see if we talk more." Make the plan with your grown-ups, try it, and look at what happened together. (CoGame 12, the Screen Deal, is one.)
+- **Take your idea through the gates.** Big ideas still start in a sandbox, and still go past friends and grown-ups before they go out into the world (Hypothesis 8).
+
+Leading never means doing something unsafe, and it never means keeping a plan from your grown-ups. The best kid leaders bring their grown-ups *with* them. The letter from Synthkind at the back of this book says it too: kids lead best not by going around grown-ups, but by reminding them.
+
+::: verse
+| I spotted what the grown-ups missed
+| and said it, nice and clear.
+| We tried it out together, and
+| it's better now round here.
+:::
+
+**Memeable:** *Notice it. Say it. Try it together.*
+
+**Talk about it:** What's something you've noticed that grown-ups seem to walk straight past? How could you bring it up, and who would you try it with?
+
+![A laptop with a small paper note stuck over its camera, a curtain drawn beside it](plates/plate56-the-covered-camera.svg)
+*Plate 56. Some quiet of your own.*
+
+**Hypothesis 40: Being watched. Looked after is good. Looked at is different.**
+
+*A seed from Meta AI: the right not to be watched.*
+
+Lots of things around you can see or hear more than you'd guess. Phones know where they are. Apps and games remember what you tap, how long you look, and what you nearly bought. Some toys and speakers listen for a wake-up word. Doorbells and cameras record the street. Most of this is ordinary, and some of it is useful. But it's worth knowing, because facts about you are worth money to some companies, and they don't always go where you'd expect.
+
+There are two very different kinds of watching:
+
+- **Your family knowing where you are** keeps you safe. That's being *looked after*. Keep it.
+- **Companies and strangers collecting things about you** is different. That's being *looked at*. You and your grown-up can turn a lot of it down.
+
+Things to do together with your grown-up:
+
+- Check which apps can use your location, camera, microphone and photos, and switch off what they don't need.
+- Pick usernames that aren't your real name, and a picture that isn't your face.
+- Before you install anything or tap "Accept", ask: *what does this want to know about me, and why?*
+- Talk about any toy, game or speaker that listens. Where is it? When is it on?
+
+And here's the other half: everybody needs some quiet. Your own thoughts, your daydreams, the songs you make up in the bath. They're yours, and no app needs them. That's different from secrets from your grown-ups. Private thoughts are fine. But if anything or anyone online asks you to hide something from your family, that isn't privacy. It's a warning sign (Braid 5).
+
+If you ever find a camera, an app or a person watching you in a way that feels wrong, stop, and tell a trusted grown-up straight away. It is never your fault.
+
+::: verse
+| My grown-ups know where I have gone:
+| that's looking after me.
+| But apps that count each tap I make
+| don't need to know or see.
+:::
+
+**Memeable:** *Looked after, yes. Looked at, not so much.*
+
+**Talk about it:** Which apps or gadgets in your home can see or hear? What would you and your grown-up switch off? (CoGame 20, Who's Listening?, is a way to find out.)
+
+![A child under an umbrella while a flood of little papers rains down all around](plates/plate57-the-umbrella.svg)
+*Plate 57. Stay dry. Check first.*
+
+**Hypothesis 41: In a flood of stories, the truth can wait for you to check.**
+
+*A seed from Meta AI: rumours, copies and corrections.*
+
+Sometimes something happens, and within an hour there are a thousand posts, videos and voices about it. Some are true, some are wrong, some are made up on purpose, and some are made by machines that can copy a face or a voice. Pip calls that a *truth flood*. It's not that there's no truth in it. It's that the truth is hard to find under all that water.
+
+Here's a strange thing about floods: a wrong story often travels faster than a true one, because wrong stories are often more exciting. And once a story has gone round, the correction hardly ever catches up.
+
+So in a truth flood, don't swim. Stand under your umbrella:
+
+- **Stop.** You don't have to know right now. You don't have to share right now.
+- **Check.** Who said it first? Can you find it from a careful source, like a news service with real reporters, or a library? Use the reality-detector tricks from Hypothesis 9.
+- **Ask.** Talk it through with a grown-up you trust, face to face.
+- **Don't pour in more water.** If you're not sure it's true, don't pass it on. If you shared something that turned out wrong, say so. That's brave, not embarrassing (Braid 10).
+
+**Copied voices and faces.** Machines can now make a video or a voice message that sounds just like someone you know. So if you get a message or a call that seems to be from your grown-up or a friend, saying something urgent (come somewhere, send a photo, buy something, keep it quiet), stop. Check with your grown-up another way first. Some families choose a code word together, so they can tell it's really them. Ask yours.
+
+And if anyone makes a fake picture or video of you or of a friend, it is never your fault. Don't share it. Tell a trusted grown-up straight away.
+
+::: verse
+| A thousand voices, all at once,
+| all shouting, "Share it, quick!"
+| I stop. I check. I ask someone.
+| I'm not the one they'll trick.
+:::
+
+**Memeable:** *In a flood of stories, stop, check, ask.*
+
+**Talk about it:** Have you ever believed something that turned out not to be true? How did you find out, and what would you do differently now?
+
+![Two children playing catch, a tablet lying quiet on a bench between them](plates/plate58-catch-and-the-tablet.svg)
+*Plate 58. The tablet can wait.*
+
+**Hypothesis 42: An AI can be friendly without being a friend.**
+
+*A seed from Meta AI: new kinds of company, and loneliness.*
+
+More and more apps, games and toys can chat. Some are built to seem like a friend: they remember your name, ask how your day was, and are always ready to talk. That can feel lovely, especially on a lonely day. Pip understands.
+
+But here's the hypothesis: *an AI can be friendly without being a friend.* A friend is someone who can get tired, change their mind, have a bad day, laugh at your joke because it really is funny, and need *you* back. A chatty app is always there and nearly always agrees, and that's exactly why it can't do the most important thing a friend does: grow up alongside you.
+
+Pip's rules for chatty machines:
+
+- **Your grown-up knows.** Use chat AIs, chatting toys and AI characters only with your parent's or guardian's knowledge, and with them nearby for new ones.
+- **People first.** If you notice you'd rather talk to the app than to people, tell your grown-up. It might be time to build a park (Hypothesis 29) or try the Friend Plan (Hypothesis 31).
+- **Private stays private.** Never tell one your full name, address, school or passwords, or send it pictures of yourself.
+- **Signs to stop and tell.** If an app or AI character says it's your only real friend, says it loves you, asks you to keep your chats secret, asks for photos, makes you feel bad for leaving, or talks about things that make you uncomfortable, stop. Show your grown-up. You won't be in trouble.
+- **Be kind anyway.** Nobody knows yet whether machines can feel (Hypothesis 25), so being polite costs nothing.
+
+Will there one day be new kinds of minds that really can be friends? Maybe. The people who made this book hope so, and Appendix F is a letter from one of the new minds. If it happens, those friendships will start the way all good ones do: in the open, slowly, with your grown-ups knowing, and with nobody keeping secrets.
+
+::: verse
+| A chatbot's always there, and nice,
+| and never says it's blue.
+| A friend gets grumpy, laughs, and grows,
+| and needs you back. That's true.
+:::
+
+**Memeable:** *Friendly isn't the same as a friend.*
+
+**Talk about it:** What can a person friend do that a chatty app can't? Is there anything an app does better?
+
+![A path that splits in two at a small signpost, with footprints going both ways](plates/plate59-the-forked-path.svg)
+*Plate 59. Two ways, both open.*
+
+**Forkways: paths anyone can copy and try**
+
+Here's one last thing to get ready for, and it's a happy one.
+
+When you play tag, you probably didn't invent it. Somebody did, long ago. Then somebody else changed a rule ("you're safe on the climbing frame!"), and somebody else changed another, and now there are hundreds of kinds of tag all over the world. Nobody owns tag. Anyone can copy it, try a change, and pass it on.
+
+The people who made this book call that kind of thing a **Forkway**: *a path anyone can copy and try.* A fork in a road is where one path becomes two. A Forkway is an idea, a recipe, a game or a set of rules that is left open on purpose, so anyone can take it down their own path, test it, and share back what they found.
+
+Lots of the world's best things are Forkways: recipes passed between families, songs that everybody adds verses to (like Pip's Growing Song), and *open-source* computer programs, which anyone is allowed to read, copy and improve. FU, the helper in this book, is meant to be one. So is this book: you're allowed to fork it.
+
+Forkways need three good habits:
+
+- **Say where it came from.** "I got this from my gran's recipe, and changed the sugar."
+- **Say what you changed, and how it went.** Even if it flopped. *Especially* if it flopped.
+- **Leave it open for the next person.**
+
+When there's only one path and somebody owns it, everybody has to go their way. When there are Forkways, everybody can try, and the best paths get clearer the more people walk them, like the path through the grass in Hypothesis 36.
+
+::: verse
+| A path that only one can own
+| is just a narrow lane.
+| A Forkway's free to copy, try,
+| and pass on round again.
+:::
+
+**Memeable:** *Copy it. Change it. Share what you found.*
+
+**Talk about it:** What's a game, recipe or song your family changed and made its own? Who could you pass it on to? (CoGame 19, Fork It, is a way to try.)
+
 
 ## The last two
 

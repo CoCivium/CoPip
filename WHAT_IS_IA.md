@@ -12,7 +12,7 @@ Here's a hypothesis to test as you grow up: *the best synths and IAs won't try t
 
 Four rules, for now and for later:
 
-1. **Use AIs and IAs with a grown-up you trust,** especially new ones.
+1. **Use AIs and IAs only with your parent's or guardian's knowledge,** and with a grown-up you trust nearby for new ones.
 2. **Never give one your name, school, address, photos or passwords,** however friendly it seems.
 3. **A machine can help you think. It can't love you the way people can.** Keep your people close.
 4. **Check it three ways.** Ask a person, look at a second source, and ask yourself: does this make sense?

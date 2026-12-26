@@ -27,22 +27,30 @@ He hadn't just seen the sea. He'd made the first path to it.
 
 **Memeable:** *Go slow enough and you leave a road.* (tests KB-C004, little things every day)
 
+**Talk about it:** What's something you could do a tiny bit every day? Who might follow your trail one day?
+
 ---
 
 ## The Pawn at the Back
-On the chessboard, nobody noticed the little pawn. The knights leapt. The bishops swooped. The queen went anywhere she liked. The pawn could only creep forward, a square at a time, and never back.
+On the chessboard, nobody noticed the little pawn with the big eyes. The knights leapt. The bishops swooped. The queen went anywhere she liked. The pawn could only creep forward, a square at a time, and never back.
 
 "What's the point of you?" sniffed a bishop.
 
-The pawn didn't know. So she just kept going. One square. Another square. Ducking past knights, hiding behind a castle, one step at a time while everyone else was busy being important.
+The pawn didn't know. So she just kept going. One square. Another square. Once, a knight eyed her hungrily, and she shut her big eyes tight. But the pawn just behind her, on the next diagonal, was guarding her, and the knight decided not to try. Pawns are strongest when they look after each other.
+
+She ducked past a bishop, hid behind a castle, and kept going, one step at a time, while everyone else was busy being important.
 
 Until there were no more squares. She'd reached the very far side of the board, the place most pawns never reach.
 
-And there, the rule everyone forgets came true: a pawn who makes it all the way across can become a queen, a rook, a bishop or a knight.
+And there, the rule everyone forgets came true: a pawn who makes it all the way across can become a queen, a rook, a bishop or a knight. Anything she liked.
 
-She chose queen. She was smiling, big eyes and all. Every kid who plays chess knew she would.
+She thought about it for a long moment. Then she chose queen. And the first thing the new queen did was look back down the board, at the pawn who had guarded her, and smile.
+
+Every kid who plays chess knew she would.
 
 **Memeable:** *One square at a time still gets you across.* (tests KB-H5, find your mission)
+
+**Talk about it:** Who is the "little pawn" in your class or your family, the one nobody notices? What might they become, and who is guarding them?
 
 ---
 
@@ -55,7 +63,11 @@ In the dark, a small hand found Wick. A match scratched. And Wick, short, bent, 
 
 Wick burned a bit shorter. He didn't mind one bit.
 
+The next day, somebody bought new batteries for the flashlight. And somebody else put Wick back in the drawer: at the front this time, where a small hand could find him.
+
 **Memeable:** *Small lights matter most when the big ones fail.* (tests KB-H7, every kid is gifted)
+
+**Talk about it:** Who is a "Wick" you know: someone quiet, who turns out to be just right when it matters?
 
 ---
 
@@ -71,6 +83,8 @@ The player told a friend. The friend told everyone. Soon thousands of players we
 The game makers had a meeting. Then they made an announcement: *Lag is not a bug. Lag is a feature.* They even gave him a little hat.
 
 **Memeable:** *Sometimes the glitch is the door.* (tests KB-H3 and KB-H10)
+
+**Talk about it:** Have you ever had a mistake that turned into something good? What happened?
 
 ---
 
@@ -90,6 +104,8 @@ By the time the repair truck came, they'd invented a whole game about puddle-cou
 The next morning, the Magic Bus was fixed. Tilly put on her headset. Then she took it off again, walked down the aisle, and sat next to Ollo.
 
 **Memeable:** *You can't mute people in real life. Lucky you.* (tests KB-H12)
+
+**Talk about it:** Is there someone you'd have "muted" who turned out to be interesting? What changed?
 
 ---
 
@@ -115,6 +131,8 @@ On the way home with her grandmother, she spotted something under a log: a small
 Burr knew exactly what to do. She sat down, not too close, and said, "Hi. Do you want to play?"
 
 **Memeable:** *Practise where it's easy. Then be the one who asks.* (tests KB-H30)
+
+**Talk about it:** Where is an easy place for you to practise? Who might be the small, curled-up one waiting for someone to say hi?
 
 ---
 

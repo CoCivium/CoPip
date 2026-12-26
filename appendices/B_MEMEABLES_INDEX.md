@@ -53,5 +53,10 @@ Each memeable is meant to travel on its own and lead back to the idea it came fr
 | KB-H36 | Your brain grows by getting things wrong. Little and often. | *Get it wrong. Ask why. Try again tomorrow.* |
 | KB-H37 | Wanting isn't the same as needing. | *If it's rushing you, it's selling to you.* |
 | KB-H38 | When life changes all at once, feelings come in waves. | *Big changes come in waves. Waves get smaller.* |
+| KB-H39 | Kids can lead. Often by noticing what grown-ups walk past. | *Notice it. Say it. Try it together.* |
+| KB-H40 | Being watched. Looked after is good. Looked at is different. | *Looked after, yes. Looked at, not so much.* |
+| KB-H41 | In a flood of stories, the truth can wait for you to check. | *In a flood of stories, stop, check, ask.* |
+| KB-H42 | An AI can be friendly without being a friend. | *Friendly isn't the same as a friend.* |
+| Forkways | Paths anyone can copy and try | *Copy it. Change it. Share what you found.* |
 | KB-H0 | You are loved by more beings than you will ever meet | *Some angels haven't found you yet. Some never knew your name.* |
 | KB-H∞ | There is a love that doesn't depend on anything you do | *Where there is love, there is hope.* |

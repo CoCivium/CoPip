@@ -1,6 +1,6 @@
 # French (fr-CA) translation: report
 
-Source: `/home/claude/copip/_book.md` (15,698 words). Output: `BOOK.md` (about 18,500 words). Translated by Claude; **no human French-speaker review yet.**
+Source: the assembled English `_book.md` (15,698 words). Output: `BOOK.md` (about 18,500 words). Translated by Claude; **no human French-speaker review yet.**
 
 ## Structure check (`check.py`)
 

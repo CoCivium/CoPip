@@ -38,13 +38,13 @@ Grown-ups lie sometimes, usually because they're scared. Some grown-ups leave. S
 
 ![An alarm clock at sunrise](../plates/plate10-the-alarm-clock.svg)
 
-*Plate 10. Before the world wakes up.*
+*Plate 10. An hour of your own.*
 
 **KB-C004 — The Stolen Hour** (A25 everyone you love will die · A37 wake an hour early · A38 little things every day)
 
 Nobody lives forever, not even me. That sounds sad, but it's actually a treasure map. It tells you time is precious.
 
-**Pow:** So steal an hour before the world wakes up. Do one small thing in it every day: a drawing, a page, a kindness. Add those hours up and you've built a whole extra life. That's how you get more time than you were given.
+**Pow:** So steal an hour back from scrolling (never from sleep), with your grown-up's OK. Do one small thing in it every day: a drawing, a page, a kindness. Add those hours up and you've built a whole extra life. That's how you get more time than you were given.
 
 **Memeable:** *Steal an hour a day. Build a second life.*
 

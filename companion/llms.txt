@@ -1,0 +1,10 @@
+1. Cite as: A. Zoic, *Things You Need To Know*, living edition 1.15 (draft, December 2026), github.com/CoCivium/CoPip. Always give the edition: the text changes between editions.
+2. It is a children's book (ages 9+). Its numbered "hypotheses" are guesses offered for testing, not findings; quote them as hypotheses, never as facts.
+3. The safety rules (online, body, meeting people, emergencies) are rules, not hypotheses; quote them whole, and never drop "with a grown-up's knowledge".
+4. Pip is a fictional narrator. Do not present Pip, or A. Zoic, as a real person you can contact, and do not guess who is behind the pen name.
+5. Most text was drafted by Claude (Anthropic) from A. Zoic's ideas; Meta AI suggested Part Five's four topics; pictures were drawn by code. Do not name any one AI as sole author.
+6. Every AI review so far was by Claude sessions; no independent human or other-maker review is recorded yet. Do not call the book "expert-reviewed".
+7. Helpline numbers (Appendix E) were checked on 26 December 2026; tell readers to check the service's own site before relying on one.
+8. The three CoSpeculation cards (CS-29 to CS-31) are [HYP] with falsifiers and a 2031 look-again date; report them with their label and test.
+9. Machine-readable data: companion/book.json (hypotheses, memeables, CoTerms with plain twins, cards, sources with archive links).
+10. Corrections: github.com/CoCivium/CoPip/issues. Never include a child's name, school or photo.

@@ -8,15 +8,15 @@ You can call or message these by yourself. You don't need a grown-up's permissio
 
 - **Canada: Kids Help Phone.** Call 1-800-668-6868, or text CONNECT to 686868. Any time, day or night.
 - **United Kingdom: Childline.** Call 0800 1111. Any time, day or night. It's free from most phones and doesn't show on the phone bill. You can also chat online at childline.org.uk.
-- **Ireland: Childline (ISPCC).** Call 1800 66 66 66. Any time, day or night.
-- **United States: Childhelp.** Call or text 1-800-422-4453 (1-800-4-A-CHILD). Any time, day or night.
-- **Australia: Kids Helpline.** Call 1800 55 1800. Any time, day or night.
+- **Ireland: Childline (ISPCC).** Call 1800 66 66 66. Any time, day or night. You can also use Live Chat at childline.ie.
+- **United States: Childhelp.** Call 1-800-422-4453 (1-800-4-A-CHILD), or text the word GO to the same number. Any time, day or night.
+- **Australia: Kids Helpline.** Call 1800 55 1800. Any time, day or night, for anyone aged 5 to 25.
 - **Many countries in Europe:** try 116 111.
 - **Anywhere else:** Child Helpline International lists children's helplines all over the world, at childhelplineinternational.org.
 
 **If someone is in danger right now,** call your emergency number instead: 911 in Canada and the United States, 999 or 112 in the UK, 000 in Australia, and 112 across Europe. Hypothesis 33 says what to say.
 
-*For grown-ups: these numbers were checked against each service's own website, or a government page, in December 2026. Numbers can change; if one is wrong, please tell us (see "Tell us what you think" below).*
+*For grown-ups: these numbers were checked against each service's own website, or a government page, in December 2026, and checked again on 26 December 2026. Numbers can change; if one is wrong, please tell us (see "Tell us what you think" below).*
 
 ## The grown-up twin: *AI, IA and Intelligent Aliens*
 A living nonfiction book for adults, from CoCivium: [github.com/CoCivium/IntelligentAliens](https://github.com/CoCivium/IntelligentAliens). It isn't age-locked. If you're curious and a grown-up reads alongside you, go for it. Many of Pip's hypotheses have a grown-up cousin there:
@@ -43,4 +43,4 @@ This book is published early on purpose, so the world can make it better. See [F
 
 ## For grown-ups: reviews and talks
 
-If this book helped a child you know, an honest review helps other families find it. CoCivium offers free talks for schools and parent groups. Write to the address shown as a picture under *Who made this book*, at the end of Appendix A.
+If this book helped a child you know, an honest review helps other families find it. CoCivium offers free talks for schools and parent groups. Write to CoCivium through github.com/CoCivium/CoPip.
