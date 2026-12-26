@@ -12,4 +12,4 @@ And this book isn't finished. When you find a lesson that's missing, add it. Tha
 
 Now, skip ahead. The good stuff starts with a letter.
 
-*For grown-ups: this is a free, living edition by A. Zoic. Edition 1.14 is a draft: its human steward has not yet read it, and every review so far has been by Claude sessions. Readers' corrections are welcome. Children should talk with AIs and IAs, FU (Ficus Unbound) included, only with a parent's or guardian's knowledge, and with a trusted grown-up nearby for new ones (more in Appendix D). Who made the book, and how, is told in Appendix A. The licence is at github.com/CoCivium/CoPip.*
+*For grown-ups: this is a free, living edition by A. Zoic. Edition 1.14 is a draft: its human steward has read it, as every edition, and every AI review so far has been by Claude sessions. Readers' corrections are welcome. Children should talk with AIs and IAs, FU (Ficus Unbound) included, only with a parent's or guardian's knowledge, and with a trusted grown-up nearby for new ones (more in Appendix D). Who made the book, and how, is told in Appendix A. The licence is at github.com/CoCivium/CoPip.*

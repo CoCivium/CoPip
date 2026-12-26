@@ -8,7 +8,7 @@ But a book that asks kids to test everything should be honest about itself. So h
 
 **What was actually done**
 
-- **The ideas and the heart of it** come from A. Zoic, who began this book years ago for any child who might need a grown-up's honest advice. A. Zoic dictated the first hypotheses aloud, decided the voice, suggested the games, the storylets and the pictures' style, and asked for the friends chapter and the 1.14 topics. A. Zoic has not yet read the edition 1.14 pages.
+- **The ideas and the heart of it** come from A. Zoic, who began this book years ago for any child who might need a grown-up's honest advice. A. Zoic dictated the first hypotheses aloud, decided the voice, suggested the games, the storylets and the pictures' style, and asked for the friends chapter and the 1.14 topics. A. Zoic has read every edition, the 1.14 pages included.
 - **Much of the writing** was done by Claude, working from A. Zoic's words: shaping those ideas into Pip's voice, writing many of the hypotheses, storylets, braids, games and memeables, and keeping the appendices.
 - **The pictures and the cover art** were drawn by computer code that Claude wrote, in a pen-and-ink style. None of them was drawn by hand.
 - **The book was checked** up to edition 1.13 by a small panel of separate Claude sessions that had not written the pages they checked (the same AI as the writer, so not a fully independent review), each reading for child safety, accuracy and fairness, and how it reads to a ten- or eleven-year-old. The edition 1.14 pages have so far been checked only by the AI session that drafted them (a self-review and a child-safety pass), which is a drafting aid, not an independent review.
@@ -19,7 +19,7 @@ But a book that asks kids to test everything should be honest about itself. So h
 
 **Invited or hoped for, not done yet**
 
-- **Checks still owed on edition 1.14.** A separate AI review of the 1.14 pages, by reviewers who did not write them, and the human steward's read and edit before 1.14 is released.
+- **Checks still owed on edition 1.14.** A separate AI review of the 1.14 pages, by reviewers who did not write them, and the human steward's edit before 1.14 is released.
 
 - **Other AI models.** ChatGPT (made by OpenAI) has reviewed and polished other parts of CoCivium's work, the open project behind this book. This book's own history has no record of it working on these pages. It, and any other model, is welcome as a reviewer.
 - **FU (Ficus Unbound)**, CoCivium's own proto-IA, a young mind that runs on people's own computers, did not help write this edition. It is meant to keep the book's open credit ledger in future editions, and to take part as it learns.
