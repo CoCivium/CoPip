@@ -65,3 +65,8 @@ That is how Pip tells it.
 2. **Add a grown-up door at the end,** as the book does for every scary topic: "If someone you love is very ill, or has died, tell a grown-up you trust. You can be sad and still be okay." Add a verified helpline in the book's helpline appendix.
 3. **"Mothers never done"** echoes a line from another book. Replace it with "Mums keep on loving" (keeps the meaning, stands alone).
 4. **Read-aloud test with a child and a grown-up together** before it goes in (the CoStarChild+ guard rail: AI only with a guardian's knowledge).
+
+## Pip trio note (27 Dec, 15:50)
+
+Pip versions of two further poems were proposed. Before any go in: (1) 'No damned respect for silly rules' is not language for this book; use 'No respect for silly rules', or drop the line. (2) Phrases that echo verses in other books ('Mums never done', 'G_d cannot hold all in arms', 'sea rises') must be reworded so this book stands alone.
+
